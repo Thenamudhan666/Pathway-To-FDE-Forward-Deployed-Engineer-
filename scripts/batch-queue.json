@@ -1,0 +1,609 @@
+{
+  "totalSkills": 371,
+  "completedFiles": 29,
+  "batches": [
+    {
+      "file": "batch-02a.json",
+      "pillar": "sde",
+      "name": "SDE Core Foundations",
+      "status": "complete",
+      "skillIds": [
+        "SDE-A01",
+        "SDE-F01",
+        "SDE-F06",
+        "SDE-F07",
+        "SDE-A12",
+        "SDE-A09",
+        "SDE-A04"
+      ]
+    },
+    {
+      "file": "batch-02b.json",
+      "pillar": "sde",
+      "name": "SDE Prog Foundations Rest",
+      "status": "complete",
+      "skillIds": [
+        "SDE-A02",
+        "SDE-A03",
+        "SDE-A05",
+        "SDE-A08",
+        "SDE-A10",
+        "SDE-A11",
+        "SDE-A13",
+        "SDE-A14"
+      ]
+    },
+    {
+      "file": "batch-02c.json",
+      "pillar": "sde",
+      "name": "SDE Frontend Engineering",
+      "status": "complete",
+      "skillIds": [
+        "SDE-D01",
+        "SDE-D02",
+        "SDE-D03",
+        "SDE-D04",
+        "SDE-D05",
+        "SDE-D06",
+        "SDE-D07",
+        "SDE-D08",
+        "SDE-D09",
+        "SDE-D10",
+        "SDE-D11",
+        "SDE-D12"
+      ]
+    },
+    {
+      "file": "batch-03a.json",
+      "pillar": "sde",
+      "name": "SDE DSA & Problem Solving",
+      "status": "complete",
+      "skillIds": [
+        "SDE-A06",
+        "SDE-A07"
+      ]
+    },
+    {
+      "file": "batch-03b.json",
+      "pillar": "sde",
+      "name": "SDE Databases & SQL",
+      "status": "complete",
+      "skillIds": [
+        "SDE-C01",
+        "SDE-C02",
+        "SDE-C03",
+        "SDE-C04",
+        "SDE-C05",
+        "SDE-C06",
+        "SDE-C07",
+        "SDE-C08",
+        "SDE-C09",
+        "SDE-C10",
+        "SDE-C11",
+        "SDE-C12",
+        "SDE-C13",
+        "SDE-C14"
+      ]
+    },
+    {
+      "file": "batch-04a.json",
+      "pillar": "sde",
+      "name": "SDE Backend Engineering",
+      "status": "complete",
+      "skillIds": [
+        "SDE-B01",
+        "SDE-B02",
+        "SDE-B03",
+        "SDE-B04",
+        "SDE-B05",
+        "SDE-B06",
+        "SDE-B07",
+        "SDE-B08",
+        "SDE-B09",
+        "SDE-B10",
+        "SDE-B11",
+        "SDE-B12",
+        "SDE-B13",
+        "SDE-B14",
+        "SDE-B15",
+        "SDE-B16"
+      ]
+    },
+    {
+      "file": "batch-04b.json",
+      "pillar": "sde",
+      "name": "SDE Software Architecture",
+      "status": "complete",
+      "skillIds": [
+        "SDE-E01",
+        "SDE-E02",
+        "SDE-E03",
+        "SDE-E04",
+        "SDE-E05",
+        "SDE-E06",
+        "SDE-E07",
+        "SDE-E08",
+        "SDE-E09",
+        "SDE-E10",
+        "SDE-E11",
+        "SDE-E12",
+        "SDE-E13",
+        "SDE-E14"
+      ]
+    },
+    {
+      "file": "batch-04c.json",
+      "pillar": "sde",
+      "name": "SDE Production Engineering Rest",
+      "status": "complete",
+      "skillIds": [
+        "SDE-F02",
+        "SDE-F03",
+        "SDE-F04",
+        "SDE-F05",
+        "SDE-F08",
+        "SDE-F09",
+        "SDE-F10",
+        "SDE-F11",
+        "SDE-F12",
+        "SDE-F13",
+        "SDE-F14",
+        "SDE-F15",
+        "SDE-F16",
+        "SDE-F17",
+        "SDE-F18",
+        "SDE-F19"
+      ]
+    },
+    {
+      "file": "batch-05a.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Math & ML Part 1",
+      "status": "complete",
+      "skillIds": [
+        "AI-A01",
+        "AI-A02",
+        "AI-A03",
+        "AI-A04",
+        "AI-A05",
+        "AI-A06",
+        "AI-A07",
+        "AI-A08",
+        "AI-A09",
+        "AI-A10"
+      ]
+    },
+    {
+      "file": "batch-05b.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Math & ML Part 2",
+      "status": "complete",
+      "skillIds": [
+        "AI-A11",
+        "AI-A12",
+        "AI-A13",
+        "AI-A14",
+        "AI-A15",
+        "AI-A16",
+        "AI-A17",
+        "AI-A18",
+        "AI-A19",
+        "AI-A20"
+      ]
+    },
+    {
+      "file": "batch-05c.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Deep Learning",
+      "status": "complete",
+      "skillIds": [
+        "AI-B01",
+        "AI-B02",
+        "AI-B03",
+        "AI-B04",
+        "AI-B05",
+        "AI-B06",
+        "AI-B07",
+        "AI-B08",
+        "AI-B09",
+        "AI-B10",
+        "AI-B11",
+        "AI-B12",
+        "AI-B13",
+        "AI-B14",
+        "AI-B15",
+        "AI-B16",
+        "AI-B17"
+      ]
+    },
+    {
+      "file": "batch-06a.json",
+      "pillar": "ai_solutionist",
+      "name": "AI GenAI & LLMs Part 1",
+      "status": "complete",
+      "skillIds": [
+        "AI-C01",
+        "AI-C02",
+        "AI-C03",
+        "AI-C04",
+        "AI-C05",
+        "AI-C06",
+        "AI-C07",
+        "AI-C08",
+        "AI-C09",
+        "AI-C10",
+        "AI-C11"
+      ]
+    },
+    {
+      "file": "batch-06b.json",
+      "pillar": "ai_solutionist",
+      "name": "AI GenAI & LLMs Part 2",
+      "status": "complete",
+      "skillIds": [
+        "AI-C12",
+        "AI-C13",
+        "AI-C14",
+        "AI-C15",
+        "AI-C16",
+        "AI-C17",
+        "AI-C18",
+        "AI-C19",
+        "AI-C20",
+        "AI-C21"
+      ]
+    },
+    {
+      "file": "batch-06c.json",
+      "pillar": "ai_solutionist",
+      "name": "AI CV & Multimodal",
+      "status": "complete",
+      "skillIds": [
+        "AI-H01",
+        "AI-H02",
+        "AI-H03",
+        "AI-H04",
+        "AI-H05",
+        "AI-H06",
+        "AI-H07",
+        "AI-H08",
+        "AI-H09",
+        "AI-H10"
+      ]
+    },
+    {
+      "file": "batch-07a.json",
+      "pillar": "ai_solutionist",
+      "name": "AI RAG & Vector DBs Part 1",
+      "status": "complete",
+      "skillIds": [
+        "AI-D01",
+        "AI-D02",
+        "AI-D03",
+        "AI-D04",
+        "AI-D05",
+        "AI-D06",
+        "AI-D07",
+        "AI-D08",
+        "AI-D09",
+        "AI-D10",
+        "AI-D11",
+        "AI-D12"
+      ]
+    },
+    {
+      "file": "batch-07b.json",
+      "pillar": "ai_solutionist",
+      "name": "AI RAG & Vector DBs Part 2",
+      "status": "complete",
+      "skillIds": [
+        "AI-D13",
+        "AI-D14",
+        "AI-D15",
+        "AI-D16",
+        "AI-D17",
+        "AI-D18",
+        "AI-D19",
+        "AI-D20",
+        "AI-D21",
+        "AI-D22",
+        "AI-D23"
+      ]
+    },
+    {
+      "file": "batch-07c.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Eval & Reliability",
+      "status": "complete",
+      "skillIds": [
+        "AI-I01",
+        "AI-I02",
+        "AI-I03",
+        "AI-I04",
+        "AI-I05",
+        "AI-I06",
+        "AI-I07",
+        "AI-I08",
+        "AI-I09",
+        "AI-I10",
+        "AI-I11",
+        "AI-I12",
+        "AI-I13",
+        "AI-I14",
+        "AI-I15"
+      ]
+    },
+    {
+      "file": "batch-08a.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Agentic Engineering Part 1",
+      "status": "complete",
+      "skillIds": [
+        "AI-E01",
+        "AI-E02",
+        "AI-E03",
+        "AI-E04",
+        "AI-E05",
+        "AI-E06",
+        "AI-E07",
+        "AI-E08",
+        "AI-E09",
+        "AI-E10",
+        "AI-E11",
+        "AI-E12",
+        "AI-E13",
+        "AI-E14",
+        "AI-E15"
+      ]
+    },
+    {
+      "file": "batch-08b.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Agentic Engineering Part 2",
+      "status": "complete",
+      "skillIds": [
+        "AI-E16",
+        "AI-E17",
+        "AI-E18",
+        "AI-E19",
+        "AI-E20",
+        "AI-E21",
+        "AI-E22",
+        "AI-E23",
+        "AI-E24",
+        "AI-E25",
+        "AI-E26",
+        "AI-E27",
+        "AI-E28",
+        "AI-E29"
+      ]
+    },
+    {
+      "file": "batch-08c.json",
+      "pillar": "ai_solutionist",
+      "name": "AI Agentic Frameworks",
+      "status": "complete",
+      "skillIds": [
+        "AI-F01",
+        "AI-F02",
+        "AI-F03",
+        "AI-F04",
+        "AI-F05",
+        "AI-F06",
+        "AI-F07",
+        "AI-F08",
+        "AI-F09"
+      ]
+    },
+    {
+      "file": "batch-08d.json",
+      "pillar": "ai_solutionist",
+      "name": "Model Context Protocol (MCP)",
+      "status": "complete",
+      "skillIds": [
+        "AI-G01",
+        "AI-G02",
+        "AI-G03",
+        "AI-G04",
+        "AI-G05",
+        "AI-G06",
+        "AI-G07",
+        "AI-G08",
+        "AI-G09",
+        "AI-G10",
+        "AI-G11",
+        "AI-G12",
+        "AI-G13",
+        "AI-G14",
+        "AI-G15"
+      ]
+    },
+    {
+      "file": "batch-08e.json",
+      "pillar": "ai_solutionist",
+      "name": "AI App Engineering",
+      "status": "complete",
+      "skillIds": [
+        "AI-J01",
+        "AI-J02",
+        "AI-J03",
+        "AI-J04",
+        "AI-J05",
+        "AI-J06",
+        "AI-J07",
+        "AI-J08",
+        "AI-J09",
+        "AI-J10"
+      ]
+    },
+    {
+      "file": "batch-09a.json",
+      "pillar": "customer_facing",
+      "name": "CFP Discovery & Tech Comm",
+      "status": "complete",
+      "skillIds": [
+        "CFP-A01",
+        "CFP-A02",
+        "CFP-A03",
+        "CFP-A04",
+        "CFP-A05",
+        "CFP-A06",
+        "CFP-A07",
+        "CFP-A08",
+        "CFP-A09",
+        "CFP-B01",
+        "CFP-B02",
+        "CFP-B03",
+        "CFP-B04",
+        "CFP-B05",
+        "CFP-B06",
+        "CFP-B07",
+        "CFP-B08"
+      ]
+    },
+    {
+      "file": "batch-09b.json",
+      "pillar": "customer_facing",
+      "name": "CFP Scoping & Consulting",
+      "status": "complete",
+      "skillIds": [
+        "CFP-C01",
+        "CFP-C02",
+        "CFP-C03",
+        "CFP-C04",
+        "CFP-C05",
+        "CFP-C06",
+        "CFP-C07",
+        "CFP-C08",
+        "CFP-C09",
+        "CFP-D01",
+        "CFP-D02",
+        "CFP-D03",
+        "CFP-D04",
+        "CFP-D05",
+        "CFP-D06",
+        "CFP-D07",
+        "CFP-D08",
+        "CFP-D09"
+      ]
+    },
+    {
+      "file": "batch-09c.json",
+      "pillar": "customer_facing",
+      "name": "CFP Delivery & Professional",
+      "status": "complete",
+      "skillIds": [
+        "CFP-E01",
+        "CFP-E02",
+        "CFP-E03",
+        "CFP-E04",
+        "CFP-E05",
+        "CFP-E06",
+        "CFP-E07",
+        "CFP-E08",
+        "CFP-E09",
+        "CFP-E10",
+        "CFP-F01",
+        "CFP-F02",
+        "CFP-F03",
+        "CFP-F04",
+        "CFP-F05",
+        "CFP-F06",
+        "CFP-F07",
+        "CFP-F08",
+        "CFP-F09",
+        "CFP-F10"
+      ]
+    },
+    {
+      "file": "batch-10a.json",
+      "pillar": "ai_systems_mlops",
+      "name": "MLOps Part 1",
+      "status": "complete",
+      "skillIds": [
+        "MLO-01",
+        "MLO-02",
+        "MLO-03",
+        "MLO-04",
+        "MLO-05",
+        "MLO-06",
+        "MLO-07",
+        "MLO-08",
+        "MLO-09",
+        "MLO-10",
+        "MLO-11",
+        "MLO-12"
+      ]
+    },
+    {
+      "file": "batch-10b.json",
+      "pillar": "ai_systems_mlops",
+      "name": "MLOps Part 2",
+      "status": "complete",
+      "skillIds": [
+        "MLO-13",
+        "MLO-14",
+        "MLO-15",
+        "MLO-16",
+        "MLO-17",
+        "MLO-18",
+        "MLO-19",
+        "MLO-20",
+        "MLO-21",
+        "MLO-22",
+        "MLO-23"
+      ]
+    },
+    {
+      "file": "batch-10c.json",
+      "pillar": "solutions_architecture",
+      "name": "Solutions Architecture",
+      "status": "complete",
+      "skillIds": [
+        "ARCH-01",
+        "ARCH-02",
+        "ARCH-03",
+        "ARCH-04",
+        "ARCH-05",
+        "ARCH-06",
+        "ARCH-07",
+        "ARCH-08",
+        "ARCH-09",
+        "ARCH-10",
+        "ARCH-11",
+        "ARCH-12",
+        "ARCH-13",
+        "ARCH-14",
+        "ARCH-15",
+        "ARCH-16",
+        "ARCH-17",
+        "ARCH-18",
+        "ARCH-19",
+        "ARCH-20"
+      ]
+    },
+    {
+      "file": "batch-10d.json",
+      "pillar": "ai_consulting",
+      "name": "AI Consulting",
+      "status": "complete",
+      "skillIds": [
+        "CON-01",
+        "CON-02",
+        "CON-03",
+        "CON-04",
+        "CON-05",
+        "CON-06",
+        "CON-07",
+        "CON-08",
+        "CON-09",
+        "CON-10",
+        "CON-11",
+        "CON-12",
+        "CON-13",
+        "CON-14",
+        "CON-15"
+      ]
+    }
+  ]
+}

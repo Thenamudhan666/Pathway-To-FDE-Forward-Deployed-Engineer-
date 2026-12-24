@@ -1,0 +1,4316 @@
+{
+  "batchMeta": {
+    "batchId": "05C",
+    "name": "AI Deep Learning",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-B01",
+      "AI-B02",
+      "AI-B03",
+      "AI-B04",
+      "AI-B05",
+      "AI-B06",
+      "AI-B07",
+      "AI-B08",
+      "AI-B09",
+      "AI-B10",
+      "AI-B11",
+      "AI-B12",
+      "AI-B13",
+      "AI-B14",
+      "AI-B15",
+      "AI-B16",
+      "AI-B17"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-B01",
+      "pdfCode": "AI-B01",
+      "skillName": "Neural Networks (MLPs)",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Foundations",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A01",
+        "AI-A02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Forms the building block inside every transformer FFN, classifier head, and embedding projector.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Neural Networks (MLPs) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Neural Networks (MLPs)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Neural Networks (MLPs) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Neural Networks (MLPs)",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Forward pass, linear projections, depth vs width, initialization (Xavier/He), and LayerNorm/BatchNorm."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B01"
+    },
+    {
+      "id": "AI-B02",
+      "pdfCode": "AI-B02",
+      "skillName": "Backpropagation & Autograd",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Foundations",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Demystifies PyTorch training loops, VRAM memory usage, and gradient checkpointing.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Backpropagation & Autograd in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Backpropagation & Autograd",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Backpropagation & Autograd behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Backpropagation & Autograd",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Reverse-mode automatic differentiation, computational graphs, gradient accumulation, and gradient clipping."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B02"
+    },
+    {
+      "id": "AI-B03",
+      "pdfCode": "AI-B03",
+      "skillName": "Activation Functions",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Foundations",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Modern LLMs universally rely on SwiGLU/GELU and numerically stable log-softmax.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Activation Functions in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Activation Functions",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Activation Functions behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Activation Functions",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "ReLU, GELU, SiLU/SwiGLU, sigmoid, and softmax properties including dead neurons and numerical stability."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B03"
+    },
+    {
+      "id": "AI-B04",
+      "pdfCode": "AI-B04",
+      "skillName": "Loss Functions",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Foundations",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Understanding contrastive loss directly explains how embedding & reranker models learn semantic proximity.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Loss Functions in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Loss Functions",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Loss Functions behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Loss Functions",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Cross-entropy, focal loss, MSE/Huber, InfoNCE/contrastive loss (for embeddings), and KL divergence."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B04"
+    },
+    {
+      "id": "AI-B05",
+      "pdfCode": "AI-B05",
+      "skillName": "Optimization Algorithms (DL Optimizers)",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Foundations",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Explains why training uses 4x+ model weights in VRAM and how 8-bit AdamW enables single-GPU fine-tuning.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Optimization Algorithms (DL Optimizers) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Optimization Algorithms (DL Optimizers)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Optimization Algorithms (DL Optimizers) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Optimization Algorithms (DL Optimizers)",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "AdamW, decoupled weight decay, cosine LR warmup schedules, mixed precision (bf16/fp16), and optimizer VRAM footprint."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B05"
+    },
+    {
+      "id": "AI-B06",
+      "pdfCode": "AI-B06",
+      "skillName": "Convolutional Neural Networks (CNNs)",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Architectures",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Useful when deploying lightweight edge/inspection vision models or document layout detectors.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Convolutional Neural Networks (CNNs) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Convolutional Neural Networks (CNNs)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Convolutional Neural Networks (CNNs) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Convolutional Neural Networks (CNNs)",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Spatial convolutions, receptive fields, ResNet skip connections, and modern vision backbones."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B06"
+    },
+    {
+      "id": "AI-B07",
+      "pdfCode": "AI-B07",
+      "skillName": "Recurrent Neural Networks (RNNs)",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Legacy Sequence",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Legacy awareness explaining why parallel self-attention superseded recurrent architectures.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Recurrent Neural Networks (RNNs) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Recurrent Neural Networks (RNNs)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Recurrent Neural Networks (RNNs) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Recurrent Neural Networks (RNNs)",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Historical sequential recurrence, hidden state bottlenecks, and vanishing gradients that motivated Transformers."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B07"
+    },
+    {
+      "id": "AI-B08",
+      "pdfCode": "AI-B08",
+      "skillName": "LSTMs",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Legacy Sequence",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Legacy awareness when reading or migrating older enterprise forecasting/NLP codebases.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy LSTMs in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of LSTMs",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How LSTMs behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "LSTMs",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Gated cell states (forget/input/output gates) addressing RNN vanishing gradients in legacy time-series and NLP systems."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B08"
+    },
+    {
+      "id": "AI-B09",
+      "pdfCode": "AI-B09",
+      "skillName": "GRUs",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Legacy Sequence",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Completes legacy sequence modeling awareness.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy GRUs in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of GRUs",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How GRUs behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "GRUs",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Simplified 2-gate recurrent unit (reset/update) compared to LSTM."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B09"
+    },
+    {
+      "id": "AI-B10",
+      "pdfCode": "AI-B10",
+      "skillName": "Transformers",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Core AI Architecture",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B11"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "The universal architectural foundation of modern LLMs, embeddings, rerankers, and multimodal VLMs.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Transformers in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Transformers",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Transformers behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Transformers",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Encoder-only (BERT/embeddings), Decoder-only (GPT/Claude/Gemini/Llama), pre-norm residual blocks, RoPE positional encodings, and GQA."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B10"
+    },
+    {
+      "id": "AI-B11",
+      "pdfCode": "AI-B11",
+      "skillName": "Attention Mechanisms",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Core AI Architecture",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B01",
+        "AI-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Directly explains context-window latency/memory costs, KV cache sizing, and lost-in-the-middle behavior.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Attention Mechanisms in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Attention Mechanisms",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Attention Mechanisms behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Attention Mechanisms",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Scaled dot-product Q/K/V attention, causal masking, Multi-Head Attention (MHA), Grouped-Query Attention (GQA), FlashAttention, and O(N²) con"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B11"
+    },
+    {
+      "id": "AI-B12",
+      "pdfCode": "AI-B12",
+      "skillName": "Embeddings",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Representations",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A01",
+        "AI-B10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "High-quality embeddings are the retrieval engine behind RAG, deduplication, semantic routing, and long-term memory.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Embeddings in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Embeddings",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Embeddings behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Embeddings",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Dense semantic vectors, bi-encoders vs cross-encoders, Matryoshka Representation Learning (MRL), binary/scalar quantization, and domain shif"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B12"
+    },
+    {
+      "id": "AI-B13",
+      "pdfCode": "AI-B13",
+      "skillName": "Transfer Learning",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Adaptation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Clients rarely have millions of labeled examples; transfer learning delivers high accuracy from hundreds of samples.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Transfer Learning in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Transfer Learning",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Transfer Learning behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Transfer Learning",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Leveraging pretrained foundation backbones via feature extraction, linear probing, or selective layer unfreezing."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B13"
+    },
+    {
+      "id": "AI-B14",
+      "pdfCode": "AI-B14",
+      "skillName": "Fine-Tuning (General DL)",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Adaptation",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Equips FDEs to push back against premature fine-tuning pitches while executing cleanly when fine-tuning IS warranted (e.g., custom classifiers/rerankers).",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Fine-Tuning (General DL) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Fine-Tuning (General DL)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Fine-Tuning (General DL) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Fine-Tuning (General DL)",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Dataset curation, catastrophic forgetting mitigation, checkpoint evaluation, and knowing when prompting/RAG outperforms fine-tuning."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B14"
+    },
+    {
+      "id": "AI-B15",
+      "pdfCode": "AI-B15",
+      "skillName": "PyTorch",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Frameworks",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "The industry standard deep learning framework across research, open-weight serving, and enterprise AI teams.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy PyTorch in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of PyTorch",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How PyTorch behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "PyTorch",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Tensors, broadcasting, Dataset/DataLoader, nn.Module, torch.compile, GPU device handling, inference_mode, and ONNX export."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B15"
+    },
+    {
+      "id": "AI-B16",
+      "pdfCode": "AI-B16",
+      "skillName": "TensorFlow",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Legacy Frameworks",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Not recommended for greenfield AI builds, but occasionally encountered when migrating legacy client pipelines.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy TensorFlow in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of TensorFlow",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How TensorFlow behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "TensorFlow",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "Legacy awareness of Keras/SavedModel/TF Serving encountered in older enterprise ML deployments."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B16"
+    },
+    {
+      "id": "AI-B17",
+      "pdfCode": "AI-B17",
+      "skillName": "Hugging Face Ecosystem",
+      "pillar": "ai_solutionist",
+      "domain": "Deep Learning",
+      "topic": "Frameworks",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Primary distribution hub for open-weight LLMs, embeddings, OCR/VLM models, and evaluation datasets.",
+        "realWorldUsage": "Core applied AI capability powering Automated ML Deployment Pipeline and enterprise client engagements.",
+        "expectedOutcome": "Deploy Hugging Face Ecosystem in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Hugging Face Ecosystem",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Hugging Face Ecosystem behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Deep Learning pipelines"
+        ],
+        "terminology": [
+          "Hugging Face Ecosystem",
+          "Deep Learning",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Automated ML Deployment Pipeline",
+          "transformers, datasets, tokenizers, safetensors, PEFT, accelerate, and private model hub governance (license/pinning)."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-B17"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-B01-1",
+      "moduleId": "AI-B01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B01-2",
+      "moduleId": "AI-B01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B02-1",
+      "moduleId": "AI-B02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B02-2",
+      "moduleId": "AI-B02",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B03-1",
+      "moduleId": "AI-B03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B03-2",
+      "moduleId": "AI-B03",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B04-1",
+      "moduleId": "AI-B04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B04-2",
+      "moduleId": "AI-B04",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B05-1",
+      "moduleId": "AI-B05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B05-2",
+      "moduleId": "AI-B05",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B06-1",
+      "moduleId": "AI-B06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B06-2",
+      "moduleId": "AI-B06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B07-1",
+      "moduleId": "AI-B07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B07-2",
+      "moduleId": "AI-B07",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B08-1",
+      "moduleId": "AI-B08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B08-2",
+      "moduleId": "AI-B08",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B09-1",
+      "moduleId": "AI-B09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B09-2",
+      "moduleId": "AI-B09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B10-1",
+      "moduleId": "AI-B10",
+      "stage": "advanced_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B10-2",
+      "moduleId": "AI-B10",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B11-1",
+      "moduleId": "AI-B11",
+      "stage": "advanced_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B11-2",
+      "moduleId": "AI-B11",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B12-1",
+      "moduleId": "AI-B12",
+      "stage": "advanced_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B12-2",
+      "moduleId": "AI-B12",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B13-1",
+      "moduleId": "AI-B13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B13-2",
+      "moduleId": "AI-B13",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B14-1",
+      "moduleId": "AI-B14",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B14-2",
+      "moduleId": "AI-B14",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B15-1",
+      "moduleId": "AI-B15",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B15-2",
+      "moduleId": "AI-B15",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B16-1",
+      "moduleId": "AI-B16",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Computational graphs",
+        "Chain rule",
+        "Backpropagation",
+        "Autograd",
+        "MLPs",
+        "Loss functions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard from-scratch implementation of autograd and backpropagation in Python.",
+      "takeaways": [
+        "Demystify gradients, backpropagation, and training loops down to scalar math"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B16-2",
+      "moduleId": "AI-B16",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-B17-1",
+      "moduleId": "AI-B17",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-B01-1",
+      "moduleId": "AI-B01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B02-1",
+      "moduleId": "AI-B02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B03-1",
+      "moduleId": "AI-B03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B04-1",
+      "moduleId": "AI-B04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B05-1",
+      "moduleId": "AI-B05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B06-1",
+      "moduleId": "AI-B06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B07-1",
+      "moduleId": "AI-B07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B08-1",
+      "moduleId": "AI-B08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B09-1",
+      "moduleId": "AI-B09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B10-1",
+      "moduleId": "AI-B10",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B10-2",
+      "moduleId": "AI-B10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B11-1",
+      "moduleId": "AI-B11",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B11-2",
+      "moduleId": "AI-B11",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B12-1",
+      "moduleId": "AI-B12",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B12-2",
+      "moduleId": "AI-B12",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B13-1",
+      "moduleId": "AI-B13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B14-1",
+      "moduleId": "AI-B14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B15-1",
+      "moduleId": "AI-B15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B16-1",
+      "moduleId": "AI-B16",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B17-1",
+      "moduleId": "AI-B17",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-B17-2",
+      "moduleId": "AI-B17",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-HF-LLM",
+      "moduleIds": [
+        "AI-B10",
+        "AI-B17",
+        "AI-C01",
+        "AI-C03",
+        "AI-C17",
+        "AI-C18"
+      ],
+      "title": "Hugging Face LLM Course (Free)",
+      "provider": "Hugging Face",
+      "instructor": "Hugging Face Engineering Team",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "pricing": "free",
+      "estimatedHours": null,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "SDE-A01",
+        "AI-B15"
+      ],
+      "offersCertificate": true,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIB01-L1",
+      "moduleId": "AI-B01",
+      "level": 1,
+      "title": "Neural Networks (MLPs) Hands-On Experiment & Baseline",
+      "description": "Build and train a 3-layer MLP with LayerNorm and residual connections in raw PyTorch. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB01-L3",
+      "moduleId": "AI-B01",
+      "level": 3,
+      "title": "Evaluated Production Neural Networks (MLPs) Pipeline",
+      "description": "Wrap Neural Networks (MLPs) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB02-L1",
+      "moduleId": "AI-B02",
+      "level": 1,
+      "title": "Backpropagation & Autograd Hands-On Experiment & Baseline",
+      "description": "Build a minimal scalar autograd engine (micrograd-style) and verify gradients against PyTorch. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB02-L3",
+      "moduleId": "AI-B02",
+      "level": 3,
+      "title": "Evaluated Production Backpropagation & Autograd Pipeline",
+      "description": "Wrap Backpropagation & Autograd into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB03-L1",
+      "moduleId": "AI-B03",
+      "level": 1,
+      "title": "Activation Functions Hands-On Experiment & Baseline",
+      "description": "Implement numerically stable log-softmax and SwiGLU in PyTorch. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB03-L3",
+      "moduleId": "AI-B03",
+      "level": 3,
+      "title": "Evaluated Production Activation Functions Pipeline",
+      "description": "Wrap Activation Functions into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB04-L1",
+      "moduleId": "AI-B04",
+      "level": 1,
+      "title": "Loss Functions Hands-On Experiment & Baseline",
+      "description": "Implement InfoNCE contrastive loss for paired query-document embeddings. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB04-L3",
+      "moduleId": "AI-B04",
+      "level": 3,
+      "title": "Evaluated Production Loss Functions Pipeline",
+      "description": "Wrap Loss Functions into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB05-L1",
+      "moduleId": "AI-B05",
+      "level": 1,
+      "title": "Optimization Algorithms (DL Optimizers) Hands-On Experiment & Baseline",
+      "description": "Compare SGD vs AdamW + cosine warmup in bf16 mixed precision on a small transformer. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB05-L3",
+      "moduleId": "AI-B05",
+      "level": 3,
+      "title": "Evaluated Production Optimization Algorithms (DL Optimizers) Pipeline",
+      "description": "Wrap Optimization Algorithms (DL Optimizers) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB06-L1",
+      "moduleId": "AI-B06",
+      "level": 1,
+      "title": "Convolutional Neural Networks (CNNs) Hands-On Experiment & Baseline",
+      "description": "Fine-tune a pretrained ConvNeXt/ResNet image classifier using timm/PyTorch. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB06-L3",
+      "moduleId": "AI-B06",
+      "level": 3,
+      "title": "Evaluated Production Convolutional Neural Networks (CNNs) Pipeline",
+      "description": "Wrap Convolutional Neural Networks (CNNs) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB07-L1",
+      "moduleId": "AI-B07",
+      "level": 1,
+      "title": "Recurrent Neural Networks (RNNs) Hands-On Experiment & Baseline",
+      "description": "Contrast RNN O(n) sequential depth vs Transformer O(1) parallel attention path in a short study note. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB07-L3",
+      "moduleId": "AI-B07",
+      "level": 3,
+      "title": "Evaluated Production Recurrent Neural Networks (RNNs) Pipeline",
+      "description": "Wrap Recurrent Neural Networks (RNNs) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB08-L1",
+      "moduleId": "AI-B08",
+      "level": 1,
+      "title": "LSTMs Hands-On Experiment & Baseline",
+      "description": "Inspect a legacy PyTorch LSTM model and map migration path to modern Transformer/GBDT baselines. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB08-L3",
+      "moduleId": "AI-B08",
+      "level": 3,
+      "title": "Evaluated Production LSTMs Pipeline",
+      "description": "Wrap LSTMs into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB09-L1",
+      "moduleId": "AI-B09",
+      "level": 1,
+      "title": "GRUs Hands-On Experiment & Baseline",
+      "description": "Summarize LSTM vs GRU parameter and memory differences. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB09-L3",
+      "moduleId": "AI-B09",
+      "level": 3,
+      "title": "Evaluated Production GRUs Pipeline",
+      "description": "Wrap GRUs into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB10-L1",
+      "moduleId": "AI-B10",
+      "level": 1,
+      "title": "Transformers Hands-On Experiment & Baseline",
+      "description": "Implement a minimal causal decoder Transformer (nanoGPT-style) in PyTorch from scratch. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB10-L3",
+      "moduleId": "AI-B10",
+      "level": 3,
+      "title": "Evaluated Production Transformers Pipeline",
+      "description": "Wrap Transformers into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB11-L1",
+      "moduleId": "AI-B11",
+      "level": 1,
+      "title": "Attention Mechanisms Hands-On Experiment & Baseline",
+      "description": "Code masked Multi-Head Self-Attention from scratch in PyTorch and verify causal invariance. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB11-L3",
+      "moduleId": "AI-B11",
+      "level": 3,
+      "title": "Evaluated Production Attention Mechanisms Pipeline",
+      "description": "Wrap Attention Mechanisms into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB12-L1",
+      "moduleId": "AI-B12",
+      "level": 1,
+      "title": "Embeddings Hands-On Experiment & Baseline",
+      "description": "Evaluate 3 embedding models (API + open-weight BGE/E5) on Recall@10 over domain-specific enterprise docs. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB12-L3",
+      "moduleId": "AI-B12",
+      "level": 3,
+      "title": "Evaluated Production Embeddings Pipeline",
+      "description": "Wrap Embeddings into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB13-L1",
+      "moduleId": "AI-B13",
+      "level": 1,
+      "title": "Transfer Learning Hands-On Experiment & Baseline",
+      "description": "Fine-tune a pretrained DeBERTa/ModernBERT guardrail classifier on 500 domain intent samples. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB13-L3",
+      "moduleId": "AI-B13",
+      "level": 3,
+      "title": "Evaluated Production Transfer Learning Pipeline",
+      "description": "Wrap Transfer Learning into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB14-L1",
+      "moduleId": "AI-B14",
+      "level": 1,
+      "title": "Fine-Tuning (General DL) Hands-On Experiment & Baseline",
+      "description": "Fine-tune a cross-encoder reranker on domain query-passage pairs and measure NDCG@5 gain. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB14-L3",
+      "moduleId": "AI-B14",
+      "level": 3,
+      "title": "Evaluated Production Fine-Tuning (General DL) Pipeline",
+      "description": "Wrap Fine-Tuning (General DL) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB15-L1",
+      "moduleId": "AI-B15",
+      "level": 1,
+      "title": "PyTorch Hands-On Experiment & Baseline",
+      "description": "Build a clean PyTorch training + ONNX export script with deterministic seeding and validation checkpointing. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB15-L3",
+      "moduleId": "AI-B15",
+      "level": 3,
+      "title": "Evaluated Production PyTorch Pipeline",
+      "description": "Wrap PyTorch into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB16-L1",
+      "moduleId": "AI-B16",
+      "level": 1,
+      "title": "TensorFlow Hands-On Experiment & Baseline",
+      "description": "Convert a legacy Keras/SavedModel artifact to ONNX Runtime for unified serving. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB16-L3",
+      "moduleId": "AI-B16",
+      "level": 3,
+      "title": "Evaluated Production TensorFlow Pipeline",
+      "description": "Wrap TensorFlow into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB17-L1",
+      "moduleId": "AI-B17",
+      "level": 1,
+      "title": "Hugging Face Ecosystem Hands-On Experiment & Baseline",
+      "description": "Run local inference with pinned safetensors revision + quantized embedding/reranker models from Hugging Face. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIB17-L3",
+      "moduleId": "AI-B17",
+      "level": 3,
+      "title": "Evaluated Production Hugging Face Ecosystem Pipeline",
+      "description": "Wrap Hugging Face Ecosystem into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

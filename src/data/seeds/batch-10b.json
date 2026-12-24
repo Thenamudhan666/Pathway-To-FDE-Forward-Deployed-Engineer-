@@ -1,0 +1,2832 @@
+{
+  "batchMeta": {
+    "batchId": "10B",
+    "name": "MLOps Part 2",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "MLO-13",
+      "MLO-14",
+      "MLO-15",
+      "MLO-16",
+      "MLO-17",
+      "MLO-18",
+      "MLO-19",
+      "MLO-20",
+      "MLO-21",
+      "MLO-22",
+      "MLO-23"
+    ]
+  },
+  "modules": [
+    {
+      "id": "MLO-13",
+      "pdfCode": "MLO-13",
+      "skillName": "Model Rollbacks",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Reliability",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "MLO-06",
+        "MLO-10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Readiness Competency #11 explicitly audits a verified `<2m revert` rollback drill.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Automated ML Deployment Pipeline.",
+        "expectedOutcome": "Operate and hand off Model Rollbacks in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Model Rollbacks",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Model Rollbacks handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Model Rollbacks",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Model Rollbacks"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Model Rollbacks reliably for Automated ML Deployment Pipeline",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-13"
+    },
+    {
+      "id": "MLO-14",
+      "pdfCode": "MLO-14",
+      "skillName": "GPU Infrastructure (L4 / A100 / H100 / Modal)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Compute Infra",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents burning $15K/month on idle H100s when a serverless L4 or managed API costs $600/month.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Scalable Inference Platform.",
+        "expectedOutcome": "Operate and hand off GPU Infrastructure (L4 / A100 / H100 / Modal) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of GPU Infrastructure (L4 / A100 / H100 / Modal)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How GPU Infrastructure (L4 / A100 / H100 / Modal) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "GPU Infrastructure (L4 / A100 / H100 / Modal)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for GPU Infrastructure (L4 / A100 / H100 / Modal)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating GPU Infrastructure (L4 / A100 / H100 / Modal) reliably for Scalable Inference Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-14"
+    },
+    {
+      "id": "MLO-15",
+      "pdfCode": "MLO-15",
+      "skillName": "Distributed Inference (TP / KV-Aware Routing)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Compute Infra",
+      "priority": "Advanced Spec",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "MLO-02",
+        "MLO-14"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Essential for high-concurrency private-cloud LLM clusters serving thousands of enterprise seats.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Scalable Inference Platform.",
+        "expectedOutcome": "Operate and hand off Distributed Inference (TP / KV-Aware Routing) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Distributed Inference (TP / KV-Aware Routing)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Distributed Inference (TP / KV-Aware Routing) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Distributed Inference (TP / KV-Aware Routing)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Distributed Inference (TP / KV-Aware Routing)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Distributed Inference (TP / KV-Aware Routing) reliably for Scalable Inference Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-15"
+    },
+    {
+      "id": "MLO-16",
+      "pdfCode": "MLO-16",
+      "skillName": "Kubernetes for ML / GPU (KEDA / startupProbe)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Orchestration",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F05",
+        "MLO-14"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Standard K8s CPU autoscalers and short liveness probes crash-loop GPU inference pods.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Scalable Inference Platform.",
+        "expectedOutcome": "Operate and hand off Kubernetes for ML / GPU (KEDA / startupProbe) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Kubernetes for ML / GPU (KEDA / startupProbe)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Kubernetes for ML / GPU (KEDA / startupProbe) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Kubernetes for ML / GPU (KEDA / startupProbe)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Kubernetes for ML / GPU (KEDA / startupProbe)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Kubernetes for ML / GPU (KEDA / startupProbe) reliably for Scalable Inference Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-16"
+    },
+    {
+      "id": "MLO-17",
+      "pdfCode": "MLO-17",
+      "skillName": "Docker for ML / GPU",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Containers",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Avoids 25GB un-pushable container images and CUDA driver/runtime mismatch crashes.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Model Serving Infrastructure.",
+        "expectedOutcome": "Operate and hand off Docker for ML / GPU in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Docker for ML / GPU",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Docker for ML / GPU handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Docker for ML / GPU",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Docker for ML / GPU"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Docker for ML / GPU reliably for Model Serving Infrastructure",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-17"
+    },
+    {
+      "id": "MLO-18",
+      "pdfCode": "MLO-18",
+      "skillName": "MLflow",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Tooling",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "MLO-05",
+        "MLO-06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Most widely deployed vendor-neutral experiment and model registry across enterprise clients.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Automated ML Deployment Pipeline.",
+        "expectedOutcome": "Operate and hand off MLflow in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of MLflow",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How MLflow handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "MLflow",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for MLflow"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating MLflow reliably for Automated ML Deployment Pipeline",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-18"
+    },
+    {
+      "id": "MLO-19",
+      "pdfCode": "MLO-19",
+      "skillName": "Kubeflow Pipelines (KFP v2)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Tooling",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F05",
+        "MLO-04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Standard pipeline format inside K8s-centric and GCP Vertex AI enterprise environments.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in End-to-End MLOps Pipeline.",
+        "expectedOutcome": "Operate and hand off Kubeflow Pipelines (KFP v2) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Kubeflow Pipelines (KFP v2)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Kubeflow Pipelines (KFP v2) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Kubeflow Pipelines (KFP v2)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Kubeflow Pipelines (KFP v2)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Kubeflow Pipelines (KFP v2) reliably for End-to-End MLOps Pipeline",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-19"
+    },
+    {
+      "id": "MLO-20",
+      "pdfCode": "MLO-20",
+      "skillName": "Apache Airflow (Prefect / Dagster)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Tooling",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "MLO-04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Already runs in most enterprise data platforms; FDEs plug scheduled ingestion/eval jobs straight into it.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in End-to-End MLOps Pipeline.",
+        "expectedOutcome": "Operate and hand off Apache Airflow (Prefect / Dagster) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Apache Airflow (Prefect / Dagster)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Apache Airflow (Prefect / Dagster) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Apache Airflow (Prefect / Dagster)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Apache Airflow (Prefect / Dagster)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Apache Airflow (Prefect / Dagster) reliably for End-to-End MLOps Pipeline",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-20"
+    },
+    {
+      "id": "MLO-21",
+      "pdfCode": "MLO-21",
+      "skillName": "Weights & Biases (W&B & Weave)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Tooling",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "MLO-05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Popular across AI-native companies and research-heavy enterprise ML teams.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Automated ML Deployment Pipeline.",
+        "expectedOutcome": "Operate and hand off Weights & Biases (W&B & Weave) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Weights & Biases (W&B & Weave)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Weights & Biases (W&B & Weave) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Weights & Biases (W&B & Weave)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Weights & Biases (W&B & Weave)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Weights & Biases (W&B & Weave) reliably for Automated ML Deployment Pipeline",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-21"
+    },
+    {
+      "id": "MLO-22",
+      "pdfCode": "MLO-22",
+      "skillName": "Cloud AI Services (Bedrock / Vertex / Azure AI Foundry)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Cloud AI",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C10",
+        "ARCH-02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "90% of Fortune 500 InfoSec teams mandate accessing foundation models through Bedrock, Vertex, or Azure Foundry rather than direct consumer APIs.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Secure Enterprise AI Architecture.",
+        "expectedOutcome": "Operate and hand off Cloud AI Services (Bedrock / Vertex / Azure AI Foundry) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Cloud AI Services (Bedrock / Vertex / Azure AI Foundry)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Cloud AI Services (Bedrock / Vertex / Azure AI Foundry) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Cloud AI Services (Bedrock / Vertex / Azure AI Foundry)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Cloud AI Services (Bedrock / Vertex / Azure AI Foundry)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Cloud AI Services (Bedrock / Vertex / Azure AI Foundry) reliably for Secure Enterprise AI Architecture",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-22"
+    },
+    {
+      "id": "MLO-23",
+      "pdfCode": "MLO-23",
+      "skillName": "Production Model & LLM Observability (Langfuse / Phoenix)",
+      "pillar": "ai_systems_mlops",
+      "domain": "AI Systems & MLOps",
+      "topic": "Observability",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E15",
+        "SDE-F13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Self-hosted Langfuse satisfies strict enterprise data-residency while giving FDEs x-ray vision into live production AI.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Model Monitoring Platform.",
+        "expectedOutcome": "Operate and hand off Production Model & LLM Observability (Langfuse / Phoenix) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Production Model & LLM Observability (Langfuse / Phoenix)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Production Model & LLM Observability (Langfuse / Phoenix) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Production Model & LLM Observability (Langfuse / Phoenix)",
+          "AI Systems & MLOps",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Production Model & LLM Observability (Langfuse / Phoenix)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Production Model & LLM Observability (Langfuse / Phoenix) reliably for Model Monitoring Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-MLO-23"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-MLO-13-1",
+      "moduleId": "MLO-13",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLOps Pipeline with Python, AWS, Docker – YouTube Viewer Sentiment",
+      "instructorOrOrg": "Bappy Ahmed (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gwNPV882tkc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DVC",
+        "MLflow",
+        "Docker",
+        "CI/CD for ML",
+        "Cloud deployment",
+        "Monitoring"
+      ],
+      "chapters": [],
+      "whyRecommended": "End-to-end production MLOps pipeline uniting versioning, tracking, containers, and cloud rollout.",
+      "takeaways": [
+        "Automate reproducible training, registry promotion, and containerized model serving"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-13-2",
+      "moduleId": "MLO-13",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLflow Full Course (MLOps + LLMOps) for beginners | End-to-End Experiments, Tracking & Deployment",
+      "instructorOrOrg": "datageekrj",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=_Ox2Ft0xumE",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Experiment tracking",
+        "Model Registry aliases",
+        "Prompt versioning",
+        "LLMOps evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Bridges classical ML experiment tracking with modern LLM prompt/trace versioning in MLflow.",
+      "takeaways": [
+        "Track experiments, manage model aliases, and roll back degraded models safely"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-14-1",
+      "moduleId": "MLO-14",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLOps Pipeline with Python, AWS, Docker – YouTube Viewer Sentiment",
+      "instructorOrOrg": "Bappy Ahmed (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gwNPV882tkc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DVC",
+        "MLflow",
+        "Docker",
+        "CI/CD for ML",
+        "Cloud deployment",
+        "Monitoring"
+      ],
+      "chapters": [],
+      "whyRecommended": "End-to-end production MLOps pipeline uniting versioning, tracking, containers, and cloud rollout.",
+      "takeaways": [
+        "Automate reproducible training, registry promotion, and containerized model serving"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-15-1",
+      "moduleId": "MLO-15",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLOps Pipeline with Python, AWS, Docker – YouTube Viewer Sentiment",
+      "instructorOrOrg": "Bappy Ahmed (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gwNPV882tkc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DVC",
+        "MLflow",
+        "Docker",
+        "CI/CD for ML",
+        "Cloud deployment",
+        "Monitoring"
+      ],
+      "chapters": [],
+      "whyRecommended": "End-to-end production MLOps pipeline uniting versioning, tracking, containers, and cloud rollout.",
+      "takeaways": [
+        "Automate reproducible training, registry promotion, and containerized model serving"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-16-1",
+      "moduleId": "MLO-16",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+      "instructorOrOrg": "KodeKloud (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Images vs containers",
+        "Dockerfile",
+        "Docker Compose",
+        "Volumes",
+        "Networking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual, production-minded Docker curriculum covering multi-container workflows.",
+      "takeaways": [
+        "Package Python/AI APIs cleanly with multi-stage Dockerfiles and Docker Compose"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-16-2",
+      "moduleId": "MLO-16",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "instructorOrOrg": "TechWorld with Nana",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pods",
+        "Deployments",
+        "Services",
+        "Ingress",
+        "ConfigMaps & Secrets",
+        "StatefulSets"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear architectural guide to Kubernetes primitives required for enterprise cloud and GPU rollouts.",
+      "takeaways": [
+        "Deploy, configure, and troubleshoot containerized workloads on Kubernetes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-17-1",
+      "moduleId": "MLO-17",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+      "instructorOrOrg": "KodeKloud (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Images vs containers",
+        "Dockerfile",
+        "Docker Compose",
+        "Volumes",
+        "Networking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual, production-minded Docker curriculum covering multi-container workflows.",
+      "takeaways": [
+        "Package Python/AI APIs cleanly with multi-stage Dockerfiles and Docker Compose"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-17-2",
+      "moduleId": "MLO-17",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "instructorOrOrg": "TechWorld with Nana",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pods",
+        "Deployments",
+        "Services",
+        "Ingress",
+        "ConfigMaps & Secrets",
+        "StatefulSets"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear architectural guide to Kubernetes primitives required for enterprise cloud and GPU rollouts.",
+      "takeaways": [
+        "Deploy, configure, and troubleshoot containerized workloads on Kubernetes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-18-1",
+      "moduleId": "MLO-18",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLflow Full Course (MLOps + LLMOps) for beginners | End-to-End Experiments, Tracking & Deployment",
+      "instructorOrOrg": "datageekrj",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=_Ox2Ft0xumE",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Experiment tracking",
+        "Model Registry aliases",
+        "Prompt versioning",
+        "LLMOps evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Bridges classical ML experiment tracking with modern LLM prompt/trace versioning in MLflow.",
+      "takeaways": [
+        "Track experiments, manage model aliases, and roll back degraded models safely"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-18-2",
+      "moduleId": "MLO-18",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLOps Pipeline with Python, AWS, Docker – YouTube Viewer Sentiment",
+      "instructorOrOrg": "Bappy Ahmed (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gwNPV882tkc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DVC",
+        "MLflow",
+        "Docker",
+        "CI/CD for ML",
+        "Cloud deployment",
+        "Monitoring"
+      ],
+      "chapters": [],
+      "whyRecommended": "End-to-end production MLOps pipeline uniting versioning, tracking, containers, and cloud rollout.",
+      "takeaways": [
+        "Automate reproducible training, registry promotion, and containerized model serving"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-19-1",
+      "moduleId": "MLO-19",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Airflow Tutorial For Beginners (2026) | Apache Airflow Full Course",
+      "instructorOrOrg": "Ansh Lamba",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=IiczxlbQb8s",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DAGs",
+        "Operators",
+        "Scheduling",
+        "Retries & backfills",
+        "Pipeline orchestration"
+      ],
+      "chapters": [],
+      "whyRecommended": "Up-to-date practical Airflow guide for scheduling data ingestion and continuous ML retraining pipelines.",
+      "takeaways": [
+        "Author idempotent, observable DAG pipelines with retries and failure alerts"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-20-1",
+      "moduleId": "MLO-20",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Airflow Tutorial For Beginners (2026) | Apache Airflow Full Course",
+      "instructorOrOrg": "Ansh Lamba",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=IiczxlbQb8s",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DAGs",
+        "Operators",
+        "Scheduling",
+        "Retries & backfills",
+        "Pipeline orchestration"
+      ],
+      "chapters": [],
+      "whyRecommended": "Up-to-date practical Airflow guide for scheduling data ingestion and continuous ML retraining pipelines.",
+      "takeaways": [
+        "Author idempotent, observable DAG pipelines with retries and failure alerts"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-21-1",
+      "moduleId": "MLO-21",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLOps Pipeline with Python, AWS, Docker – YouTube Viewer Sentiment",
+      "instructorOrOrg": "Bappy Ahmed (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gwNPV882tkc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DVC",
+        "MLflow",
+        "Docker",
+        "CI/CD for ML",
+        "Cloud deployment",
+        "Monitoring"
+      ],
+      "chapters": [],
+      "whyRecommended": "End-to-end production MLOps pipeline uniting versioning, tracking, containers, and cloud rollout.",
+      "takeaways": [
+        "Automate reproducible training, registry promotion, and containerized model serving"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-21-2",
+      "moduleId": "MLO-21",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLflow Full Course (MLOps + LLMOps) for beginners | End-to-End Experiments, Tracking & Deployment",
+      "instructorOrOrg": "datageekrj",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=_Ox2Ft0xumE",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Experiment tracking",
+        "Model Registry aliases",
+        "Prompt versioning",
+        "LLMOps evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Bridges classical ML experiment tracking with modern LLM prompt/trace versioning in MLflow.",
+      "takeaways": [
+        "Track experiments, manage model aliases, and roll back degraded models safely"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-22-1",
+      "moduleId": "MLO-22",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLOps Pipeline with Python, AWS, Docker – YouTube Viewer Sentiment",
+      "instructorOrOrg": "Bappy Ahmed (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gwNPV882tkc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "DVC",
+        "MLflow",
+        "Docker",
+        "CI/CD for ML",
+        "Cloud deployment",
+        "Monitoring"
+      ],
+      "chapters": [],
+      "whyRecommended": "End-to-end production MLOps pipeline uniting versioning, tracking, containers, and cloud rollout.",
+      "takeaways": [
+        "Automate reproducible training, registry promotion, and containerized model serving"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-22-2",
+      "moduleId": "MLO-22",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLflow Full Course (MLOps + LLMOps) for beginners | End-to-End Experiments, Tracking & Deployment",
+      "instructorOrOrg": "datageekrj",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=_Ox2Ft0xumE",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Experiment tracking",
+        "Model Registry aliases",
+        "Prompt versioning",
+        "LLMOps evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Bridges classical ML experiment tracking with modern LLM prompt/trace versioning in MLflow.",
+      "takeaways": [
+        "Track experiments, manage model aliases, and roll back degraded models safely"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-23-1",
+      "moduleId": "MLO-23",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Course - Understand Software Performance",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=r8UvWSX3KA8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Traces",
+        "Metrics",
+        "Logs",
+        "OTLP Collector",
+        "Distributed instrumentation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical vendor-neutral observability guide for instrumenting APIs, RAG, and agent pipelines.",
+      "takeaways": [
+        "Emit correlated traces, metrics, and structured logs with OpenTelemetry"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-MLO-23-2",
+      "moduleId": "MLO-23",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLflow Full Course (MLOps + LLMOps) for beginners | End-to-End Experiments, Tracking & Deployment",
+      "instructorOrOrg": "datageekrj",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=_Ox2Ft0xumE",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Experiment tracking",
+        "Model Registry aliases",
+        "Prompt versioning",
+        "LLMOps evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Bridges classical ML experiment tracking with modern LLM prompt/trace versioning in MLflow.",
+      "takeaways": [
+        "Track experiments, manage model aliases, and roll back degraded models safely"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-MLO-13-1",
+      "moduleId": "MLO-13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLflow Official Documentation",
+      "authorOrOrg": "Linux Foundation / MLflow",
+      "resourceType": "official_docs",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "relevantSections": [
+        "Tracking",
+        "Model Registry & Aliases",
+        "LLM Tracing & Evaluation",
+        "Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Track ML/LLM runs, version artifacts, and promote/rollback registered models.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-13-2",
+      "moduleId": "MLO-13",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-14-1",
+      "moduleId": "MLO-14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-MLO-14-2",
+      "moduleId": "MLO-14",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-15-1",
+      "moduleId": "MLO-15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-MLO-15-2",
+      "moduleId": "MLO-15",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-16-1",
+      "moduleId": "MLO-16",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-16-2",
+      "moduleId": "MLO-16",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Kubernetes Official Documentation",
+      "authorOrOrg": "CNCF / Kubernetes",
+      "resourceType": "official_docs",
+      "url": "https://kubernetes.io/docs/home/",
+      "relevantSections": [
+        "Workloads",
+        "Services & Ingress",
+        "Configuration & Secrets",
+        "Probes & Autoscaling"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Deploy, scale, and debug containerized enterprise and GPU services on Kubernetes.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-17-1",
+      "moduleId": "MLO-17",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-17-2",
+      "moduleId": "MLO-17",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Kubernetes Official Documentation",
+      "authorOrOrg": "CNCF / Kubernetes",
+      "resourceType": "official_docs",
+      "url": "https://kubernetes.io/docs/home/",
+      "relevantSections": [
+        "Workloads",
+        "Services & Ingress",
+        "Configuration & Secrets",
+        "Probes & Autoscaling"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Deploy, scale, and debug containerized enterprise and GPU services on Kubernetes.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-18-1",
+      "moduleId": "MLO-18",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLflow Official Documentation",
+      "authorOrOrg": "Linux Foundation / MLflow",
+      "resourceType": "official_docs",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "relevantSections": [
+        "Tracking",
+        "Model Registry & Aliases",
+        "LLM Tracing & Evaluation",
+        "Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Track ML/LLM runs, version artifacts, and promote/rollback registered models.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-19-1",
+      "moduleId": "MLO-19",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Apache Airflow Official Documentation",
+      "authorOrOrg": "Apache Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://airflow.apache.org/docs/",
+      "relevantSections": [
+        "Core Concepts",
+        "TaskFlow API",
+        "Retries & SLAs",
+        "Production Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Orchestrate resilient scheduled data and continuous-training ML DAGs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-19-2",
+      "moduleId": "MLO-19",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLflow Official Documentation",
+      "authorOrOrg": "Linux Foundation / MLflow",
+      "resourceType": "official_docs",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "relevantSections": [
+        "Tracking",
+        "Model Registry & Aliases",
+        "LLM Tracing & Evaluation",
+        "Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Track ML/LLM runs, version artifacts, and promote/rollback registered models.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-20-1",
+      "moduleId": "MLO-20",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Apache Airflow Official Documentation",
+      "authorOrOrg": "Apache Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://airflow.apache.org/docs/",
+      "relevantSections": [
+        "Core Concepts",
+        "TaskFlow API",
+        "Retries & SLAs",
+        "Production Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Orchestrate resilient scheduled data and continuous-training ML DAGs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-20-2",
+      "moduleId": "MLO-20",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "MLflow Official Documentation",
+      "authorOrOrg": "Linux Foundation / MLflow",
+      "resourceType": "official_docs",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "relevantSections": [
+        "Tracking",
+        "Model Registry & Aliases",
+        "LLM Tracing & Evaluation",
+        "Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Track ML/LLM runs, version artifacts, and promote/rollback registered models.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-21-1",
+      "moduleId": "MLO-21",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLflow Official Documentation",
+      "authorOrOrg": "Linux Foundation / MLflow",
+      "resourceType": "official_docs",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "relevantSections": [
+        "Tracking",
+        "Model Registry & Aliases",
+        "LLM Tracing & Evaluation",
+        "Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Track ML/LLM runs, version artifacts, and promote/rollback registered models.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-21-2",
+      "moduleId": "MLO-21",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-22-1",
+      "moduleId": "MLO-22",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "MLflow Official Documentation",
+      "authorOrOrg": "Linux Foundation / MLflow",
+      "resourceType": "official_docs",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "relevantSections": [
+        "Tracking",
+        "Model Registry & Aliases",
+        "LLM Tracing & Evaluation",
+        "Deployment"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Track ML/LLM runs, version artifacts, and promote/rollback registered models.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-22-2",
+      "moduleId": "MLO-22",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-23-1",
+      "moduleId": "MLO-23",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-MLO-23-2",
+      "moduleId": "MLO-23",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-MLO13-L2",
+      "moduleId": "MLO-13",
+      "level": 2,
+      "title": "Containerized / Local Model Rollbacks Deployment Lab",
+      "description": "Run a timed rollback drill reverting a deliberately degraded `@champion` model/prompt in under 2 minutes. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO13-L4",
+      "moduleId": "MLO-13",
+      "level": 4,
+      "title": "Production Model Rollbacks Monitoring & Rollback Drill",
+      "description": "Deploy Model Rollbacks to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO14-L2",
+      "moduleId": "MLO-14",
+      "level": 2,
+      "title": "Containerized / Local GPU Infrastructure (L4 / A100 / H100 / Modal) Deployment Lab",
+      "description": "Calculate $/1M token TCO comparing managed frontier API vs dedicated A100 vs serverless Modal L4 at 3 traffic tiers. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO14-L4",
+      "moduleId": "MLO-14",
+      "level": 4,
+      "title": "Production GPU Infrastructure (L4 / A100 / H100 / Modal) Monitoring & Rollback Drill",
+      "description": "Deploy GPU Infrastructure (L4 / A100 / H100 / Modal) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Scalable Inference Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO15-L2",
+      "moduleId": "MLO-15",
+      "level": 2,
+      "title": "Containerized / Local Distributed Inference (TP / KV-Aware Routing) Deployment Lab",
+      "description": "Configure a vLLM deployment manifest with tensor-parallel sizing and prefix-cache routing strategy. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO15-L4",
+      "moduleId": "MLO-15",
+      "level": 4,
+      "title": "Production Distributed Inference (TP / KV-Aware Routing) Monitoring & Rollback Drill",
+      "description": "Deploy Distributed Inference (TP / KV-Aware Routing) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Scalable Inference Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO16-L2",
+      "moduleId": "MLO-16",
+      "level": 2,
+      "title": "Containerized / Local Kubernetes for ML / GPU (KEDA / startupProbe) Deployment Lab",
+      "description": "Write a production K8s GPU Deployment + KEDA ScaledObject manifest with startupProbe and node affinity. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO16-L4",
+      "moduleId": "MLO-16",
+      "level": 4,
+      "title": "Production Kubernetes for ML / GPU (KEDA / startupProbe) Monitoring & Rollback Drill",
+      "description": "Deploy Kubernetes for ML / GPU (KEDA / startupProbe) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Scalable Inference Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO17-L2",
+      "moduleId": "MLO-17",
+      "level": 2,
+      "title": "Containerized / Local Docker for ML / GPU Deployment Lab",
+      "description": "Build a slim ML serving Dockerfile pulling pinned weights from object storage at startup rather than baking them in. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO17-L4",
+      "moduleId": "MLO-17",
+      "level": 4,
+      "title": "Production Docker for ML / GPU Monitoring & Rollback Drill",
+      "description": "Deploy Docker for ML / GPU to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Model Serving Infrastructure.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO18-L2",
+      "moduleId": "MLO-18",
+      "level": 2,
+      "title": "Containerized / Local MLflow Deployment Lab",
+      "description": "Deploy MLflow backed by Postgres + S3/MinIO and automate model promotion via Python client. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO18-L4",
+      "moduleId": "MLO-18",
+      "level": 4,
+      "title": "Production MLflow Monitoring & Rollback Drill",
+      "description": "Deploy MLflow to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO19-L2",
+      "moduleId": "MLO-19",
+      "level": 2,
+      "title": "Containerized / Local Kubeflow Pipelines (KFP v2) Deployment Lab",
+      "description": "Author a 4-component KFP v2 pipeline YAML compiling data prep, training, eval, and conditional registration. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO19-L4",
+      "moduleId": "MLO-19",
+      "level": 4,
+      "title": "Production Kubeflow Pipelines (KFP v2) Monitoring & Rollback Drill",
+      "description": "Deploy Kubeflow Pipelines (KFP v2) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for End-to-End MLOps Pipeline.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO20-L2",
+      "moduleId": "MLO-20",
+      "level": 2,
+      "title": "Containerized / Local Apache Airflow (Prefect / Dagster) Deployment Lab",
+      "description": "Schedule a daily incremental RAG sync + drift evaluation DAG with failure alerting. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO20-L4",
+      "moduleId": "MLO-20",
+      "level": 4,
+      "title": "Production Apache Airflow (Prefect / Dagster) Monitoring & Rollback Drill",
+      "description": "Deploy Apache Airflow (Prefect / Dagster) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for End-to-End MLOps Pipeline.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO21-L2",
+      "moduleId": "MLO-21",
+      "level": 2,
+      "title": "Containerized / Local Weights & Biases (W&B & Weave) Deployment Lab",
+      "description": "Log an Optuna sweep and a Weave LLM evaluation board comparing two prompt/model builds. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO21-L4",
+      "moduleId": "MLO-21",
+      "level": 4,
+      "title": "Production Weights & Biases (W&B & Weave) Monitoring & Rollback Drill",
+      "description": "Deploy Weights & Biases (W&B & Weave) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO22-L2",
+      "moduleId": "MLO-22",
+      "level": 2,
+      "title": "Containerized / Local Cloud AI Services (Bedrock / Vertex / Azure AI Foundry) Deployment Lab",
+      "description": "Invoke Claude/Gemini via IAM-authenticated Bedrock or Vertex AI private endpoint with logging and spend tags. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO22-L4",
+      "moduleId": "MLO-22",
+      "level": 4,
+      "title": "Production Cloud AI Services (Bedrock / Vertex / Azure AI Foundry) Monitoring & Rollback Drill",
+      "description": "Deploy Cloud AI Services (Bedrock / Vertex / Azure AI Foundry) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Secure Enterprise AI Architecture.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO23-L2",
+      "moduleId": "MLO-23",
+      "level": 2,
+      "title": "Containerized / Local Production Model & LLM Observability (Langfuse / Phoenix) Deployment Lab",
+      "description": "Self-host Langfuse via Docker Compose, capture agent/RAG traces, and export failed traces into a golden eval dataset. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-MLO23-L4",
+      "moduleId": "MLO-23",
+      "level": 4,
+      "title": "Production Production Model & LLM Observability (Langfuse / Phoenix) Monitoring & Rollback Drill",
+      "description": "Deploy Production Model & LLM Observability (Langfuse / Phoenix) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Model Monitoring Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    }
+  ]
+}

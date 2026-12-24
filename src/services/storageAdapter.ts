@@ -12,6 +12,7 @@ import type {
   UserSettings,
   WeeklyPlanProgress,
 } from '@/types/fde';
+import { createEmptyMasteryState, type MasteryUserState } from '@/types/learning';
 
 export type BackendMode = 'sqlite-api' | 'supabase' | 'local-vault';
 
@@ -40,6 +41,7 @@ export interface DataRepository {
   deleteSession(token: string, userId: string, sessionId: string): Promise<void>;
   addConstructionEvent(token: string, userId: string, event: ConstructionEvent): Promise<void>;
   saveSettings(token: string, userId: string, settings: UserSettings): Promise<void>;
+  saveMastery(token: string, userId: string, mastery: MasteryUserState): Promise<void>;
   importState(token: string, userId: string, state: UserCareerState): Promise<UserCareerState>;
   resetState(token: string, userId: string): Promise<UserCareerState>;
 }
@@ -62,6 +64,7 @@ export function createEmptyCareerState(): UserCareerState {
       lightingPreset: 'daylight',
       showBlueprintHints: true,
     },
+    mastery: createEmptyMasteryState(),
   };
 }
 
@@ -129,7 +132,12 @@ class SqliteApiRepository implements DataRepository {
 
   async loadState(token: string): Promise<UserCareerState> {
     const data = await this.request<{ state: UserCareerState }>('/api/state', {}, token);
-    return { ...createEmptyCareerState(), ...data.state };
+    const empty = createEmptyCareerState();
+    return {
+      ...empty,
+      ...data.state,
+      mastery: { ...createEmptyMasteryState(), ...(data.state?.mastery || {}) },
+    };
   }
 
   async saveSkill(token: string, _userId: string, progress: SkillProgress): Promise<void> {
@@ -204,6 +212,10 @@ class SqliteApiRepository implements DataRepository {
     await this.request('/api/state/settings', { method: 'PUT', body: JSON.stringify(settings) }, token);
   }
 
+  async saveMastery(token: string, _userId: string, mastery: MasteryUserState): Promise<void> {
+    await this.request('/api/state/mastery', { method: 'PUT', body: JSON.stringify(mastery) }, token);
+  }
+
   async importState(token: string, _userId: string, state: UserCareerState): Promise<UserCareerState> {
     const data = await this.request<{ state: UserCareerState }>(
       '/api/state/import',
@@ -264,7 +276,12 @@ class LocalVaultRepository implements DataRepository {
     try {
       const raw = localStorage.getItem(`${VAULT_STATE_PREFIX}${userId}`);
       if (!raw) return createEmptyCareerState();
-      return { ...createEmptyCareerState(), ...JSON.parse(raw) };
+      const parsed = JSON.parse(raw);
+      return {
+        ...createEmptyCareerState(),
+        ...parsed,
+        mastery: { ...createEmptyMasteryState(), ...(parsed?.mastery || {}) },
+      };
     } catch {
       return createEmptyCareerState();
     }
@@ -403,6 +420,12 @@ class LocalVaultRepository implements DataRepository {
   async saveSettings(_token: string, userId: string, settings: UserSettings): Promise<void> {
     const st = this.readUserState(userId);
     st.settings = settings;
+    this.writeUserState(userId, st);
+  }
+
+  async saveMastery(_token: string, userId: string, mastery: MasteryUserState): Promise<void> {
+    const st = this.readUserState(userId);
+    st.mastery = mastery;
     this.writeUserState(userId, st);
   }
 

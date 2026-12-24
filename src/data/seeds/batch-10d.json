@@ -1,0 +1,4005 @@
+{
+  "batchMeta": {
+    "batchId": "10D",
+    "name": "AI Consulting",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "CON-01",
+      "CON-02",
+      "CON-03",
+      "CON-04",
+      "CON-05",
+      "CON-06",
+      "CON-07",
+      "CON-08",
+      "CON-09",
+      "CON-10",
+      "CON-11",
+      "CON-12",
+      "CON-13",
+      "CON-14",
+      "CON-15"
+    ]
+  },
+  "modules": [
+    {
+      "id": "CON-01",
+      "pdfCode": "CON-01",
+      "skillName": "AI Readiness Assessments",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Diagnostics",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Immediately tells leadership whether they can ship an AI agent next month or must fix data/SSO foundations first.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Enterprise AI Readiness Assessment.",
+        "expectedOutcome": "Operate and hand off AI Readiness Assessments in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Readiness Assessments",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Readiness Assessments impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Readiness Assessments",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Readiness Assessments",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise AI Readiness Assessment"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Immediately tells leadership whether they can ship an AI agent next month or must fix data/SSO foundations first",
+          "Executing client-ready deliverables inside Enterprise AI Readiness Assessment"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-01"
+    },
+    {
+      "id": "CON-02",
+      "pdfCode": "CON-02",
+      "skillName": "Business Problem Identification (AI Lens)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Diagnostics",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Stops teams from forcing LLMs onto deterministic arithmetic or zero-tolerance workflows without guardrails.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Enterprise AI Readiness Assessment.",
+        "expectedOutcome": "Operate and hand off Business Problem Identification (AI Lens) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Business Problem Identification (AI Lens)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Business Problem Identification (AI Lens) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Business Problem Identification (AI Lens)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Business Problem Identification (AI Lens)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise AI Readiness Assessment"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Stops teams from forcing LLMs onto deterministic arithmetic or zero-tolerance workflows without guardrails",
+          "Executing client-ready deliverables inside Enterprise AI Readiness Assessment"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-02"
+    },
+    {
+      "id": "CON-03",
+      "pdfCode": "CON-03",
+      "skillName": "AI Opportunity Mapping",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Strategy",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Identifies the ideal low-risk, high-visibility lighthouse pilot that builds executive sponsorship for broader transformation.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Enterprise AI Readiness Assessment.",
+        "expectedOutcome": "Operate and hand off AI Opportunity Mapping in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Opportunity Mapping",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Opportunity Mapping impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Opportunity Mapping",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Opportunity Mapping",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise AI Readiness Assessment"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Identifies the ideal low-risk, high-visibility lighthouse pilot that builds executive sponsorship for broader transformation",
+          "Executing client-ready deliverables inside Enterprise AI Readiness Assessment"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-03"
+    },
+    {
+      "id": "CON-04",
+      "pdfCode": "CON-04",
+      "skillName": "AI Feasibility Studies",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Validation",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-C01",
+        "AI-I04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Replaces slideware speculation with empirical proof on the client real data.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Client Problem-to-Solution Case Study.",
+        "expectedOutcome": "Operate and hand off AI Feasibility Studies in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Feasibility Studies",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Feasibility Studies impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Feasibility Studies",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Feasibility Studies",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Replaces slideware speculation with empirical proof on the client real data",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-04"
+    },
+    {
+      "id": "CON-05",
+      "pdfCode": "CON-05",
+      "skillName": "AI Solution Design",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Design",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-04",
+        "ARCH-14"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Bridges executive strategy directly into executable engineering backlog.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off AI Solution Design in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Solution Design",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Solution Design impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Solution Design",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Solution Design",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Bridges executive strategy directly into executable engineering backlog",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-05"
+    },
+    {
+      "id": "CON-06",
+      "pdfCode": "CON-06",
+      "skillName": "AI Adoption Strategies",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Adoption",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Technology that sits unused has 0% ROI regardless of how impressive the architecture is.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off AI Adoption Strategies in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Adoption Strategies",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Adoption Strategies impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Adoption Strategies",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Adoption Strategies",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Technology that sits unused has 0% ROI regardless of how impressive the architecture is",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-06"
+    },
+    {
+      "id": "CON-07",
+      "pdfCode": "CON-07",
+      "skillName": "AI Transformation (Operating Model)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Strategy",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Helps VP/CTO clients scale from 1 successful pilot to 10 governed production AI systems.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off AI Transformation (Operating Model) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Transformation (Operating Model)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Transformation (Operating Model) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Transformation (Operating Model)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Transformation (Operating Model)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Helps VP/CTO clients scale from 1 successful pilot to 10 governed production AI systems",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-07"
+    },
+    {
+      "id": "CON-08",
+      "pdfCode": "CON-08",
+      "skillName": "AI Cost Analysis (All Hidden Costs)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Economics",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-C04",
+        "AI-I11"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Naive API-only estimates understate true 12-month cost by 3–5x, eroding trust when bills arrive.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI ROI Analysis.",
+        "expectedOutcome": "Operate and hand off AI Cost Analysis (All Hidden Costs) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Cost Analysis (All Hidden Costs)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Cost Analysis (All Hidden Costs) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Cost Analysis (All Hidden Costs)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Cost Analysis (All Hidden Costs)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI ROI Analysis"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Naive API-only estimates understate true 12-month cost by 3–5x, eroding trust when bills arrive",
+          "Executing client-ready deliverables inside AI ROI Analysis"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-08"
+    },
+    {
+      "id": "CON-09",
+      "pdfCode": "CON-09",
+      "skillName": "ROI Measurement (Ramp & Rework)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Economics",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-08",
+        "CFP-D03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Directly audited in Readiness Competency #19 (Editable ROI/payback model + readiness report).",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI ROI Analysis.",
+        "expectedOutcome": "Operate and hand off ROI Measurement (Ramp & Rework) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of ROI Measurement (Ramp & Rework)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How ROI Measurement (Ramp & Rework) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "ROI Measurement (Ramp & Rework)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for ROI Measurement (Ramp & Rework)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI ROI Analysis"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Directly audited in Readiness Competency #19 (Editable ROI/payback model + readiness report)",
+          "Executing client-ready deliverables inside AI ROI Analysis"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-09"
+    },
+    {
+      "id": "CON-10",
+      "pdfCode": "CON-10",
+      "skillName": "AI Governance (NIST / ISO 42001 / EU AI Act / DPDP)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Governance",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I15",
+        "ARCH-15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Governance accelerates enterprise sales when presented proactively as a ready-made blueprint.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Enterprise AI Readiness Assessment.",
+        "expectedOutcome": "Operate and hand off AI Governance (NIST / ISO 42001 / EU AI Act / DPDP) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Governance (NIST / ISO 42001 / EU AI Act / DPDP)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Governance (NIST / ISO 42001 / EU AI Act / DPDP) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Governance (NIST / ISO 42001 / EU AI Act / DPDP)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Governance (NIST / ISO 42001 / EU AI Act / DPDP)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise AI Readiness Assessment"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Governance accelerates enterprise sales when presented proactively as a ready-made blueprint",
+          "Executing client-ready deliverables inside Enterprise AI Readiness Assessment"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-10"
+    },
+    {
+      "id": "CON-11",
+      "pdfCode": "CON-11",
+      "skillName": "Enterprise AI Integration (Consulting Strategy)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Integration",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-D08",
+        "ARCH-10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Clients constantly ask \"Why build this instead of turning on Salesforce/Microsoft Copilot?\" — FDEs need crisp, honest answers.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off Enterprise AI Integration (Consulting Strategy) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Enterprise AI Integration (Consulting Strategy)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Enterprise AI Integration (Consulting Strategy) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Enterprise AI Integration (Consulting Strategy)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Enterprise AI Integration (Consulting Strategy)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Clients constantly ask \"Why build this instead of turning on Salesforce/Microsoft Copilot?\" — FDEs need crisp, honest answers",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-11"
+    },
+    {
+      "id": "CON-12",
+      "pdfCode": "CON-12",
+      "skillName": "Client Advisory",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Advisory",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B07",
+        "CON-05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Honest technical pushback creates enduring executive loyalty and repeat multi-year expansions.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off Client Advisory in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Client Advisory",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Client Advisory impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Client Advisory",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Client Advisory",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Honest technical pushback creates enduring executive loyalty and repeat multi-year expansions",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-12"
+    },
+    {
+      "id": "CON-13",
+      "pdfCode": "CON-13",
+      "skillName": "AI Product Strategy (Moats & Pricing)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Product",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enables FDEs to advise SaaS/enterprise product leaders and feed strategic product insights back to core R&D.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off AI Product Strategy (Moats & Pricing) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Product Strategy (Moats & Pricing)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Product Strategy (Moats & Pricing) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Product Strategy (Moats & Pricing)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Product Strategy (Moats & Pricing)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Enables FDEs to advise SaaS/enterprise product leaders and feed strategic product insights back to core R&D",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-13"
+    },
+    {
+      "id": "CON-14",
+      "pdfCode": "CON-14",
+      "skillName": "Change Management (ADKAR)",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Adoption",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Fear of job displacement quietly sabotages AI pilots unless FDEs partner with leadership on transparent human-augmentation framing.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in AI Transformation Proposal.",
+        "expectedOutcome": "Operate and hand off Change Management (ADKAR) in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Change Management (ADKAR)",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Change Management (ADKAR) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Change Management (ADKAR)",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Change Management (ADKAR)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Fear of job displacement quietly sabotages AI pilots unless FDEs partner with leadership on transparent human-augmentation framing",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-14"
+    },
+    {
+      "id": "CON-15",
+      "pdfCode": "CON-15",
+      "skillName": "AI Risk Assessment",
+      "pillar": "ai_consulting",
+      "domain": "AI Consulting",
+      "topic": "Risk",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CON-10",
+        "CFP-C07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Demonstrates mature enterprise judgment required for C-suite and legal approval.",
+        "realWorldUsage": "Critical overlapping FDE specialization applied in Enterprise AI Readiness Assessment.",
+        "expectedOutcome": "Operate and hand off AI Risk Assessment in live client environments with automated checks, SLOs, and verified runbooks."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of AI Risk Assessment",
+          "Translating business ambiguity in AI Consulting into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How AI Risk Assessment impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "AI Risk Assessment",
+          "AI Consulting",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for AI Risk Assessment",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise AI Readiness Assessment"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Demonstrates mature enterprise judgment required for C-suite and legal approval",
+          "Executing client-ready deliverables inside Enterprise AI Readiness Assessment"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CON-15"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-CON-01-1",
+      "moduleId": "CON-01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-01-2",
+      "moduleId": "CON-01",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-02-1",
+      "moduleId": "CON-02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-02-2",
+      "moduleId": "CON-02",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-03-1",
+      "moduleId": "CON-03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-03-2",
+      "moduleId": "CON-03",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-04-1",
+      "moduleId": "CON-04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-04-2",
+      "moduleId": "CON-04",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-05-1",
+      "moduleId": "CON-05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-05-2",
+      "moduleId": "CON-05",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-06-1",
+      "moduleId": "CON-06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-06-2",
+      "moduleId": "CON-06",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-07-1",
+      "moduleId": "CON-07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-07-2",
+      "moduleId": "CON-07",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-08-1",
+      "moduleId": "CON-08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-08-2",
+      "moduleId": "CON-08",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-09-1",
+      "moduleId": "CON-09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-09-2",
+      "moduleId": "CON-09",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-10-1",
+      "moduleId": "CON-10",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-10-2",
+      "moduleId": "CON-10",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-11-1",
+      "moduleId": "CON-11",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-11-2",
+      "moduleId": "CON-11",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-12-1",
+      "moduleId": "CON-12",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-12-2",
+      "moduleId": "CON-12",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-13-1",
+      "moduleId": "CON-13",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-13-2",
+      "moduleId": "CON-13",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-14-1",
+      "moduleId": "CON-14",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-14-2",
+      "moduleId": "CON-14",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-15-1",
+      "moduleId": "CON-15",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CON-15-2",
+      "moduleId": "CON-15",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-CON-01-1",
+      "moduleId": "CON-01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-01-2",
+      "moduleId": "CON-01",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-02-1",
+      "moduleId": "CON-02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-02-2",
+      "moduleId": "CON-02",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-03-1",
+      "moduleId": "CON-03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-03-2",
+      "moduleId": "CON-03",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-04-1",
+      "moduleId": "CON-04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-04-2",
+      "moduleId": "CON-04",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-05-1",
+      "moduleId": "CON-05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-05-2",
+      "moduleId": "CON-05",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-06-1",
+      "moduleId": "CON-06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-06-2",
+      "moduleId": "CON-06",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-07-1",
+      "moduleId": "CON-07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-07-2",
+      "moduleId": "CON-07",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-08-1",
+      "moduleId": "CON-08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-08-2",
+      "moduleId": "CON-08",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-09-1",
+      "moduleId": "CON-09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-09-2",
+      "moduleId": "CON-09",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-10-1",
+      "moduleId": "CON-10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-10-2",
+      "moduleId": "CON-10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+      "relevantSections": [
+        "Prompt Injection",
+        "Sensitive Information Disclosure",
+        "Excessive Agency",
+        "Vector Weaknesses"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Threat-model and mitigate every top security risk in production AI deployments.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-11-1",
+      "moduleId": "CON-11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-11-2",
+      "moduleId": "CON-11",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-12-1",
+      "moduleId": "CON-12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-12-2",
+      "moduleId": "CON-12",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-13-1",
+      "moduleId": "CON-13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-13-2",
+      "moduleId": "CON-13",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-14-1",
+      "moduleId": "CON-14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-14-2",
+      "moduleId": "CON-14",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-15-1",
+      "moduleId": "CON-15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CON-15-2",
+      "moduleId": "CON-15",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+      "relevantSections": [
+        "Prompt Injection",
+        "Sensitive Information Disclosure",
+        "Excessive Agency",
+        "Vector Weaknesses"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Threat-model and mitigate every top security risk in production AI deployments.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-CON01-L2",
+      "moduleId": "CON-01",
+      "level": 2,
+      "title": "AI Readiness Assessments Client Deliverable & Artifact",
+      "description": "Score a realistic enterprise across 6 readiness pillars, plot a radar profile, and author a 30/60/90-day remediation plan. Deliver a concrete, client-ready AI Consulting artifact tied to Enterprise AI Readiness Assessment.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON01-L4",
+      "moduleId": "CON-01",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Readiness Assessments)",
+      "description": "Simulate presenting your AI Readiness Assessments deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON02-L2",
+      "moduleId": "CON-02",
+      "level": 2,
+      "title": "Business Problem Identification (AI Lens) Client Deliverable & Artifact",
+      "description": "Filter 10 executive AI requests into \"Deterministic Code\", \"Classical ML\", \"RAG/Agent + HITL\", or \"Skip\". Deliver a concrete, client-ready AI Consulting artifact tied to Enterprise AI Readiness Assessment.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON02-L4",
+      "moduleId": "CON-02",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Business Problem Identification (AI Lens))",
+      "description": "Simulate presenting your Business Problem Identification (AI Lens) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON03-L2",
+      "moduleId": "CON-03",
+      "level": 2,
+      "title": "AI Opportunity Mapping Client Deliverable & Artifact",
+      "description": "Map 8 cross-functional opportunities into Quick Wins, Strategic Bets, Foundation Builders, and Deprioritized. Deliver a concrete, client-ready AI Consulting artifact tied to Enterprise AI Readiness Assessment.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON03-L4",
+      "moduleId": "CON-03",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Opportunity Mapping)",
+      "description": "Simulate presenting your AI Opportunity Mapping deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON04-L2",
+      "moduleId": "CON-04",
+      "level": 2,
+      "title": "AI Feasibility Studies Client Deliverable & Artifact",
+      "description": "Deliver a 2-day empirical feasibility study report with sample accuracy metrics and integration blocker log. Deliver a concrete, client-ready AI Consulting artifact tied to Client Problem-to-Solution Case Study.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON04-L4",
+      "moduleId": "CON-04",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Feasibility Studies)",
+      "description": "Simulate presenting your AI Feasibility Studies deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON05-L2",
+      "moduleId": "CON-05",
+      "level": 2,
+      "title": "AI Solution Design Client Deliverable & Artifact",
+      "description": "Create an end-to-end solution blueprint pairing To-Be human workflow with technical architecture and eval plan. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON05-L4",
+      "moduleId": "CON-05",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Solution Design)",
+      "description": "Simulate presenting your AI Solution Design deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON06-L2",
+      "moduleId": "CON-06",
+      "level": 2,
+      "title": "AI Adoption Strategies Client Deliverable & Artifact",
+      "description": "Design a 90-day adoption playbook defining champion selection, weekly office hours, and adoption KPI triggers. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON06-L4",
+      "moduleId": "CON-06",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Adoption Strategies)",
+      "description": "Simulate presenting your AI Adoption Strategies deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON07-L2",
+      "moduleId": "CON-07",
+      "level": 2,
+      "title": "AI Transformation (Operating Model) Client Deliverable & Artifact",
+      "description": "Draft a 6-slide executive Wave 1/2/3 transformation proposal including CoE operating model. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON07-L4",
+      "moduleId": "CON-07",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Transformation (Operating Model))",
+      "description": "Simulate presenting your AI Transformation (Operating Model) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON08-L2",
+      "moduleId": "CON-08",
+      "level": 2,
+      "title": "AI Cost Analysis (All Hidden Costs) Client Deliverable & Artifact",
+      "description": "Itemize every hidden cost line in a 12-month TCO sheet comparing API vs self-hosted GPU break-even. Deliver a concrete, client-ready AI Consulting artifact tied to AI ROI Analysis.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON08-L4",
+      "moduleId": "CON-08",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Cost Analysis (All Hidden Costs))",
+      "description": "Simulate presenting your AI Cost Analysis (All Hidden Costs) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON09-L2",
+      "moduleId": "CON-09",
+      "level": 2,
+      "title": "ROI Measurement (Ramp & Rework) Client Deliverable & Artifact",
+      "description": "Build an editable 12-month ROI & payback model factoring adoption ramp and 8% human rework rate. Deliver a concrete, client-ready AI Consulting artifact tied to AI ROI Analysis.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON09-L4",
+      "moduleId": "CON-09",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (ROI Measurement (Ramp & Rework))",
+      "description": "Simulate presenting your ROI Measurement (Ramp & Rework) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON10-L2",
+      "moduleId": "CON-10",
+      "level": 2,
+      "title": "AI Governance (NIST / ISO 42001 / EU AI Act / DPDP) Client Deliverable & Artifact",
+      "description": "Draft a 1-page AI Governance Policy matrix mapping risk tiers to required eval, security, and HITL gates. Deliver a concrete, client-ready AI Consulting artifact tied to Enterprise AI Readiness Assessment.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON10-L4",
+      "moduleId": "CON-10",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Governance (NIST / ISO 42001 / EU AI Act / DPDP))",
+      "description": "Simulate presenting your AI Governance (NIST / ISO 42001 / EU AI Act / DPDP) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON11-L2",
+      "moduleId": "CON-11",
+      "level": 2,
+      "title": "Enterprise AI Integration (Consulting Strategy) Client Deliverable & Artifact",
+      "description": "Write a 1-page Build vs Buy comparison showing where off-the-shelf copilots suffice vs where custom FDE systems win. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON11-L4",
+      "moduleId": "CON-11",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Enterprise AI Integration (Consulting Strategy))",
+      "description": "Simulate presenting your Enterprise AI Integration (Consulting Strategy) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON12-L2",
+      "moduleId": "CON-12",
+      "level": 2,
+      "title": "Client Advisory Client Deliverable & Artifact",
+      "description": "Draft an executive advisory memo recommending pausing an unsafe autonomous deployment until eval/ACL gaps close. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON12-L4",
+      "moduleId": "CON-12",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Client Advisory)",
+      "description": "Simulate presenting your Client Advisory deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON13-L2",
+      "moduleId": "CON-13",
+      "level": 2,
+      "title": "AI Product Strategy (Moats & Pricing) Client Deliverable & Artifact",
+      "description": "Analyze seat vs token-consumption vs per-resolved-ticket outcome pricing for an AI support product. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON13-L4",
+      "moduleId": "CON-13",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Product Strategy (Moats & Pricing))",
+      "description": "Simulate presenting your AI Product Strategy (Moats & Pricing) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON14-L2",
+      "moduleId": "CON-14",
+      "level": 2,
+      "title": "Change Management (ADKAR) Client Deliverable & Artifact",
+      "description": "Create an ADKAR change-management checklist for rolling out an AI underwriting copilot to 150 analysts. Deliver a concrete, client-ready AI Consulting artifact tied to AI Transformation Proposal.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON14-L4",
+      "moduleId": "CON-14",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Change Management (ADKAR))",
+      "description": "Simulate presenting your Change Management (ADKAR) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON15-L2",
+      "moduleId": "CON-15",
+      "level": 2,
+      "title": "AI Risk Assessment Client Deliverable & Artifact",
+      "description": "Complete a 10-risk enterprise AI risk register with likelihood, impact, technical control, and residual risk owner. Deliver a concrete, client-ready AI Consulting artifact tied to Enterprise AI Readiness Assessment.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CON15-L4",
+      "moduleId": "CON-15",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (AI Risk Assessment)",
+      "description": "Simulate presenting your AI Risk Assessment deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    }
+  ]
+}

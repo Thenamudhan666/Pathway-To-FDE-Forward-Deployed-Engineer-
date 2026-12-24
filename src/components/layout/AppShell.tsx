@@ -1,16 +1,22 @@
 import React, { useState } from 'react';
 import {
+  ArrowRight,
   Award,
+  BookOpen,
   Brain,
   Briefcase,
   Building2,
   CalendarRange,
   CheckSquare,
+  ClipboardCheck,
   Code2,
   Compass,
   Cpu,
+  Dumbbell,
   FlaskConical,
   FolderKanban,
+  GraduationCap,
+  Hammer,
   History,
   LayoutDashboard,
   LogIn,
@@ -19,30 +25,46 @@ import {
   Menu,
   MessageSquareCode,
   Network,
+  PlayCircle,
+  RefreshCw,
   Settings,
   ShieldCheck,
   Sparkles,
   Users,
   X,
 } from 'lucide-react';
+import { WINGS_BY_ID } from '@/data/wings';
 import { useCareerStore } from '@/store/useCareerStore';
 
 export interface NavItem {
   path: string;
   label: string;
   icon: React.ComponentType<{ className?: string; style?: React.CSSProperties }>;
-  group: 'HEADQUARTERS' | 'SIX COMPETENCY WINGS' | 'DELIVERY & VALIDATION' | 'OPERATIONS';
+  group:
+    | 'HEADQUARTERS'
+    | 'MASTERY ENGINE'
+    | 'SIX COMPETENCY WINGS'
+    | 'DELIVERY & VALIDATION'
+    | 'OPERATIONS';
   accent?: string;
 }
 
 export const NAV_ITEMS: NavItem[] = [
-  // 1-4: Headquarters
+  // Headquarters
   { path: '/', label: 'Home — Building Construction', icon: Building2, group: 'HEADQUARTERS' },
   { path: '/dashboard', label: 'Career Dashboard', icon: LayoutDashboard, group: 'HEADQUARTERS' },
   { path: '/explore', label: 'Explore Building', icon: Compass, group: 'HEADQUARTERS' },
   { path: '/roadmap', label: 'FDE Master Roadmap', icon: Map, group: 'HEADQUARTERS' },
 
-  // 5-10: Six Competency Wings
+  // Mastery Engine (Learning, Practice & Engineering Mastery)
+  { path: '/learn', label: 'Curriculum Studios (371)', icon: GraduationCap, group: 'MASTERY ENGINE', accent: '#60A5FA' },
+  { path: '/watch-read', label: 'Watch & Read Library', icon: PlayCircle, group: 'MASTERY ENGINE', accent: '#F87171' },
+  { path: '/practice', label: 'Training Ground', icon: Dumbbell, group: 'MASTERY ENGINE', accent: '#FBBF24' },
+  { path: '/assignments', label: 'Assignments & 4 Builds', icon: BookOpen, group: 'MASTERY ENGINE', accent: '#A78BFA' },
+  { path: '/revision', label: 'Smart Revision Centre', icon: RefreshCw, group: 'MASTERY ENGINE', accent: '#34D399' },
+  { path: '/assessments', label: 'Verification Gates & Quiz', icon: ClipboardCheck, group: 'MASTERY ENGINE', accent: '#38BDF8' },
+
+  // Six Competency Wings
   { path: '/wing/sde', label: 'Software Engineering', icon: Code2, group: 'SIX COMPETENCY WINGS', accent: '#3B82F6' },
   { path: '/wing/ai', label: 'AI Solutionist', icon: Brain, group: 'SIX COMPETENCY WINGS', accent: '#8B5CF6' },
   { path: '/wing/customer', label: 'Customer-Facing Partner', icon: Users, group: 'SIX COMPETENCY WINGS', accent: '#D99B52' },
@@ -50,21 +72,22 @@ export const NAV_ITEMS: NavItem[] = [
   { path: '/wing/architecture', label: 'Solutions Architecture', icon: Network, group: 'SIX COMPETENCY WINGS', accent: '#6366F1' },
   { path: '/wing/consulting', label: 'AI Consulting', icon: Briefcase, group: 'SIX COMPETENCY WINGS', accent: '#10B981' },
 
-  // 11-16: Delivery & Validation
-  { path: '/projects', label: 'Projects', icon: FolderKanban, group: 'DELIVERY & VALIDATION' },
+  // Delivery & Validation
+  { path: '/projects', label: 'Projects (37)', icon: FolderKanban, group: 'DELIVERY & VALIDATION' },
   { path: '/certifications', label: 'Certifications', icon: Award, group: 'DELIVERY & VALIDATION' },
   { path: '/labs', label: 'Practical Labs', icon: FlaskConical, group: 'DELIVERY & VALIDATION' },
   { path: '/interviews', label: 'Interview Preparation', icon: MessageSquareCode, group: 'DELIVERY & VALIDATION' },
   { path: '/plan', label: '52-Week Plan', icon: CalendarRange, group: 'DELIVERY & VALIDATION' },
   { path: '/readiness', label: 'Career Readiness', icon: ShieldCheck, group: 'DELIVERY & VALIDATION' },
 
-  // 17-18: Operations
+  // Operations
   { path: '/history', label: 'Learning History', icon: History, group: 'OPERATIONS' },
   { path: '/settings', label: 'Settings', icon: Settings, group: 'OPERATIONS' },
 ];
 
 const NAV_GROUPS: NavItem['group'][] = [
   'HEADQUARTERS',
+  'MASTERY ENGINE',
   'SIX COMPETENCY WINGS',
   'DELIVERY & VALIDATION',
   'OPERATIONS',
@@ -83,7 +106,18 @@ export const AppShell: React.FC<AppShellProps> = ({
   onOpenAuth,
   children,
 }) => {
-  const { evaluation, user, logout, backendMode, notifications, dismissNotification } = useCareerStore();
+  const {
+    evaluation,
+    user,
+    logout,
+    backendMode,
+    notifications,
+    dismissNotification,
+    activeConstructionWork,
+    clearActiveConstructionWork,
+    requestFocusOnSite,
+    requestFinalLook,
+  } = useCareerStore();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const isFullViewportScene = currentPath === '/' || currentPath === '/explore';
@@ -120,7 +154,10 @@ export const AppShell: React.FC<AppShellProps> = ({
               <div className="space-y-0.5">
                 {NAV_ITEMS.filter((item) => item.group === grp).map((item) => {
                   const Icon = item.icon;
-                  const active = currentPath === item.path;
+                  const active =
+                    currentPath === item.path ||
+                    (item.path === '/learn' && currentPath.startsWith('/learn/')) ||
+                    (item.path === '/plan' && currentPath === '/weekly-roadmap');
                   return (
                     <button
                       key={item.path}
@@ -292,10 +329,11 @@ export const AppShell: React.FC<AppShellProps> = ({
         {/* Page Viewport */}
         <main className={`relative min-h-0 flex-1 ${isFullViewportScene ? 'overflow-hidden' : 'overflow-y-auto arch-grid-bg'}`}>
           {children}
+        </main>
 
-          {/* Architectural Upgrade Toast Notifications */}
-          {notifications.length > 0 && (
-            <div className="pointer-events-none fixed bottom-4 right-4 z-40 flex w-80 max-w-[90vw] flex-col gap-2">
+        {/* Live Construction Progress & Upgrade Notifications (mounted outside scrolling main so inline YouTube iframes never occlude it) */}
+        {(notifications.length > 0 || (activeConstructionWork && currentPath !== '/' && currentPath !== '/explore')) && (
+          <div className="pointer-events-none fixed bottom-4 right-4 z-[90] flex w-96 max-w-[92vw] flex-col gap-2.5">
               {notifications.map((n) => (
                 <div
                   key={n.id}
@@ -320,9 +358,103 @@ export const AppShell: React.FC<AppShellProps> = ({
                   </button>
                 </div>
               ))}
+
+              {/* Active Site Construction Card shown whenever user logs progress on curriculum/project/lab/cert pages */}
+              {activeConstructionWork && currentPath !== '/' && currentPath !== '/explore' && (
+                <div className="pointer-events-auto arch-panel rounded-2xl border-amber-400/50 p-4 shadow-2xl">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-500/20 text-amber-300">
+                        <Hammer className="h-3.5 w-3.5 animate-pulse" />
+                      </div>
+                      <div>
+                        <div className="flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-amber-300">
+                          <span className="h-1.5 w-1.5 animate-ping rounded-full bg-amber-400" />
+                          CONSTRUCTION WORK IN PROGRESS
+                        </div>
+                        <div className="text-xs font-bold text-white">
+                          {activeConstructionWork.wingId === 'core'
+                            ? 'Central Core Atrium'
+                            : WINGS_BY_ID[activeConstructionWork.wingId].name}
+                        </div>
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={clearActiveConstructionWork}
+                      className="text-slate-500 hover:text-white"
+                      aria-label="Close construction status card"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                    </button>
+                  </div>
+
+                  <p className="mt-2 text-xs text-slate-200">
+                    <strong>{activeConstructionWork.sourceLabel}</strong> — {activeConstructionWork.actionLabel}
+                  </p>
+
+                  {/* Live Delta Progress Bars */}
+                  <div className="mt-3 space-y-2 rounded-xl bg-black/30 p-2.5">
+                    <div>
+                      <div className="flex items-center justify-between font-mono text-[10px]">
+                        <span className="text-slate-400">WING PROGRESS</span>
+                        <span className="text-slate-200">
+                          {activeConstructionWork.prevWingPct}% →{' '}
+                          <strong className="text-emerald-300">{activeConstructionWork.nextWingPct}%</strong>
+                        </span>
+                      </div>
+                      <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
+                        <div
+                          className="h-full rounded-full bg-gradient-to-r from-amber-400 to-blue-400 transition-all duration-700"
+                          style={{ width: `${Math.max(4, activeConstructionWork.nextWingPct)}%` }}
+                        />
+                      </div>
+                    </div>
+                    <div>
+                      <div className="flex items-center justify-between font-mono text-[10px]">
+                        <span className="truncate pr-2 text-slate-400">
+                          NEXT: {activeConstructionWork.nextTargetName}
+                        </span>
+                        <span className="shrink-0 text-amber-300">
+                          {activeConstructionWork.nextTargetPct}%
+                        </span>
+                      </div>
+                      <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
+                        <div
+                          className="h-full rounded-full bg-amber-400 transition-all duration-700"
+                          style={{ width: `${Math.max(4, activeConstructionWork.nextTargetPct)}%` }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Quick Action Buttons */}
+                  <div className="mt-3 flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        requestFocusOnSite(activeConstructionWork.wingId);
+                        onNavigate('/');
+                      }}
+                      className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-400"
+                    >
+                      Watch Live Construction <ArrowRight className="h-3.5 w-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        requestFinalLook();
+                        onNavigate('/');
+                      }}
+                      className="rounded-xl border border-violet-400/40 bg-violet-600/20 px-3 py-2 text-xs font-semibold text-violet-200 transition hover:bg-violet-600/35"
+                    >
+                      Final Look
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
           )}
-        </main>
       </div>
     </div>
   );

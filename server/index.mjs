@@ -163,6 +163,13 @@ db.exec(`
     show_blueprint_hints INTEGER NOT NULL DEFAULT 1,
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
   );
+
+  CREATE TABLE IF NOT EXISTS user_mastery_state (
+    user_id TEXT PRIMARY KEY,
+    payload TEXT NOT NULL DEFAULT '{}',
+    updated_at TEXT NOT NULL,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+  );
 `);
 
 function hashPassword(password, salt = crypto.randomBytes(16).toString('hex')) {
@@ -368,6 +375,21 @@ function loadUserState(userId) {
       }
     : defaultSettings();
 
+  const masteryRow = db.prepare('SELECT payload FROM user_mastery_state WHERE user_id = ?').get(userId);
+  const mastery = masteryRow
+    ? safeParseJson(masteryRow.payload, {})
+    : {
+        resourceProgress: {},
+        problemAttempts: [],
+        labSubmissions: {},
+        assessmentResults: [],
+        revisionSchedules: {},
+        weeklyTasks: [],
+        weakSkills: [],
+        moduleNotes: {},
+        verificationGates: {},
+      };
+
   return {
     skills,
     projects,
@@ -379,6 +401,7 @@ function loadUserState(userId) {
     sessions,
     constructionEvents,
     settings,
+    mastery,
   };
 }
 
@@ -801,6 +824,20 @@ const server = http.createServer(async (req, res) => {
       return sendJson(req, res, 200, { ok: true });
     }
 
+    // Save mastery learning/practice/revision state
+    if (req.method === 'PUT' && pathname === '/api/state/mastery') {
+      const b = await readJsonBody(req);
+      const now = new Date().toISOString();
+      db.prepare(
+        `INSERT INTO user_mastery_state (user_id, payload, updated_at)
+         VALUES (?, ?, ?)
+         ON CONFLICT(user_id) DO UPDATE SET
+           payload = excluded.payload,
+           updated_at = excluded.updated_at`
+      ).run(authUser.id, JSON.stringify(b || {}), now);
+      return sendJson(req, res, 200, { ok: true });
+    }
+
     // Bulk import / restore
     if (req.method === 'POST' && pathname === '/api/state/import') {
       const b = await readJsonBody(req);
@@ -817,6 +854,7 @@ const server = http.createServer(async (req, res) => {
           'readiness_assessments',
           'learning_sessions',
           'construction_events',
+          'user_mastery_state',
         ];
         for (const t of tables) {
           db.prepare(`DELETE FROM ${t} WHERE user_id = ?`).run(authUser.id);
@@ -989,6 +1027,15 @@ const server = http.createServer(async (req, res) => {
             st.settings.showBlueprintHints ? 1 : 0
           );
         }
+        if (st.mastery) {
+          db.prepare(
+            `INSERT INTO user_mastery_state (user_id, payload, updated_at)
+             VALUES (?, ?, ?)
+             ON CONFLICT(user_id) DO UPDATE SET
+               payload = excluded.payload,
+               updated_at = excluded.updated_at`
+          ).run(authUser.id, JSON.stringify(st.mastery), now);
+        }
         db.exec('COMMIT');
         return sendJson(req, res, 200, { ok: true, state: loadUserState(authUser.id) });
       } catch (err) {
@@ -1011,8 +1058,18 @@ const server = http.createServer(async (req, res) => {
           'readiness_assessments',
           'learning_sessions',
           'construction_events',
+          'user_mastery_state',
         ]) {
           db.prepare(`DELETE FROM ${t} WHERE user_id = ?`).run(authUser.id);
+        }
+        if (st.mastery) {
+          db.prepare(
+            `INSERT INTO user_mastery_state (user_id, payload, updated_at)
+             VALUES (?, ?, ?)
+             ON CONFLICT(user_id) DO UPDATE SET
+               payload = excluded.payload,
+               updated_at = excluded.updated_at`
+          ).run(authUser.id, JSON.stringify(st.mastery), now);
         }
         db.exec('COMMIT');
         return sendJson(req, res, 200, { ok: true, state: loadUserState(authUser.id) });

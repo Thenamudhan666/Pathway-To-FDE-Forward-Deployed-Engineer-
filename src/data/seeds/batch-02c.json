@@ -1,0 +1,4919 @@
+{
+  "batchMeta": {
+    "batchId": "02C",
+    "name": "SDE Frontend Engineering",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "SDE-D01",
+      "SDE-D02",
+      "SDE-D03",
+      "SDE-D04",
+      "SDE-D05",
+      "SDE-D06",
+      "SDE-D07",
+      "SDE-D08",
+      "SDE-D09",
+      "SDE-D10",
+      "SDE-D11",
+      "SDE-D12"
+    ]
+  },
+  "modules": [
+    {
+      "id": "SDE-D01",
+      "pdfCode": "SDE-D01",
+      "skillName": "HTML5",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Web Core",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise clients mandate accessibility compliance (WCAG) and reliable screen-reader/keyboard support in delivered web apps.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate HTML5 in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of HTML5",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of HTML5",
+          "How HTML5 integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "HTML5",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Semantic HTML5 elements, accessible form semantics, keyboard navigation, and clean DOM hierarchy."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D01"
+    },
+    {
+      "id": "SDE-D02",
+      "pdfCode": "SDE-D02",
+      "skillName": "CSS3 & Tailwind CSS",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Styling",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enables FDEs to turn rough prototypes into polished, executive-ready demo interfaces in hours instead of weeks.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate CSS3 & Tailwind CSS in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of CSS3 & Tailwind CSS",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of CSS3 & Tailwind CSS",
+          "How CSS3 & Tailwind CSS integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "CSS3 & Tailwind CSS",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Modern CSS layout (Flexbox, Grid, container queries, CSS variables) combined with Tailwind CSS for fast, cohesive enterprise interfaces."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D02"
+    },
+    {
+      "id": "SDE-D03",
+      "pdfCode": "SDE-D03",
+      "skillName": "Browser JavaScript & DOM",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Web Core",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Directly powers smooth token-by-token streaming, cancel-generation buttons, and rock-solid frontend-backend debugging.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade AI SaaS Platform.",
+        "expectedOutcome": "Operate Browser JavaScript & DOM in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Browser JavaScript & DOM",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Browser JavaScript & DOM",
+          "How Browser JavaScript & DOM integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Browser JavaScript & DOM",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production-Grade AI SaaS Platform",
+          "Browser runtime mechanics: Fetch streaming with ReadableStream/TextDecoder, AbortController cancellation, CORS preflight, and event propagat"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D03"
+    },
+    {
+      "id": "SDE-D04",
+      "pdfCode": "SDE-D04",
+      "skillName": "TypeScript (Frontend)",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Web Core",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A02",
+        "SDE-D03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Eliminates whole classes of runtime undefined crashes during high-stakes live client demonstrations.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate TypeScript (Frontend) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of TypeScript (Frontend)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of TypeScript (Frontend)",
+          "How TypeScript (Frontend) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "TypeScript (Frontend)",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "End-to-end type safety across React components, form schemas, streaming event payloads, and auto-generated OpenAPI TypeScript clients."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D04"
+    },
+    {
+      "id": "SDE-D05",
+      "pdfCode": "SDE-D05",
+      "skillName": "React",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "UI Frameworks",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "React is the dominant frontend layer for enterprise AI copilots, human-in-the-loop approval consoles, and internal ops tools.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Real-Time Collaboration App.",
+        "expectedOutcome": "Operate React in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of React",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of React",
+          "How React integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "React",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Real-Time Collaboration App",
+          "Modern React architecture: functional components, hooks lifecycle, clean derived state, Error Boundaries, portals, and avoiding unnecessary "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D05"
+    },
+    {
+      "id": "SDE-D06",
+      "pdfCode": "SDE-D06",
+      "skillName": "Next.js",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "UI Frameworks",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Widely used for rapid production SaaS shells and Vercel AI SDK streaming interfaces.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate Next.js in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Next.js",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Next.js",
+          "How Next.js integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Next.js",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Full-stack React framework with App Router, Server Components, streaming Route Handlers, middleware auth guards, and edge/container deployme"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D06"
+    },
+    {
+      "id": "SDE-D07",
+      "pdfCode": "SDE-D07",
+      "skillName": "State Management (TanStack Query / Zustand)",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Architecture",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Keeps complex AI dashboards, approval queues, and multi-tab workspaces snappy and bug-free.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate State Management (TanStack Query / Zustand) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of State Management (TanStack Query / Zustand)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of State Management (TanStack Query / Zustand)",
+          "How State Management (TanStack Query / Zustand) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "State Management (TanStack Query / Zustand)",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Separating asynchronous server state (TanStack Query caching, retries, invalidation) from synchronous local UI state (Zustand stores)."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D07"
+    },
+    {
+      "id": "SDE-D08",
+      "pdfCode": "SDE-D08",
+      "skillName": "Component Architecture",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Architecture",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Allows FDEs to spin up consistent, branded client portals rapidly across engagements.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade AI SaaS Platform.",
+        "expectedOutcome": "Operate Component Architecture in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Component Architecture",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Component Architecture",
+          "How Component Architecture integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Component Architecture",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production-Grade AI SaaS Platform",
+          "Structuring reusable UI primitives, domain feature modules, compound components, and clear prop contracts."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D08"
+    },
+    {
+      "id": "SDE-D09",
+      "pdfCode": "SDE-D09",
+      "skillName": "Responsive Design",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Styling",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Executives frequently review pilot demos and approvals from tablets or conference-room projectors with varied aspect ratios.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate Responsive Design in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Responsive Design",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Responsive Design",
+          "How Responsive Design integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Responsive Design",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Adapting complex dashboards and chat interfaces seamlessly across desktop, laptop, tablet, and executive mobile viewports."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D09"
+    },
+    {
+      "id": "SDE-D10",
+      "pdfCode": "SDE-D10",
+      "skillName": "API Integration",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Integration",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D03",
+        "SDE-B06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Bridges backend intelligence with real user workflows — an essential full-stack FDE capability.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade RAG System.",
+        "expectedOutcome": "Operate API Integration in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of API Integration",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of API Integration",
+          "How API Integration integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "API Integration",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production-Grade RAG System",
+          "Connecting React frontends cleanly to backend REST/SSE APIs with auth token refresh, multipart document uploads, optimistic UI, and clean er"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D10"
+    },
+    {
+      "id": "SDE-D11",
+      "pdfCode": "SDE-D11",
+      "skillName": "Frontend Performance",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "Performance",
+      "priority": "Optional/Emerging",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Keeps long agent trace logs and large document tables smooth during live triage sessions.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade AI SaaS Platform.",
+        "expectedOutcome": "Operate Frontend Performance in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Frontend Performance",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Frontend Performance",
+          "How Frontend Performance integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Frontend Performance",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production-Grade AI SaaS Platform",
+          "Optimizing initial bundle size via lazy routes, virtualizing large trace/log tables, avoiding layout shift, and profiling React renders."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D11"
+    },
+    {
+      "id": "SDE-D12",
+      "pdfCode": "SDE-D12",
+      "skillName": "Modern AI UI Development",
+      "pillar": "sde",
+      "domain": "Frontend Engineering",
+      "topic": "AI UX",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D05",
+        "SDE-B08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Client adoption lives or dies on UX trust; users trust AI answers only when citations, confidence, and human overrides are first-class UI citizens.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Autonomous Business Workflow Agent.",
+        "expectedOutcome": "Operate Modern AI UI Development in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Modern AI UI Development",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Modern AI UI Development",
+          "How Modern AI UI Development integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Modern AI UI Development",
+          "Frontend Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Autonomous Business Workflow Agent",
+          "Designing trust-building AI interfaces: progressive markdown streaming, clickable source citation drawers, live agent step indicators, feedb"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-D12"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-SDE-D01-1",
+      "moduleId": "SDE-D01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Tailwind CSS – Course for Beginners",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ft30zcMlFao",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Utility-first CSS",
+        "Flexbox & Grid",
+        "Responsive design",
+        "Dark mode styling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Direct practical foundation for rapidly styling client-facing AI portals and operational dashboards.",
+      "takeaways": [
+        "Build responsive, dark-mode interfaces cleanly with Tailwind utility classes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D02-1",
+      "moduleId": "SDE-D02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Tailwind CSS – Course for Beginners",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ft30zcMlFao",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Utility-first CSS",
+        "Flexbox & Grid",
+        "Responsive design",
+        "Dark mode styling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Direct practical foundation for rapidly styling client-facing AI portals and operational dashboards.",
+      "takeaways": [
+        "Build responsive, dark-mode interfaces cleanly with Tailwind utility classes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D03-1",
+      "moduleId": "SDE-D03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn JavaScript - Full Course for Beginners",
+      "instructorOrOrg": "Beau Carnes (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+      "durationText": "3:26:43",
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Basic JavaScript",
+        "Functions & scope",
+        "Arrays & objects",
+        "ES6 fundamentals"
+      ],
+      "chapters": [],
+      "whyRecommended": "Compact, high-signal walkthrough of core JavaScript and ES6 essentials before layering TypeScript.",
+      "takeaways": [
+        "Write idiomatic ES6 JavaScript",
+        "Understand scope, arrays, objects, and functions"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D04-1",
+      "moduleId": "SDE-D04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn TypeScript – Full Tutorial",
+      "instructorOrOrg": "Hitesh Choudhary (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=30LWjhZzg50",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Static typing",
+        "Everyday types",
+        "Interfaces & types",
+        "Unions",
+        "Generics",
+        "Narrowing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical, developer-focused walkthrough showing why TypeScript catches bugs before code runs.",
+      "takeaways": [
+        "Model API payloads and functions safely with TypeScript's static type system"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D05-1",
+      "moduleId": "SDE-D05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "React JS Beginner's Tutorial & Practice Projects (Updated Course)",
+      "instructorOrOrg": "Bob Ziroll (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=x4rFhThSX04",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "React components",
+        "Props & State",
+        "Hooks",
+        "Side effects",
+        "Interactive UI architecture"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on modern React course focused on component composition, state, and real project builds.",
+      "takeaways": [
+        "Build modular React applications with clean unidirectional data flow"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D06-1",
+      "moduleId": "SDE-D06",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Full-Stack Development with Next.js, Node.js & PostgreSQL",
+      "instructorOrOrg": "The Coding Camp",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VPvHCudNwew",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Next.js App Router",
+        "API Integration",
+        "PostgreSQL",
+        "Full-stack TypeScript"
+      ],
+      "chapters": [],
+      "whyRecommended": "Demonstrates end-to-end full-stack integration from database schema to React UI.",
+      "takeaways": [
+        "Connect typed frontends cleanly to REST APIs and relational databases"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D07-1",
+      "moduleId": "SDE-D07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "React JS Beginner's Tutorial & Practice Projects (Updated Course)",
+      "instructorOrOrg": "Bob Ziroll (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=x4rFhThSX04",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "React components",
+        "Props & State",
+        "Hooks",
+        "Side effects",
+        "Interactive UI architecture"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on modern React course focused on component composition, state, and real project builds.",
+      "takeaways": [
+        "Build modular React applications with clean unidirectional data flow"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D08-1",
+      "moduleId": "SDE-D08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "React JS Beginner's Tutorial & Practice Projects (Updated Course)",
+      "instructorOrOrg": "Bob Ziroll (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=x4rFhThSX04",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "React components",
+        "Props & State",
+        "Hooks",
+        "Side effects",
+        "Interactive UI architecture"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on modern React course focused on component composition, state, and real project builds.",
+      "takeaways": [
+        "Build modular React applications with clean unidirectional data flow"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D09-1",
+      "moduleId": "SDE-D09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Tailwind CSS – Course for Beginners",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ft30zcMlFao",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Utility-first CSS",
+        "Flexbox & Grid",
+        "Responsive design",
+        "Dark mode styling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Direct practical foundation for rapidly styling client-facing AI portals and operational dashboards.",
+      "takeaways": [
+        "Build responsive, dark-mode interfaces cleanly with Tailwind utility classes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D10-1",
+      "moduleId": "SDE-D10",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Full-Stack Development with Next.js, Node.js & PostgreSQL",
+      "instructorOrOrg": "The Coding Camp",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VPvHCudNwew",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Next.js App Router",
+        "API Integration",
+        "PostgreSQL",
+        "Full-stack TypeScript"
+      ],
+      "chapters": [],
+      "whyRecommended": "Demonstrates end-to-end full-stack integration from database schema to React UI.",
+      "takeaways": [
+        "Connect typed frontends cleanly to REST APIs and relational databases"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D11-1",
+      "moduleId": "SDE-D11",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "React JS Beginner's Tutorial & Practice Projects (Updated Course)",
+      "instructorOrOrg": "Bob Ziroll (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=x4rFhThSX04",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "React components",
+        "Props & State",
+        "Hooks",
+        "Side effects",
+        "Interactive UI architecture"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on modern React course focused on component composition, state, and real project builds.",
+      "takeaways": [
+        "Build modular React applications with clean unidirectional data flow"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D12-1",
+      "moduleId": "SDE-D12",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "React JS Beginner's Tutorial & Practice Projects (Updated Course)",
+      "instructorOrOrg": "Bob Ziroll (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=x4rFhThSX04",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "React components",
+        "Props & State",
+        "Hooks",
+        "Side effects",
+        "Interactive UI architecture"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on modern React course focused on component composition, state, and real project builds.",
+      "takeaways": [
+        "Build modular React applications with clean unidirectional data flow"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-D12-2",
+      "moduleId": "SDE-D12",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "A Beginner's Guide to WebSockets",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8ARodQ4Wlf4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Full-duplex connections",
+        "HTTP upgrade handshake",
+        "Realtime streaming",
+        "Reconnection"
+      ],
+      "chapters": [],
+      "whyRecommended": "Explains real-time bidirectional sockets used in voice agents, live dashboards, and telemetry.",
+      "takeaways": [
+        "Choose accurately between SSE and WebSockets for streaming AI apps"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-SDE-D01-1",
+      "moduleId": "SDE-D01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "HTML: HyperText Markup Language",
+      "authorOrOrg": "MDN Web Docs",
+      "resourceType": "official_docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "relevantSections": [
+        "Elements reference",
+        "Forms",
+        "Semantic landmarks",
+        "Accessibility"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Author semantic, accessible HTML5 structures and validated forms.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D01-2",
+      "moduleId": "SDE-D01",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Learn HTML",
+      "authorOrOrg": "web.dev (Google)",
+      "resourceType": "guide",
+      "url": "https://web.dev/learn/html",
+      "relevantSections": [
+        "Semantic HTML",
+        "Forms",
+        "Tables",
+        "Dialog & details",
+        "ARIA"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build accessible semantic HTML5 interfaces following modern WCAG practices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D02-1",
+      "moduleId": "SDE-D02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "CSS: Cascading Style Sheets",
+      "authorOrOrg": "MDN Web Docs",
+      "resourceType": "official_docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "relevantSections": [
+        "Box model",
+        "Flexbox",
+        "CSS Grid",
+        "Custom properties"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Master modern CSS layout systems, specificity, and responsive design.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D02-2",
+      "moduleId": "SDE-D02",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Tailwind CSS Documentation",
+      "authorOrOrg": "Tailwind Labs",
+      "resourceType": "official_docs",
+      "url": "https://tailwindcss.com/docs",
+      "relevantSections": [
+        "Styling with utility classes",
+        "Responsive design",
+        "Dark mode",
+        "Flexbox & Grid"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship responsive, dark-mode operational UIs rapidly with Tailwind.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D03-1",
+      "moduleId": "SDE-D03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The Modern JavaScript Tutorial",
+      "authorOrOrg": "javascript.info",
+      "resourceType": "guide",
+      "url": "https://javascript.info/",
+      "relevantSections": [
+        "The JavaScript language",
+        "Promises, async/await",
+        "Document & Events"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build crisp intuition for JS fundamentals, closures, prototypes, DOM events, and Promises.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D03-2",
+      "moduleId": "SDE-D03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Document Object Model (DOM)",
+      "authorOrOrg": "MDN Web Docs",
+      "resourceType": "official_docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model",
+      "relevantSections": [
+        "Introduction to the DOM",
+        "Events",
+        "Interfaces"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Manipulate DOM nodes, event delegation, and browser storage safely.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D04-1",
+      "moduleId": "SDE-D04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Using TypeScript — React Official Docs",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn/typescript",
+      "relevantSections": [
+        "Typing hooks",
+        "Useful types (ReactNode, events)",
+        "Typing props"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Type React components, hooks, refs, and DOM events with zero unsafe any.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D04-2",
+      "moduleId": "SDE-D04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The TypeScript Handbook",
+      "authorOrOrg": "Microsoft (TypeScript)",
+      "resourceType": "handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "relevantSections": [
+        "The Basics",
+        "Everyday Types",
+        "Narrowing",
+        "Generics",
+        "Object Types"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Predict TypeScript compiler behavior and use strict narrowing and generics cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D05-1",
+      "moduleId": "SDE-D05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn React — Official Interactive Guide",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn",
+      "relevantSections": [
+        "Describing the UI",
+        "Adding Interactivity",
+        "Managing State",
+        "You Might Not Need an Effect"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Internalize React's rendering model, immutable state updates, and effect lifecycle.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D05-2",
+      "moduleId": "SDE-D05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "React Reference Overview",
+      "authorOrOrg": "React",
+      "resourceType": "api_ref",
+      "url": "https://react.dev/reference/react",
+      "relevantSections": [
+        "Hooks (useState, useEffect, useRef, useReducer, useContext)",
+        "Components"
+      ],
+      "priority": "recommended",
+      "pricing": "free",
+      "expectedOutcome": "Verify exact React hook contracts and concurrency behaviors.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D06-1",
+      "moduleId": "SDE-D06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Next.js Documentation",
+      "authorOrOrg": "Vercel",
+      "resourceType": "official_docs",
+      "url": "https://nextjs.org/docs",
+      "relevantSections": [
+        "App Router",
+        "Server & Client Components",
+        "Route Handlers",
+        "Environment Variables"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build full-stack App Router applications with secure BFF Route Handlers.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D06-2",
+      "moduleId": "SDE-D06",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Learn React — Official Interactive Guide",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn",
+      "relevantSections": [
+        "Describing the UI",
+        "Adding Interactivity",
+        "Managing State",
+        "You Might Not Need an Effect"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Internalize React's rendering model, immutable state updates, and effect lifecycle.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D07-1",
+      "moduleId": "SDE-D07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn React — Official Interactive Guide",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn",
+      "relevantSections": [
+        "Describing the UI",
+        "Adding Interactivity",
+        "Managing State",
+        "You Might Not Need an Effect"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Internalize React's rendering model, immutable state updates, and effect lifecycle.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D07-2",
+      "moduleId": "SDE-D07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "TanStack Query Documentation",
+      "authorOrOrg": "TanStack",
+      "resourceType": "official_docs",
+      "url": "https://tanstack.com/query/latest",
+      "relevantSections": [
+        "Queries",
+        "Query Keys",
+        "Mutations",
+        "Invalidation",
+        "Optimistic Updates"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Manage remote server state, caching, and invalidation cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D08-1",
+      "moduleId": "SDE-D08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Thinking in React & Reusing Logic with Custom Hooks",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn/thinking-in-react",
+      "relevantSections": [
+        "Component hierarchy",
+        "Minimal state",
+        "Composition & custom hooks"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Decompose complex interfaces into clean, composable primitives.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D08-2",
+      "moduleId": "SDE-D08",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Learn React — Official Interactive Guide",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn",
+      "relevantSections": [
+        "Describing the UI",
+        "Adding Interactivity",
+        "Managing State",
+        "You Might Not Need an Effect"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Internalize React's rendering model, immutable state updates, and effect lifecycle.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D09-1",
+      "moduleId": "SDE-D09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Responsive Design",
+      "authorOrOrg": "web.dev (Google)",
+      "resourceType": "guide",
+      "url": "https://web.dev/learn/design",
+      "relevantSections": [
+        "Media queries",
+        "Macro & micro layouts",
+        "Typography",
+        "Container queries"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship fluid layouts across phones, laptops, and wide monitors without overflow.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D09-2",
+      "moduleId": "SDE-D09",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Tailwind CSS Documentation",
+      "authorOrOrg": "Tailwind Labs",
+      "resourceType": "official_docs",
+      "url": "https://tailwindcss.com/docs",
+      "relevantSections": [
+        "Styling with utility classes",
+        "Responsive design",
+        "Dark mode",
+        "Flexbox & Grid"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship responsive, dark-mode operational UIs rapidly with Tailwind.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D10-1",
+      "moduleId": "SDE-D10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Fetch API & AbortController",
+      "authorOrOrg": "MDN Web Docs",
+      "resourceType": "official_docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+      "relevantSections": [
+        "Using Fetch",
+        "Checking response.ok",
+        "AbortController",
+        "CORS"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Call REST APIs safely with error handling, cancellation, and FormData uploads.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D10-2",
+      "moduleId": "SDE-D10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "TanStack Query Documentation",
+      "authorOrOrg": "TanStack",
+      "resourceType": "official_docs",
+      "url": "https://tanstack.com/query/latest",
+      "relevantSections": [
+        "Queries",
+        "Query Keys",
+        "Mutations",
+        "Invalidation",
+        "Optimistic Updates"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Manage remote server state, caching, and invalidation cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D11-1",
+      "moduleId": "SDE-D11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Performance & Core Web Vitals",
+      "authorOrOrg": "web.dev (Google)",
+      "resourceType": "guide",
+      "url": "https://web.dev/learn/performance",
+      "relevantSections": [
+        "LCP, INP, CLS",
+        "Critical rendering path",
+        "JavaScript optimization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Profile and optimize real rendering and bundle bottlenecks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D11-2",
+      "moduleId": "SDE-D11",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Learn React — Official Interactive Guide",
+      "authorOrOrg": "React",
+      "resourceType": "official_docs",
+      "url": "https://react.dev/learn",
+      "relevantSections": [
+        "Describing the UI",
+        "Adding Interactivity",
+        "Managing State",
+        "You Might Not Need an Effect"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Internalize React's rendering model, immutable state updates, and effect lifecycle.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D12-1",
+      "moduleId": "SDE-D12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Server-Sent Events & Streams API",
+      "authorOrOrg": "MDN Web Docs",
+      "resourceType": "official_docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events",
+      "relevantSections": [
+        "SSE wire format",
+        "ReadableStream",
+        "TextDecoderStream"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Stream LLM tokens, inline citations, and HITL cards cleanly in browser UIs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-D12-2",
+      "moduleId": "SDE-D12",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Fetch API & AbortController",
+      "authorOrOrg": "MDN Web Docs",
+      "resourceType": "official_docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+      "relevantSections": [
+        "Using Fetch",
+        "Checking response.ok",
+        "AbortController",
+        "CORS"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Call REST APIs safely with error handling, cancellation, and FormData uploads.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [
+    {
+      "id": "PS-D01",
+      "moduleId": "SDE-D01",
+      "title": "HTML5 Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D02",
+      "moduleId": "SDE-D02",
+      "title": "CSS3 & Tailwind CSS Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D03",
+      "moduleId": "SDE-D03",
+      "title": "Browser JavaScript & DOM Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D04",
+      "moduleId": "SDE-D04",
+      "title": "TypeScript (Frontend) Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D05",
+      "moduleId": "SDE-D05",
+      "title": "React Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D06",
+      "moduleId": "SDE-D06",
+      "title": "Next.js Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D07",
+      "moduleId": "SDE-D07",
+      "title": "State Management (TanStack Query / Zustand) Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D08",
+      "moduleId": "SDE-D08",
+      "title": "Component Architecture Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D09",
+      "moduleId": "SDE-D09",
+      "title": "Responsive Design Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D10",
+      "moduleId": "SDE-D10",
+      "title": "API Integration Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D11",
+      "moduleId": "SDE-D11",
+      "title": "Frontend Performance Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-D12",
+      "moduleId": "SDE-D12",
+      "title": "Modern AI UI Development Practice Track (5)",
+      "track": "typescript",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "D01-P1",
+      "problemSetId": "PS-D01",
+      "moduleId": "SDE-D01",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: HTML5",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of HTML5.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "HTML5",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D01"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary HTML5 operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D01-P2",
+      "problemSetId": "PS-D01",
+      "moduleId": "SDE-D01",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for HTML5",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in HTML5.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "HTML5",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D01"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D01-P3",
+      "problemSetId": "PS-D01",
+      "moduleId": "SDE-D01",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: HTML5",
+      "summary": "Audit and fix semantic landmarks, focus states, and ARIA attributes in a streaming chat workspace.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "HTML5",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D01"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D01-P4",
+      "problemSetId": "PS-D01",
+      "moduleId": "SDE-D01",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in HTML5",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production HTML5 code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "HTML5",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D01"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D01-P5",
+      "problemSetId": "PS-D01",
+      "moduleId": "SDE-D01",
+      "orderIndex": 5,
+      "title": "Production-Hardened HTML5 Component",
+      "summary": "Combine HTML5 with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "HTML5",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D01"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D02-P1",
+      "problemSetId": "PS-D02",
+      "moduleId": "SDE-D02",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: CSS3 & Tailwind CSS",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of CSS3 & Tailwind CSS.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "CSS3 & Tailwind CSS",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D02"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary CSS3 & Tailwind CSS operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D02-P2",
+      "problemSetId": "PS-D02",
+      "moduleId": "SDE-D02",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for CSS3 & Tailwind CSS",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in CSS3 & Tailwind CSS.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "CSS3 & Tailwind CSS",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D02"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D02-P3",
+      "problemSetId": "PS-D02",
+      "moduleId": "SDE-D02",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: CSS3 & Tailwind CSS",
+      "summary": "Craft a responsive split-pane AI document review layout with citation highlighting using CSS Grid and Tailwind.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "CSS3 & Tailwind CSS",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D02"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D02-P4",
+      "problemSetId": "PS-D02",
+      "moduleId": "SDE-D02",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in CSS3 & Tailwind CSS",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production CSS3 & Tailwind CSS code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "CSS3 & Tailwind CSS",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D02"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D02-P5",
+      "problemSetId": "PS-D02",
+      "moduleId": "SDE-D02",
+      "orderIndex": 5,
+      "title": "Production-Hardened CSS3 & Tailwind CSS Component",
+      "summary": "Combine CSS3 & Tailwind CSS with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "CSS3 & Tailwind CSS",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D02"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D03-P1",
+      "problemSetId": "PS-D03",
+      "moduleId": "SDE-D03",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Browser JavaScript & DOM",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Browser JavaScript & DOM.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Browser JavaScript & DOM",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D03"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Browser JavaScript & DOM operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D03-P2",
+      "problemSetId": "PS-D03",
+      "moduleId": "SDE-D03",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Browser JavaScript & DOM",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Browser JavaScript & DOM.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Browser JavaScript & DOM",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D03"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D03-P3",
+      "problemSetId": "PS-D03",
+      "moduleId": "SDE-D03",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Browser JavaScript & DOM",
+      "summary": "Implement a zero-dependency SSE stream reader with AbortController stop button and auto-reconnect backoff.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Browser JavaScript & DOM",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D03"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D03-P4",
+      "problemSetId": "PS-D03",
+      "moduleId": "SDE-D03",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Browser JavaScript & DOM",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Browser JavaScript & DOM code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Browser JavaScript & DOM",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D03"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D03-P5",
+      "problemSetId": "PS-D03",
+      "moduleId": "SDE-D03",
+      "orderIndex": 5,
+      "title": "Production-Hardened Browser JavaScript & DOM Component",
+      "summary": "Combine Browser JavaScript & DOM with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Browser JavaScript & DOM",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D03"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D04-P1",
+      "problemSetId": "PS-D04",
+      "moduleId": "SDE-D04",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: TypeScript (Frontend)",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of TypeScript (Frontend).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "TypeScript (Frontend)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D04"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary TypeScript (Frontend) operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D04-P2",
+      "problemSetId": "PS-D04",
+      "moduleId": "SDE-D04",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for TypeScript (Frontend)",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in TypeScript (Frontend).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "TypeScript (Frontend)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D04"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D04-P3",
+      "problemSetId": "PS-D04",
+      "moduleId": "SDE-D04",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: TypeScript (Frontend)",
+      "summary": "Generate TypeScript types directly from a FastAPI OpenAPI spec and wire strict typed API hooks.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "TypeScript (Frontend)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D04"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D04-P4",
+      "problemSetId": "PS-D04",
+      "moduleId": "SDE-D04",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in TypeScript (Frontend)",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production TypeScript (Frontend) code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "TypeScript (Frontend)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D04"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D04-P5",
+      "problemSetId": "PS-D04",
+      "moduleId": "SDE-D04",
+      "orderIndex": 5,
+      "title": "Production-Hardened TypeScript (Frontend) Component",
+      "summary": "Combine TypeScript (Frontend) with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "TypeScript (Frontend)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D04"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D05-P1",
+      "problemSetId": "PS-D05",
+      "moduleId": "SDE-D05",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: React",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of React.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "React",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D05"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary React operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D05-P2",
+      "problemSetId": "PS-D05",
+      "moduleId": "SDE-D05",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for React",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in React.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "React",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D05"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D05-P3",
+      "problemSetId": "PS-D05",
+      "moduleId": "SDE-D05",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: React",
+      "summary": "Build a streaming chat & citation inspector in React with Error Boundaries and memoized message rendering.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "React",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D05"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D05-P4",
+      "problemSetId": "PS-D05",
+      "moduleId": "SDE-D05",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in React",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production React code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "React",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D05"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D05-P5",
+      "problemSetId": "PS-D05",
+      "moduleId": "SDE-D05",
+      "orderIndex": 5,
+      "title": "Production-Hardened React Component",
+      "summary": "Combine React with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "React",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D05"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D06-P1",
+      "problemSetId": "PS-D06",
+      "moduleId": "SDE-D06",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Next.js",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Next.js.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Next.js",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D06"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Next.js operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D06-P2",
+      "problemSetId": "PS-D06",
+      "moduleId": "SDE-D06",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Next.js",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Next.js.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Next.js",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D06"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D06-P3",
+      "problemSetId": "PS-D06",
+      "moduleId": "SDE-D06",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Next.js",
+      "summary": "Build a Next.js App Router BFF that authenticates users via HTTP-only cookies and streams responses from a FastAPI backend.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Next.js",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D06"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D06-P4",
+      "problemSetId": "PS-D06",
+      "moduleId": "SDE-D06",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Next.js",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Next.js code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Next.js",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D06"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D06-P5",
+      "problemSetId": "PS-D06",
+      "moduleId": "SDE-D06",
+      "orderIndex": 5,
+      "title": "Production-Hardened Next.js Component",
+      "summary": "Combine Next.js with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Next.js",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D06"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D07-P1",
+      "problemSetId": "PS-D07",
+      "moduleId": "SDE-D07",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: State Management (TanStack Query / Zustand)",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of State Management (TanStack Query / Zustand).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "State Management (TanStack Query / Zustand)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D07"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary State Management (TanStack Query / Zustand) operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D07-P2",
+      "problemSetId": "PS-D07",
+      "moduleId": "SDE-D07",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for State Management (TanStack Query / Zustand)",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in State Management (TanStack Query / Zustand).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "State Management (TanStack Query / Zustand)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D07"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D07-P3",
+      "problemSetId": "PS-D07",
+      "moduleId": "SDE-D07",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: State Management (TanStack Query / Zustand)",
+      "summary": "Implement optimistic approve/reject mutations for an HITL agent queue using TanStack Query + Zustand.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "State Management (TanStack Query / Zustand)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D07"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D07-P4",
+      "problemSetId": "PS-D07",
+      "moduleId": "SDE-D07",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in State Management (TanStack Query / Zustand)",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production State Management (TanStack Query / Zustand) code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "State Management (TanStack Query / Zustand)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D07"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D07-P5",
+      "problemSetId": "PS-D07",
+      "moduleId": "SDE-D07",
+      "orderIndex": 5,
+      "title": "Production-Hardened State Management (TanStack Query / Zustand) Component",
+      "summary": "Combine State Management (TanStack Query / Zustand) with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "State Management (TanStack Query / Zustand)",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D07"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D08-P1",
+      "problemSetId": "PS-D08",
+      "moduleId": "SDE-D08",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Component Architecture",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Component Architecture.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Component Architecture",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D08"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Component Architecture operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D08-P2",
+      "problemSetId": "PS-D08",
+      "moduleId": "SDE-D08",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Component Architecture",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Component Architecture.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Component Architecture",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D08"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D08-P3",
+      "problemSetId": "PS-D08",
+      "moduleId": "SDE-D08",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Component Architecture",
+      "summary": "Extract a reusable compound DataTable + SlideOverDrawer library with keyboard support.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Component Architecture",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D08"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D08-P4",
+      "problemSetId": "PS-D08",
+      "moduleId": "SDE-D08",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Component Architecture",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Component Architecture code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Component Architecture",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D08"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D08-P5",
+      "problemSetId": "PS-D08",
+      "moduleId": "SDE-D08",
+      "orderIndex": 5,
+      "title": "Production-Hardened Component Architecture Component",
+      "summary": "Combine Component Architecture with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Component Architecture",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D08"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D09-P1",
+      "problemSetId": "PS-D09",
+      "moduleId": "SDE-D09",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Responsive Design",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Responsive Design.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Responsive Design",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D09"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Responsive Design operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D09-P2",
+      "problemSetId": "PS-D09",
+      "moduleId": "SDE-D09",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Responsive Design",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Responsive Design.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Responsive Design",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D09"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D09-P3",
+      "problemSetId": "PS-D09",
+      "moduleId": "SDE-D09",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Responsive Design",
+      "summary": "Verify zero horizontal overflow and usable touch controls across 375px, 768px, and 1440px viewports.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Responsive Design",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D09"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D09-P4",
+      "problemSetId": "PS-D09",
+      "moduleId": "SDE-D09",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Responsive Design",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Responsive Design code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Responsive Design",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D09"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D09-P5",
+      "problemSetId": "PS-D09",
+      "moduleId": "SDE-D09",
+      "orderIndex": 5,
+      "title": "Production-Hardened Responsive Design Component",
+      "summary": "Combine Responsive Design with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Responsive Design",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D09"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D10-P1",
+      "problemSetId": "PS-D10",
+      "moduleId": "SDE-D10",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: API Integration",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of API Integration.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "API Integration",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D10"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary API Integration operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D10-P2",
+      "problemSetId": "PS-D10",
+      "moduleId": "SDE-D10",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for API Integration",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in API Integration.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "API Integration",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D10"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D10-P3",
+      "problemSetId": "PS-D10",
+      "moduleId": "SDE-D10",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: API Integration",
+      "summary": "Build a document upload + ingestion status poller + streaming query UI connected to FastAPI.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "API Integration",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D10"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D10-P4",
+      "problemSetId": "PS-D10",
+      "moduleId": "SDE-D10",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in API Integration",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production API Integration code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "API Integration",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D10"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D10-P5",
+      "problemSetId": "PS-D10",
+      "moduleId": "SDE-D10",
+      "orderIndex": 5,
+      "title": "Production-Hardened API Integration Component",
+      "summary": "Combine API Integration with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "API Integration",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D10"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D11-P1",
+      "problemSetId": "PS-D11",
+      "moduleId": "SDE-D11",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Frontend Performance",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Frontend Performance.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Frontend Performance",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D11"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Frontend Performance operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D11-P2",
+      "problemSetId": "PS-D11",
+      "moduleId": "SDE-D11",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Frontend Performance",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Frontend Performance.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Frontend Performance",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D11"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D11-P3",
+      "problemSetId": "PS-D11",
+      "moduleId": "SDE-D11",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Frontend Performance",
+      "summary": "Virtualize a 5,000-row LLM trace viewer and verify <16ms frame time while scrolling.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Frontend Performance",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D11"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D11-P4",
+      "problemSetId": "PS-D11",
+      "moduleId": "SDE-D11",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Frontend Performance",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Frontend Performance code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Frontend Performance",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D11"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D11-P5",
+      "problemSetId": "PS-D11",
+      "moduleId": "SDE-D11",
+      "orderIndex": 5,
+      "title": "Production-Hardened Frontend Performance Component",
+      "summary": "Combine Frontend Performance with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Frontend Performance",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D11"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D12-P1",
+      "problemSetId": "PS-D12",
+      "moduleId": "SDE-D12",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Modern AI UI Development",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Modern AI UI Development.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Modern AI UI Development",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D12"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Modern AI UI Development operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D12-P2",
+      "problemSetId": "PS-D12",
+      "moduleId": "SDE-D12",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Modern AI UI Development",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Modern AI UI Development.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Modern AI UI Development",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D12"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D12-P3",
+      "problemSetId": "PS-D12",
+      "moduleId": "SDE-D12",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Modern AI UI Development",
+      "summary": "Build a streaming AI workspace with clickable PDF page citations, expandable tool-call logs, and HITL approve/edit/reject modals.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Modern AI UI Development",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D12"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D12-P4",
+      "problemSetId": "PS-D12",
+      "moduleId": "SDE-D12",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Modern AI UI Development",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Modern AI UI Development code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Modern AI UI Development",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D12"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "D12-P5",
+      "problemSetId": "PS-D12",
+      "moduleId": "SDE-D12",
+      "orderIndex": 5,
+      "title": "Production-Hardened Modern AI UI Development Component",
+      "summary": "Combine Modern AI UI Development with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Modern AI UI Development",
+        "Frontend Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-D12"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-SDED01-L1",
+      "moduleId": "SDE-D01",
+      "level": 1,
+      "title": "HTML5 Practical Implementation",
+      "description": "Audit and fix semantic landmarks, focus states, and ARIA attributes in a streaming chat workspace.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED01-L2",
+      "moduleId": "SDE-D01",
+      "level": 2,
+      "title": "HTML5 Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply HTML5 inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED02-L1",
+      "moduleId": "SDE-D02",
+      "level": 1,
+      "title": "CSS3 & Tailwind CSS Practical Implementation",
+      "description": "Craft a responsive split-pane AI document review layout with citation highlighting using CSS Grid and Tailwind.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED02-L2",
+      "moduleId": "SDE-D02",
+      "level": 2,
+      "title": "CSS3 & Tailwind CSS Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply CSS3 & Tailwind CSS inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED03-L1",
+      "moduleId": "SDE-D03",
+      "level": 1,
+      "title": "Browser JavaScript & DOM Practical Implementation",
+      "description": "Implement a zero-dependency SSE stream reader with AbortController stop button and auto-reconnect backoff.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED03-L2",
+      "moduleId": "SDE-D03",
+      "level": 2,
+      "title": "Browser JavaScript & DOM Integration Into Production-Grade AI SaaS Platform",
+      "description": "Apply Browser JavaScript & DOM inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED04-L1",
+      "moduleId": "SDE-D04",
+      "level": 1,
+      "title": "TypeScript (Frontend) Practical Implementation",
+      "description": "Generate TypeScript types directly from a FastAPI OpenAPI spec and wire strict typed API hooks.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED04-L2",
+      "moduleId": "SDE-D04",
+      "level": 2,
+      "title": "TypeScript (Frontend) Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply TypeScript (Frontend) inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED05-L1",
+      "moduleId": "SDE-D05",
+      "level": 1,
+      "title": "React Practical Implementation",
+      "description": "Build a streaming chat & citation inspector in React with Error Boundaries and memoized message rendering.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED05-L2",
+      "moduleId": "SDE-D05",
+      "level": 2,
+      "title": "React Integration Into Real-Time Collaboration App",
+      "description": "Apply React inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED06-L1",
+      "moduleId": "SDE-D06",
+      "level": 1,
+      "title": "Next.js Practical Implementation",
+      "description": "Build a Next.js App Router BFF that authenticates users via HTTP-only cookies and streams responses from a FastAPI backend.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED06-L2",
+      "moduleId": "SDE-D06",
+      "level": 2,
+      "title": "Next.js Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply Next.js inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED07-L1",
+      "moduleId": "SDE-D07",
+      "level": 1,
+      "title": "State Management (TanStack Query / Zustand) Practical Implementation",
+      "description": "Implement optimistic approve/reject mutations for an HITL agent queue using TanStack Query + Zustand.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED07-L2",
+      "moduleId": "SDE-D07",
+      "level": 2,
+      "title": "State Management (TanStack Query / Zustand) Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply State Management (TanStack Query / Zustand) inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED08-L1",
+      "moduleId": "SDE-D08",
+      "level": 1,
+      "title": "Component Architecture Practical Implementation",
+      "description": "Extract a reusable compound DataTable + SlideOverDrawer library with keyboard support.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED08-L2",
+      "moduleId": "SDE-D08",
+      "level": 2,
+      "title": "Component Architecture Integration Into Production-Grade AI SaaS Platform",
+      "description": "Apply Component Architecture inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED09-L1",
+      "moduleId": "SDE-D09",
+      "level": 1,
+      "title": "Responsive Design Practical Implementation",
+      "description": "Verify zero horizontal overflow and usable touch controls across 375px, 768px, and 1440px viewports.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED09-L2",
+      "moduleId": "SDE-D09",
+      "level": 2,
+      "title": "Responsive Design Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply Responsive Design inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED10-L1",
+      "moduleId": "SDE-D10",
+      "level": 1,
+      "title": "API Integration Practical Implementation",
+      "description": "Build a document upload + ingestion status poller + streaming query UI connected to FastAPI.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED10-L2",
+      "moduleId": "SDE-D10",
+      "level": 2,
+      "title": "API Integration Integration Into Production-Grade RAG System",
+      "description": "Apply API Integration inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED11-L1",
+      "moduleId": "SDE-D11",
+      "level": 1,
+      "title": "Frontend Performance Practical Implementation",
+      "description": "Virtualize a 5,000-row LLM trace viewer and verify <16ms frame time while scrolling.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED11-L2",
+      "moduleId": "SDE-D11",
+      "level": 2,
+      "title": "Frontend Performance Integration Into Production-Grade AI SaaS Platform",
+      "description": "Apply Frontend Performance inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED12-L1",
+      "moduleId": "SDE-D12",
+      "level": 1,
+      "title": "Modern AI UI Development Practical Implementation",
+      "description": "Build a streaming AI workspace with clickable PDF page citations, expandable tool-call logs, and HITL approve/edit/reject modals.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDED12-L2",
+      "moduleId": "SDE-D12",
+      "level": 2,
+      "title": "Modern AI UI Development Integration Into Autonomous Business Workflow Agent",
+      "description": "Apply Modern AI UI Development inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    }
+  ]
+}

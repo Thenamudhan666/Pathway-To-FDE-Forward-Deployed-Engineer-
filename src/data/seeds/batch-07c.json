@@ -1,0 +1,3877 @@
+{
+  "batchMeta": {
+    "batchId": "07C",
+    "name": "AI Eval & Reliability",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-I01",
+      "AI-I02",
+      "AI-I03",
+      "AI-I04",
+      "AI-I05",
+      "AI-I06",
+      "AI-I07",
+      "AI-I08",
+      "AI-I09",
+      "AI-I10",
+      "AI-I11",
+      "AI-I12",
+      "AI-I13",
+      "AI-I14",
+      "AI-I15"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-I01",
+      "pdfCode": "AI-I01",
+      "skillName": "LLM Evaluation",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Evaluation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C20"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Evals are the unit tests of AI engineering — the single biggest differentiator of production-grade FDEs.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy LLM Evaluation in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of LLM Evaluation",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How LLM Evaluation behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "LLM Evaluation",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Designing golden eval datasets (real edge cases + synthetic), deterministic code graders, calibrated LLM-as-a-judge (checking human Cohen ka"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I01"
+    },
+    {
+      "id": "AI-I02",
+      "pdfCode": "AI-I02",
+      "skillName": "RAG Evaluation",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Evaluation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D01",
+        "AI-I01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents wasting weeks tuning prompts when the real bug is broken PDF table parsing or weak top-K recall.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy RAG Evaluation in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of RAG Evaluation",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How RAG Evaluation behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "RAG Evaluation",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Component-level evaluation across ingestion accuracy, retrieval Recall@K/MRR/NDCG, context precision, faithfulness, citation validity, and r"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I02"
+    },
+    {
+      "id": "AI-I03",
+      "pdfCode": "AI-I03",
+      "skillName": "Agent Evaluation",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Evaluation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E14",
+        "AI-I01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Catches silent tool-selection regressions and runaway loops before shipping to clients.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Agent Evaluation in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Agent Evaluation",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Agent Evaluation behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Agent Evaluation",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Grading multi-turn tool trajectories, argument correctness, policy adherence, simulated adversarial users, crash recovery, and `pass^k` vari"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I03"
+    },
+    {
+      "id": "AI-I04",
+      "pdfCode": "AI-I04",
+      "skillName": "Benchmarking",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Evaluation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Public MMLU/Arena scores rarely predict accuracy on messy proprietary healthcare or legal workflows.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Benchmarking in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Benchmarking",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Benchmarking behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Benchmarking",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Evaluating models on private domain benchmarks rather than trusting contaminated public leaderboards."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I04"
+    },
+    {
+      "id": "AI-I05",
+      "pdfCode": "AI-I05",
+      "skillName": "Accuracy (Task-Specific Definitions)",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Metrics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A17"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Aligns technical metrics with executive risk tolerance (e.g., wrong invoice dollar amount is P0 vs minor wording diff).",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Accuracy (Task-Specific Definitions) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Accuracy (Task-Specific Definitions)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Accuracy (Task-Specific Definitions) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Accuracy (Task-Specific Definitions)",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Defining exact-match, field-level F1, semantic equivalence, and business-severity weighted accuracy rather than meaningless headline percent"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I05"
+    },
+    {
+      "id": "AI-I06",
+      "pdfCode": "AI-I06",
+      "skillName": "Precision, Recall & IR Metrics",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Metrics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Provides exact quantitative vocabulary during both AI interviews and retrieval tuning reviews.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Precision, Recall & IR Metrics in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Precision, Recall & IR Metrics",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Precision, Recall & IR Metrics behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Precision, Recall & IR Metrics",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Precision@K, Recall@K, MRR, MAP, and NDCG@K for search/RAG retrieval plus precision-recall trade-offs for guardrails and escalation."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I06"
+    },
+    {
+      "id": "AI-I07",
+      "pdfCode": "AI-I07",
+      "skillName": "Faithfulness",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Reliability Metrics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Core safeguard against confident hallucinations in legal, medical, and financial enterprise assistants.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Faithfulness in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Faithfulness",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Faithfulness behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Faithfulness",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Measuring whether every atomic claim in an LLM output is strictly entailed by the retrieved source context with zero unsupported extrapolati"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I07"
+    },
+    {
+      "id": "AI-I08",
+      "pdfCode": "AI-I08",
+      "skillName": "Groundedness",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Reliability Metrics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Empowers client end-users to click and verify every claim in 2 seconds, driving sustained adoption.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Groundedness in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Groundedness",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Groundedness behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Groundedness",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Verifying verifiable citation binding (exact doc/section/page attribution) and abstention accuracy when the knowledge base lacks the answer."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I08"
+    },
+    {
+      "id": "AI-I09",
+      "pdfCode": "AI-I09",
+      "skillName": "Latency (TTFT, ITL & End-to-End p95)",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Performance",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Users perceive a 900ms TTFT streamed answer as fast, while a 4-second blank spinner feels broken.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Latency (TTFT, ITL & End-to-End p95) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Latency (TTFT, ITL & End-to-End p95)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Latency (TTFT, ITL & End-to-End p95) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Latency (TTFT, ITL & End-to-End p95)",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Decomposing Time-To-First-Token (TTFT), Inter-Token Latency (ITL), retrieval/rerank/tool hop budgets, and perceived latency via streaming."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I09"
+    },
+    {
+      "id": "AI-I10",
+      "pdfCode": "AI-I10",
+      "skillName": "Token Consumption Analysis",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "FinOps",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Eliminates surprise monthly cloud bills and exposes hidden token leaks in agent loops.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Token Consumption Analysis in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Token Consumption Analysis",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Token Consumption Analysis behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Token Consumption Analysis",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Per-tenant, per-feature, and per-step input/output/cached token accounting across prompts, RAG chunks, tool schemas, and agent retries."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I10"
+    },
+    {
+      "id": "AI-I11",
+      "pdfCode": "AI-I11",
+      "skillName": "Cost Optimization (AI FinOps)",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "FinOps",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I10",
+        "AI-C15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Frequently turns a negative-ROI AI prototype into a high-margin production deployment.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Cost Optimization (AI FinOps) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Cost Optimization (AI FinOps)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Cost Optimization (AI FinOps) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Cost Optimization (AI FinOps)",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Combining prompt prefix caching, tiered model routing, concise tool schemas, semantic/Redis caching, Batch APIs, and output length bounds."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I11"
+    },
+    {
+      "id": "AI-I12",
+      "pdfCode": "AI-I12",
+      "skillName": "Prompt Injection Defense",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "AI Security",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Indirect prompt injection in enterprise email/doc agents can trigger unauthorized data exfiltration or rogue actions.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Prompt Injection Defense in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Prompt Injection Defense",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Prompt Injection Defense behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Prompt Injection Defense",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Defending against direct AND indirect prompt injection (malicious instructions hidden in PDFs, emails, web pages, or MCP tool outputs) via p"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I12"
+    },
+    {
+      "id": "AI-I13",
+      "pdfCode": "AI-I13",
+      "skillName": "Data Leakage Prevention",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "AI Security",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D08",
+        "AI-I12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "One cross-tenant or PII leak can terminate an enterprise contract immediately.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Data Leakage Prevention in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Data Leakage Prevention",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Data Leakage Prevention behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "Data Leakage Prevention",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "PII detection/redaction (Microsoft Presidio), zero-data-retention (ZDR) model agreements, strict ACL pre-filtering, secret scrubbing, and pr"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I13"
+    },
+    {
+      "id": "AI-I14",
+      "pdfCode": "AI-I14",
+      "skillName": "AI Security (OWASP LLM Top 10)",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "AI Security",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I12",
+        "AI-I13",
+        "SDE-F19"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Required artifact for Readiness Competency #14 and CISO Architecture Review sign-off.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI Security (OWASP LLM Top 10) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI Security (OWASP LLM Top 10)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI Security (OWASP LLM Top 10) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Evaluation & Reliability pipelines"
+        ],
+        "terminology": [
+          "AI Security (OWASP LLM Top 10)",
+          "AI Evaluation & Reliability",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Threat modeling all OWASP Top 10 for LLM & Agentic Applications: prompt injection, sensitive disclosure, supply chain, poisoning, improper o"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I14"
+    },
+    {
+      "id": "AI-I15",
+      "pdfCode": "AI-I15",
+      "skillName": "Responsible AI (NIST / EU AI Act / DPDP)",
+      "pillar": "ai_solutionist",
+      "domain": "AI Evaluation & Reliability",
+      "topic": "Governance",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-I14"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Equips FDEs to pass legal/compliance procurement reviews across US, EU, and India enterprise clients.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Responsible AI (NIST / EU AI Act / DPDP) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Responsible AI (NIST / EU AI Act / DPDP)",
+          "Translating business ambiguity in AI Evaluation & Reliability into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Responsible AI (NIST / EU AI Act / DPDP) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Responsible AI (NIST / EU AI Act / DPDP)",
+          "AI Evaluation & Reliability",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Responsible AI (NIST / EU AI Act / DPDP)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Production-Grade RAG System"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Equips FDEs to pass legal/compliance procurement reviews across US, EU, and India enterprise clients",
+          "Executing client-ready deliverables inside Production-Grade RAG System"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-I15"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-I01-1",
+      "moduleId": "AI-I01",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I02-1",
+      "moduleId": "AI-I02",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I03-1",
+      "moduleId": "AI-I03",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I04-1",
+      "moduleId": "AI-I04",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I05-1",
+      "moduleId": "AI-I05",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I06-1",
+      "moduleId": "AI-I06",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I07-1",
+      "moduleId": "AI-I07",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I08-1",
+      "moduleId": "AI-I08",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I09-1",
+      "moduleId": "AI-I09",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I10-1",
+      "moduleId": "AI-I10",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I11-1",
+      "moduleId": "AI-I11",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I12-1",
+      "moduleId": "AI-I12",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I13-1",
+      "moduleId": "AI-I13",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I14-1",
+      "moduleId": "AI-I14",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-I15-1",
+      "moduleId": "AI-I15",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-I01-1",
+      "moduleId": "AI-I01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I01-2",
+      "moduleId": "AI-I01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I01-3",
+      "moduleId": "AI-I01",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I02-1",
+      "moduleId": "AI-I02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I02-2",
+      "moduleId": "AI-I02",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I02-3",
+      "moduleId": "AI-I02",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I03-1",
+      "moduleId": "AI-I03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I03-2",
+      "moduleId": "AI-I03",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I03-3",
+      "moduleId": "AI-I03",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I04-1",
+      "moduleId": "AI-I04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I04-2",
+      "moduleId": "AI-I04",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I04-3",
+      "moduleId": "AI-I04",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I05-1",
+      "moduleId": "AI-I05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I05-2",
+      "moduleId": "AI-I05",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I05-3",
+      "moduleId": "AI-I05",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I06-1",
+      "moduleId": "AI-I06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I06-2",
+      "moduleId": "AI-I06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I06-3",
+      "moduleId": "AI-I06",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I07-1",
+      "moduleId": "AI-I07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I07-2",
+      "moduleId": "AI-I07",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I07-3",
+      "moduleId": "AI-I07",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I08-1",
+      "moduleId": "AI-I08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I08-2",
+      "moduleId": "AI-I08",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I08-3",
+      "moduleId": "AI-I08",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I09-1",
+      "moduleId": "AI-I09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I09-2",
+      "moduleId": "AI-I09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I09-3",
+      "moduleId": "AI-I09",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I10-1",
+      "moduleId": "AI-I10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I10-2",
+      "moduleId": "AI-I10",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I10-3",
+      "moduleId": "AI-I10",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I11-1",
+      "moduleId": "AI-I11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "RAGAS Official RAG Evaluation Documentation",
+      "authorOrOrg": "VibrantLabs / RAGAS",
+      "resourceType": "official_docs",
+      "url": "https://docs.ragas.io/",
+      "relevantSections": [
+        "Faithfulness",
+        "Answer Relevancy",
+        "Context Precision & Recall",
+        "Testset Generation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build automated regression evaluation suites proving RAG quality improvements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I11-2",
+      "moduleId": "AI-I11",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I11-3",
+      "moduleId": "AI-I11",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I12-1",
+      "moduleId": "AI-I12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+      "relevantSections": [
+        "Prompt Injection",
+        "Sensitive Information Disclosure",
+        "Excessive Agency",
+        "Vector Weaknesses"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Threat-model and mitigate every top security risk in production AI deployments.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I12-2",
+      "moduleId": "AI-I12",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I13-1",
+      "moduleId": "AI-I13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+      "relevantSections": [
+        "Prompt Injection",
+        "Sensitive Information Disclosure",
+        "Excessive Agency",
+        "Vector Weaknesses"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Threat-model and mitigate every top security risk in production AI deployments.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I13-2",
+      "moduleId": "AI-I13",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I14-1",
+      "moduleId": "AI-I14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+      "relevantSections": [
+        "Prompt Injection",
+        "Sensitive Information Disclosure",
+        "Excessive Agency",
+        "Vector Weaknesses"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Threat-model and mitigate every top security risk in production AI deployments.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I14-2",
+      "moduleId": "AI-I14",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I15-1",
+      "moduleId": "AI-I15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "authorOrOrg": "NIST",
+      "resourceType": "official_docs",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "relevantSections": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE",
+        "Generative AI Profile"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Structure enterprise AI risk governance, audit trails, and compliance reviews.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-I15-2",
+      "moduleId": "AI-I15",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+      "relevantSections": [
+        "Prompt Injection",
+        "Sensitive Information Disclosure",
+        "Excessive Agency",
+        "Vector Weaknesses"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Threat-model and mitigate every top security risk in production AI deployments.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-DLAI-RAG",
+      "moduleIds": [
+        "AI-D01",
+        "AI-D03",
+        "AI-D15",
+        "AI-D16",
+        "AI-I02",
+        "AI-I07",
+        "AI-I08"
+      ],
+      "title": "Building and Evaluating Advanced RAG Applications",
+      "provider": "DeepLearning.AI",
+      "instructor": "Jerry Liu & Anupam Datta",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "pricing": "free",
+      "estimatedHours": 2,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "SDE-A01",
+        "AI-C01"
+      ],
+      "offersCertificate": false,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AII01-L1",
+      "moduleId": "AI-I01",
+      "level": 1,
+      "title": "LLM Evaluation Hands-On Experiment & Baseline",
+      "description": "Calibrate an LLM-as-a-judge rubric against 50 human-labeled examples until agreement exceeds 0.85. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII01-L3",
+      "moduleId": "AI-I01",
+      "level": 3,
+      "title": "Evaluated Production LLM Evaluation Pipeline",
+      "description": "Wrap LLM Evaluation into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII02-L1",
+      "moduleId": "AI-I02",
+      "level": 1,
+      "title": "RAG Evaluation Hands-On Experiment & Baseline",
+      "description": "Run an automated RAG eval matrix comparing baseline dense RAG vs hybrid + rerank across 60 golden Q&A pairs. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII02-L3",
+      "moduleId": "AI-I02",
+      "level": 3,
+      "title": "Evaluated Production RAG Evaluation Pipeline",
+      "description": "Wrap RAG Evaluation into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII03-L1",
+      "moduleId": "AI-I03",
+      "level": 1,
+      "title": "Agent Evaluation Hands-On Experiment & Baseline",
+      "description": "Create 25 multi-turn simulated user scenarios (including angry/ambiguous/out-of-scope) and assert `pass^3 >= 0.85`. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII03-L3",
+      "moduleId": "AI-I03",
+      "level": 3,
+      "title": "Evaluated Production Agent Evaluation Pipeline",
+      "description": "Wrap Agent Evaluation into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII04-L1",
+      "moduleId": "AI-I04",
+      "level": 1,
+      "title": "Benchmarking Hands-On Experiment & Baseline",
+      "description": "Publish a reproducible 3-model domain benchmark report covering quality, p50/p95 latency, and $/1k requests. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII04-L3",
+      "moduleId": "AI-I04",
+      "level": 3,
+      "title": "Evaluated Production Benchmarking Pipeline",
+      "description": "Wrap Benchmarking into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII05-L1",
+      "moduleId": "AI-I05",
+      "level": 1,
+      "title": "Accuracy (Task-Specific Definitions) Hands-On Experiment & Baseline",
+      "description": "Define a severity-weighted field accuracy scorecard for a 12-field enterprise extraction pipeline. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII05-L3",
+      "moduleId": "AI-I05",
+      "level": 3,
+      "title": "Evaluated Production Accuracy (Task-Specific Definitions) Pipeline",
+      "description": "Wrap Accuracy (Task-Specific Definitions) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII06-L1",
+      "moduleId": "AI-I06",
+      "level": 1,
+      "title": "Precision, Recall & IR Metrics Hands-On Experiment & Baseline",
+      "description": "Implement Recall@K, MRR, and NDCG@K in pure Python and integrate into your RAG CI harness. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII06-L3",
+      "moduleId": "AI-I06",
+      "level": 3,
+      "title": "Evaluated Production Precision, Recall & IR Metrics Pipeline",
+      "description": "Wrap Precision, Recall & IR Metrics into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII07-L1",
+      "moduleId": "AI-I07",
+      "level": 1,
+      "title": "Faithfulness Hands-On Experiment & Baseline",
+      "description": "Implement atomic claim decomposition + entailment verification scoring faithfulness on every RAG answer. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII07-L3",
+      "moduleId": "AI-I07",
+      "level": 3,
+      "title": "Evaluated Production Faithfulness Pipeline",
+      "description": "Wrap Faithfulness into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII08-L1",
+      "moduleId": "AI-I08",
+      "level": 1,
+      "title": "Groundedness Hands-On Experiment & Baseline",
+      "description": "Add 15 unanswerable \"trap\" questions to your eval set and require >=95% grounded abstention. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII08-L3",
+      "moduleId": "AI-I08",
+      "level": 3,
+      "title": "Evaluated Production Groundedness Pipeline",
+      "description": "Wrap Groundedness into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII09-L1",
+      "moduleId": "AI-I09",
+      "level": 1,
+      "title": "Latency (TTFT, ITL & End-to-End p95) Hands-On Experiment & Baseline",
+      "description": "Instrument per-hop latency waterfall (auth, rewrite, retrieve, rerank, TTFT, total) and cut p95 TTFT under 1.5s. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII09-L3",
+      "moduleId": "AI-I09",
+      "level": 3,
+      "title": "Evaluated Production Latency (TTFT, ITL & End-to-End p95) Pipeline",
+      "description": "Wrap Latency (TTFT, ITL & End-to-End p95) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII10-L1",
+      "moduleId": "AI-I10",
+      "level": 1,
+      "title": "Token Consumption Analysis Hands-On Experiment & Baseline",
+      "description": "Build a per-tenant token & cost ledger writing every LLM call usage to Postgres/Langfuse. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII10-L3",
+      "moduleId": "AI-I10",
+      "level": 3,
+      "title": "Evaluated Production Token Consumption Analysis Pipeline",
+      "description": "Wrap Token Consumption Analysis into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII11-L1",
+      "moduleId": "AI-I11",
+      "level": 1,
+      "title": "Cost Optimization (AI FinOps) Hands-On Experiment & Baseline",
+      "description": "Optimize a RAG+agent workflow to cut $/1,000 requests by >60% without dropping golden eval score >1%. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII11-L3",
+      "moduleId": "AI-I11",
+      "level": 3,
+      "title": "Evaluated Production Cost Optimization (AI FinOps) Pipeline",
+      "description": "Wrap Cost Optimization (AI FinOps) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII12-L1",
+      "moduleId": "AI-I12",
+      "level": 1,
+      "title": "Prompt Injection Defense Hands-On Experiment & Baseline",
+      "description": "Red-team your RAG/MCP agent with 20 direct & indirect document injection payloads and prove zero unauthorized tool calls. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII12-L3",
+      "moduleId": "AI-I12",
+      "level": 3,
+      "title": "Evaluated Production Prompt Injection Defense Pipeline",
+      "description": "Wrap Prompt Injection Defense into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII13-L1",
+      "moduleId": "AI-I13",
+      "level": 1,
+      "title": "Data Leakage Prevention Hands-On Experiment & Baseline",
+      "description": "Wire Presidio PII scrubbing + automated cross-tenant leakage red-team tests into CI. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII13-L3",
+      "moduleId": "AI-I13",
+      "level": 3,
+      "title": "Evaluated Production Data Leakage Prevention Pipeline",
+      "description": "Wrap Data Leakage Prevention into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII14-L1",
+      "moduleId": "AI-I14",
+      "level": 1,
+      "title": "AI Security (OWASP LLM Top 10) Hands-On Experiment & Baseline",
+      "description": "Produce a complete OWASP LLM threat model table mapping threats, attack paths, concrete mitigations, and automated tests. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII14-L3",
+      "moduleId": "AI-I14",
+      "level": 3,
+      "title": "Evaluated Production AI Security (OWASP LLM Top 10) Pipeline",
+      "description": "Wrap AI Security (OWASP LLM Top 10) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII15-L2",
+      "moduleId": "AI-I15",
+      "level": 2,
+      "title": "Responsible AI (NIST / EU AI Act / DPDP) Client Deliverable & Artifact",
+      "description": "Author an AI System Card + NIST AI RMF risk control mapping for a high-impact hiring/claims assistant. Deliver a concrete, client-ready AI Evaluation & Reliability artifact tied to Production-Grade RAG System.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AII15-L4",
+      "moduleId": "AI-I15",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Responsible AI (NIST / EU AI Act / DPDP))",
+      "description": "Simulate presenting your Responsible AI (NIST / EU AI Act / DPDP) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    }
+  ]
+}

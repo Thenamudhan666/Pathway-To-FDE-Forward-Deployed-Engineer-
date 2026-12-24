@@ -1,0 +1,3211 @@
+{
+  "batchMeta": {
+    "batchId": "06A",
+    "name": "AI GenAI & LLMs Part 1",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-C01",
+      "AI-C02",
+      "AI-C03",
+      "AI-C04",
+      "AI-C05",
+      "AI-C06",
+      "AI-C07",
+      "AI-C08",
+      "AI-C09",
+      "AI-C10",
+      "AI-C11"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-C01",
+      "pdfCode": "AI-C01",
+      "skillName": "LLM Fundamentals",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Core LLMs",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Gives FDEs accurate mental models of what LLMs reliably do vs where deterministic code or retrieval is required.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy LLM Fundamentals in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of LLM Fundamentals",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How LLM Fundamentals behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "LLM Fundamentals",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Pretraining → SFT → RLHF/RLVR post-training pipeline, autoregressive decoding (temperature, top-p, top-k, logprobs), and reasoning vs non-re"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C01"
+    },
+    {
+      "id": "AI-C02",
+      "pdfCode": "AI-C02",
+      "skillName": "LLM-Scale Transformer & KV Cache Math",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Systems Math",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B11",
+        "AI-C01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Lets you calculate exact GPU counts, max batch concurrency, and API vs self-hosted break-even during architecture scoping.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy LLM-Scale Transformer & KV Cache Math in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of LLM-Scale Transformer & KV Cache Math",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How LLM-Scale Transformer & KV Cache Math behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "LLM-Scale Transformer & KV Cache Math",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Prefill (compute-bound) vs Decode (memory-bandwidth-bound), KV cache VRAM calculation (2 × layers × kv_heads × head_dim × seq_len × bytes), "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C02"
+    },
+    {
+      "id": "AI-C03",
+      "pdfCode": "AI-C03",
+      "skillName": "Tokenization",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Core LLMs",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Essential for accurate token budgeting, chunk sizing, rate limiting, and avoiding silent context truncation.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Tokenization in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Tokenization",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Tokenization behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Tokenization",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "BPE / SentencePiece subword tokenization, multilingual token inflation, tiktoken counting, and why LLMs struggle with character/math edge ca"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C03"
+    },
+    {
+      "id": "AI-C04",
+      "pdfCode": "AI-C04",
+      "skillName": "Context Windows & Context Engineering",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Core LLMs",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Context engineering is the #1 leverage skill separating brittle demos from crisp, low-cost production AI systems.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Context Windows & Context Engineering in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Context Windows & Context Engineering",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Context Windows & Context Engineering behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Context Windows & Context Engineering",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Curating the exact minimal high-signal context window: prefix caching order, compaction, tool-output pruning, and mitigating context rot / l"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C04"
+    },
+    {
+      "id": "AI-C05",
+      "pdfCode": "AI-C05",
+      "skillName": "Prompt Engineering",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Prompting",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Treats prompts as versioned, regression-tested production code rather than ad-hoc strings.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Prompt Engineering in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Prompt Engineering",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Prompt Engineering behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Prompt Engineering",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Versioned prompt templates, few-shot selection, XML/Markdown delimiters, explicit refusal rules, edge-case constraints, and eval-driven prom"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C05"
+    },
+    {
+      "id": "AI-C06",
+      "pdfCode": "AI-C06",
+      "skillName": "System Prompts",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Prompting",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Clear instruction hierarchy is foundational for prompt-injection resilience and consistent enterprise tone.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy System Prompts in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of System Prompts",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How System Prompts behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "System Prompts",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Instruction hierarchy (system > developer > user > untrusted tool/RAG data), persona boundaries, citation policy, and defensive separation."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C06"
+    },
+    {
+      "id": "AI-C07",
+      "pdfCode": "AI-C07",
+      "skillName": "Structured Outputs",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Reliability",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise backends require deterministic typed payloads — never fragile regex scraping over markdown prose.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Structured Outputs in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Structured Outputs",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Structured Outputs behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Structured Outputs",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Constrained JSON Schema decoding with Pydantic v2 / Zod, enum enforcement, field-level confidence & citations, and schema repair retries."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C07"
+    },
+    {
+      "id": "AI-C08",
+      "pdfCode": "AI-C08",
+      "skillName": "Function Calling",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Tool Use",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Connects LLM reasoning to real enterprise APIs, databases, and deterministic calculators.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Function Calling in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Function Calling",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Function Calling behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Function Calling",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Declaring crisp typed JSON schemas, descriptions, strict parameter enums, parallel calls, and deterministic validation before execution."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C08"
+    },
+    {
+      "id": "AI-C09",
+      "pdfCode": "AI-C09",
+      "skillName": "Tool Calling",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Tool Use",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Well-designed tool descriptions and informative error responses improve agent reliability more than switching models.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Tool Calling in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Tool Calling",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Tool Calling behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Tool Calling",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Designing ergonomic agent tools: idempotency, token-efficient error returns, pagination, read vs write permission tiers, and tool-choice pol"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C09"
+    },
+    {
+      "id": "AI-C10",
+      "pdfCode": "AI-C10",
+      "skillName": "Model APIs (Unified Patterns)",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Providers",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A11",
+        "AI-C07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents vendor lock-in and keeps latency, cost, and error resilience consistent across cloud providers.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Model APIs (Unified Patterns) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Model APIs (Unified Patterns)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Model APIs (Unified Patterns) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Model APIs (Unified Patterns)",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Async SDK clients, SSE streaming, retries with jitter, timeouts, prompt caching headers, batch APIs, and zero-data-retention enterprise endp"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C10"
+    },
+    {
+      "id": "AI-C11",
+      "pdfCode": "AI-C11",
+      "skillName": "OpenAI API",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Providers",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Widely deployed across enterprise OpenAI and Azure OpenAI/Foundry environments.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy OpenAI API in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of OpenAI API",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How OpenAI API behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "OpenAI API",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Responses API, Structured Outputs (strict JSON Schema), reasoning effort controls, prompt caching, Batch API, and Realtime audio endpoints."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C11"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-C01-1",
+      "moduleId": "AI-C01",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C01-2",
+      "moduleId": "AI-C01",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C02-1",
+      "moduleId": "AI-C02",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C02-2",
+      "moduleId": "AI-C02",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C03-1",
+      "moduleId": "AI-C03",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C03-2",
+      "moduleId": "AI-C03",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C04-1",
+      "moduleId": "AI-C04",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C04-2",
+      "moduleId": "AI-C04",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C05-1",
+      "moduleId": "AI-C05",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C05-2",
+      "moduleId": "AI-C05",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C06-1",
+      "moduleId": "AI-C06",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C06-2",
+      "moduleId": "AI-C06",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C07-1",
+      "moduleId": "AI-C07",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C07-2",
+      "moduleId": "AI-C07",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C08-1",
+      "moduleId": "AI-C08",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C08-2",
+      "moduleId": "AI-C08",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C09-1",
+      "moduleId": "AI-C09",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C09-2",
+      "moduleId": "AI-C09",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C10-1",
+      "moduleId": "AI-C10",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C10-2",
+      "moduleId": "AI-C10",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C11-1",
+      "moduleId": "AI-C11",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-C01-1",
+      "moduleId": "AI-C01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C01-2",
+      "moduleId": "AI-C01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C01-3",
+      "moduleId": "AI-C01",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C02-1",
+      "moduleId": "AI-C02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C02-2",
+      "moduleId": "AI-C02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C02-3",
+      "moduleId": "AI-C02",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C03-1",
+      "moduleId": "AI-C03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C03-2",
+      "moduleId": "AI-C03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C03-3",
+      "moduleId": "AI-C03",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C04-1",
+      "moduleId": "AI-C04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C04-2",
+      "moduleId": "AI-C04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C04-3",
+      "moduleId": "AI-C04",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C05-1",
+      "moduleId": "AI-C05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C05-2",
+      "moduleId": "AI-C05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C05-3",
+      "moduleId": "AI-C05",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C06-1",
+      "moduleId": "AI-C06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C06-2",
+      "moduleId": "AI-C06",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C06-3",
+      "moduleId": "AI-C06",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C07-1",
+      "moduleId": "AI-C07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C07-2",
+      "moduleId": "AI-C07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C07-3",
+      "moduleId": "AI-C07",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C08-1",
+      "moduleId": "AI-C08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C08-2",
+      "moduleId": "AI-C08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C08-3",
+      "moduleId": "AI-C08",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C09-1",
+      "moduleId": "AI-C09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C09-2",
+      "moduleId": "AI-C09",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C09-3",
+      "moduleId": "AI-C09",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C10-1",
+      "moduleId": "AI-C10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C10-2",
+      "moduleId": "AI-C10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C10-3",
+      "moduleId": "AI-C10",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C11-1",
+      "moduleId": "AI-C11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-HF-LLM",
+      "moduleIds": [
+        "AI-B10",
+        "AI-B17",
+        "AI-C01",
+        "AI-C03",
+        "AI-C17",
+        "AI-C18"
+      ],
+      "title": "Hugging Face LLM Course (Free)",
+      "provider": "Hugging Face",
+      "instructor": "Hugging Face Engineering Team",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "pricing": "free",
+      "estimatedHours": null,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "SDE-A01",
+        "AI-B15"
+      ],
+      "offersCertificate": true,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIC01-L1",
+      "moduleId": "AI-C01",
+      "level": 1,
+      "title": "LLM Fundamentals Hands-On Experiment & Baseline",
+      "description": "Compare deterministic temperature=0 structured extraction vs reasoning-model latency and accuracy on complex rules. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC01-L3",
+      "moduleId": "AI-C01",
+      "level": 3,
+      "title": "Evaluated Production LLM Fundamentals Pipeline",
+      "description": "Wrap LLM Fundamentals into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC02-L1",
+      "moduleId": "AI-C02",
+      "level": 1,
+      "title": "LLM-Scale Transformer & KV Cache Math Hands-On Experiment & Baseline",
+      "description": "Calculate exact VRAM + KV cache requirements for Llama-3-70B FP8 at 32k context across 32 concurrent users. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC02-L3",
+      "moduleId": "AI-C02",
+      "level": 3,
+      "title": "Evaluated Production LLM-Scale Transformer & KV Cache Math Pipeline",
+      "description": "Wrap LLM-Scale Transformer & KV Cache Math into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC03-L1",
+      "moduleId": "AI-C03",
+      "level": 1,
+      "title": "Tokenization Hands-On Experiment & Baseline",
+      "description": "Write a provider-aware token counter + context budget trimmer protecting system prompt and cited chunks. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC03-L3",
+      "moduleId": "AI-C03",
+      "level": 3,
+      "title": "Evaluated Production Tokenization Pipeline",
+      "description": "Wrap Tokenization into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC04-L1",
+      "moduleId": "AI-C04",
+      "level": 1,
+      "title": "Context Windows & Context Engineering Hands-On Experiment & Baseline",
+      "description": "Refactor a bloated 40k-token agent prompt into a structured, prefix-cached <6k-token context pipeline. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC04-L3",
+      "moduleId": "AI-C04",
+      "level": 3,
+      "title": "Evaluated Production Context Windows & Context Engineering Pipeline",
+      "description": "Wrap Context Windows & Context Engineering into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC05-L1",
+      "moduleId": "AI-C05",
+      "level": 1,
+      "title": "Prompt Engineering Hands-On Experiment & Baseline",
+      "description": "Version 3 prompt revisions with automated diff scoring against a 50-case golden evaluation dataset. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC05-L3",
+      "moduleId": "AI-C05",
+      "level": 3,
+      "title": "Evaluated Production Prompt Engineering Pipeline",
+      "description": "Wrap Prompt Engineering into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC06-L1",
+      "moduleId": "AI-C06",
+      "level": 1,
+      "title": "System Prompts Hands-On Experiment & Baseline",
+      "description": "Author a hardened system prompt with untrusted-data XML fences and verify against 15 injection attacks. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC06-L3",
+      "moduleId": "AI-C06",
+      "level": 3,
+      "title": "Evaluated Production System Prompts Pipeline",
+      "description": "Wrap System Prompts into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC07-L1",
+      "moduleId": "AI-C07",
+      "level": 1,
+      "title": "Structured Outputs Hands-On Experiment & Baseline",
+      "description": "Build an invoice extractor enforcing strict Pydantic v2 JSON schema + cross-field arithmetic validation. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC07-L3",
+      "moduleId": "AI-C07",
+      "level": 3,
+      "title": "Evaluated Production Structured Outputs Pipeline",
+      "description": "Wrap Structured Outputs into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC08-L1",
+      "moduleId": "AI-C08",
+      "level": 1,
+      "title": "Function Calling Hands-On Experiment & Baseline",
+      "description": "Implement a strict function-calling interface for 5 CRM actions with Pydantic pre-execution argument validation. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC08-L3",
+      "moduleId": "AI-C08",
+      "level": 3,
+      "title": "Evaluated Production Function Calling Pipeline",
+      "description": "Wrap Function Calling into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC09-L1",
+      "moduleId": "AI-C09",
+      "level": 1,
+      "title": "Tool Calling Hands-On Experiment & Baseline",
+      "description": "Refactor 8 noisy raw REST wrappers into 4 crisp, agent-ergonomic tools and measure trajectory pass rate gain. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC09-L3",
+      "moduleId": "AI-C09",
+      "level": 3,
+      "title": "Evaluated Production Tool Calling Pipeline",
+      "description": "Wrap Tool Calling into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC10-L1",
+      "moduleId": "AI-C10",
+      "level": 1,
+      "title": "Model APIs (Unified Patterns) Hands-On Experiment & Baseline",
+      "description": "Build a unified async LLM client supporting streaming, structured output, token metering, and fallback. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC10-L3",
+      "moduleId": "AI-C10",
+      "level": 3,
+      "title": "Evaluated Production Model APIs (Unified Patterns) Pipeline",
+      "description": "Wrap Model APIs (Unified Patterns) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC11-L1",
+      "moduleId": "AI-C11",
+      "level": 1,
+      "title": "OpenAI API Hands-On Experiment & Baseline",
+      "description": "Implement streaming Responses API calls with strict Pydantic structured outputs and cached system prompts. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC11-L3",
+      "moduleId": "AI-C11",
+      "level": 3,
+      "title": "Evaluated Production OpenAI API Pipeline",
+      "description": "Wrap OpenAI API into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

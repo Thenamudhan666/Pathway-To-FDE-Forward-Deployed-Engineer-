@@ -1,0 +1,2445 @@
+{
+  "batchMeta": {
+    "batchId": "05A",
+    "name": "AI Math & ML Part 1",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-A01",
+      "AI-A02",
+      "AI-A03",
+      "AI-A04",
+      "AI-A05",
+      "AI-A06",
+      "AI-A07",
+      "AI-A08",
+      "AI-A09",
+      "AI-A10"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-A01",
+      "pdfCode": "AI-A01",
+      "skillName": "Linear Algebra",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Mathematics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Explains why embeddings work, how cosine/dot similarity ranks chunks, and how LoRA low-rank matrices shrink fine-tuning.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Linear Algebra in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Linear Algebra",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Linear Algebra behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Linear Algebra",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Vectors, matrices, dot products, cosine similarity, eigenvalues, SVD, and matrix multiplication powering neural layers and vector search."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A01"
+    },
+    {
+      "id": "AI-A02",
+      "pdfCode": "AI-A02",
+      "skillName": "Calculus",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Mathematics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Lets you diagnose vanishing/exploding gradients, learning-rate instability, and training loss dynamics instead of treating ML as magic.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Calculus in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Calculus",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Calculus behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Calculus",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Partial derivatives, gradients, Jacobians, and the chain rule underlying backpropagation and gradient-based optimization."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A02"
+    },
+    {
+      "id": "AI-A03",
+      "pdfCode": "AI-A03",
+      "skillName": "Probability",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Mathematics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Directly governs LLM token sampling (temperature/top-p), calibration, confidence thresholds, and pass^k agent reliability math.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Probability in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Probability",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Probability behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Probability",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Conditional probability, Bayes theorem, distributions, expectation, entropy, KL divergence, and softmax/log-probabilities."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A03"
+    },
+    {
+      "id": "AI-A04",
+      "pdfCode": "AI-A04",
+      "skillName": "Statistics",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Mathematics",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents fooling yourself or clients with noisy 20-sample eval comparisons or invalid pilot ROI claims.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Statistics in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Statistics",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Statistics behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Statistics",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Hypothesis testing, confidence intervals, p-values, A/B testing power analysis, bootstrap resampling, and distribution drift tests (PSI/KS)."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A04"
+    },
+    {
+      "id": "AI-A05",
+      "pdfCode": "AI-A05",
+      "skillName": "Optimization",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Mathematics",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Supports tuning classical ML pipelines, cost/latency Pareto frontiers, and deep learning training schedules.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Optimization in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Optimization",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Optimization behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Optimization",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Convex vs non-convex landscapes, SGD, momentum, regularization, and constrained optimization trade-offs."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A05"
+    },
+    {
+      "id": "AI-A06",
+      "pdfCode": "AI-A06",
+      "skillName": "Supervised Learning",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Classical ML",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Many enterprise problems (churn, fraud, ETA, demand forecasting) are solved faster and 1000x cheaper by supervised ML than LLMs.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Supervised Learning in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Supervised Learning",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Supervised Learning behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Supervised Learning",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Training predictive models from labeled inputs/targets with leak-free train/validation/test splits and scikit-learn Pipelines."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A06"
+    },
+    {
+      "id": "AI-A07",
+      "pdfCode": "AI-A07",
+      "skillName": "Unsupervised Learning",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Classical ML",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Crucial during discovery for clustering raw support tickets and detecting embedding drift in production.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Unsupervised Learning in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Unsupervised Learning",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Unsupervised Learning behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Unsupervised Learning",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Discovering latent structure, anomalies, and topic clusters in unlabeled enterprise datasets via PCA, UMAP, and isolation forests."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A07"
+    },
+    {
+      "id": "AI-A08",
+      "pdfCode": "AI-A08",
+      "skillName": "Reinforcement Learning & DPO",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Alignment & RL",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Provides conceptual fluency for evaluating post-trained reasoning models and preference-pair feedback loops.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Reinforcement Learning & DPO in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Reinforcement Learning & DPO",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Reinforcement Learning & DPO behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Reinforcement Learning & DPO",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "MDPs, reward modeling, PPO/GRPO intuition, and Direct Preference Optimization (DPO) for post-training LLM alignment."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A08"
+    },
+    {
+      "id": "AI-A09",
+      "pdfCode": "AI-A09",
+      "skillName": "Classification",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Classical ML",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Powers intent routing, guardrail classifiers, fraud scoring, and escalation triggers.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Classification in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Classification",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Classification behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Classification",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Binary/multiclass/multilabel classification, class imbalance handling, ROC-AUC, PR-AUC, calibration, and business-cost threshold tuning."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A09"
+    },
+    {
+      "id": "AI-A10",
+      "pdfCode": "AI-A10",
+      "skillName": "Regression",
+      "pillar": "ai_solutionist",
+      "domain": "Mathematics & ML Foundations",
+      "topic": "Classical ML",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-A06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Drives SLA duration prediction, pricing models, and capacity forecasting in enterprise workflows.",
+        "realWorldUsage": "Core applied AI capability powering AI-Powered Decision Support System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Regression in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Regression",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Regression behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Mathematics & ML Foundations pipelines"
+        ],
+        "terminology": [
+          "Regression",
+          "Mathematics & ML Foundations",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside AI-Powered Decision Support System",
+          "Linear/Ridge/Lasso regression, quantile regression, residual diagnostics, RMSE/MAE/MAPE metrics, and heteroscedasticity awareness."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-A10"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-A01-1",
+      "moduleId": "AI-A01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Vectors | Chapter 1, Essence of Linear Algebra",
+      "instructorOrOrg": "3Blue1Brown",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Vectors",
+        "Linear transformations",
+        "Dot products",
+        "Matrix multiplication",
+        "Eigenvalues"
+      ],
+      "chapters": [],
+      "whyRecommended": "Unmatched geometric intuition for vector spaces, dot products, and matrix transforms behind embeddings and neural nets.",
+      "takeaways": [
+        "Visualize embeddings, cosine similarity, and matrix operations geometrically"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A01-2",
+      "moduleId": "AI-A01",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A02-1",
+      "moduleId": "AI-A02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Vectors | Chapter 1, Essence of Linear Algebra",
+      "instructorOrOrg": "3Blue1Brown",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Vectors",
+        "Linear transformations",
+        "Dot products",
+        "Matrix multiplication",
+        "Eigenvalues"
+      ],
+      "chapters": [],
+      "whyRecommended": "Unmatched geometric intuition for vector spaces, dot products, and matrix transforms behind embeddings and neural nets.",
+      "takeaways": [
+        "Visualize embeddings, cosine similarity, and matrix operations geometrically"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A02-2",
+      "moduleId": "AI-A02",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A03-1",
+      "moduleId": "AI-A03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Vectors | Chapter 1, Essence of Linear Algebra",
+      "instructorOrOrg": "3Blue1Brown",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Vectors",
+        "Linear transformations",
+        "Dot products",
+        "Matrix multiplication",
+        "Eigenvalues"
+      ],
+      "chapters": [],
+      "whyRecommended": "Unmatched geometric intuition for vector spaces, dot products, and matrix transforms behind embeddings and neural nets.",
+      "takeaways": [
+        "Visualize embeddings, cosine similarity, and matrix operations geometrically"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A03-2",
+      "moduleId": "AI-A03",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A04-1",
+      "moduleId": "AI-A04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Vectors | Chapter 1, Essence of Linear Algebra",
+      "instructorOrOrg": "3Blue1Brown",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Vectors",
+        "Linear transformations",
+        "Dot products",
+        "Matrix multiplication",
+        "Eigenvalues"
+      ],
+      "chapters": [],
+      "whyRecommended": "Unmatched geometric intuition for vector spaces, dot products, and matrix transforms behind embeddings and neural nets.",
+      "takeaways": [
+        "Visualize embeddings, cosine similarity, and matrix operations geometrically"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A04-2",
+      "moduleId": "AI-A04",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A05-1",
+      "moduleId": "AI-A05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Vectors | Chapter 1, Essence of Linear Algebra",
+      "instructorOrOrg": "3Blue1Brown",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Vectors",
+        "Linear transformations",
+        "Dot products",
+        "Matrix multiplication",
+        "Eigenvalues"
+      ],
+      "chapters": [],
+      "whyRecommended": "Unmatched geometric intuition for vector spaces, dot products, and matrix transforms behind embeddings and neural nets.",
+      "takeaways": [
+        "Visualize embeddings, cosine similarity, and matrix operations geometrically"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A05-2",
+      "moduleId": "AI-A05",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A06-1",
+      "moduleId": "AI-A06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A06-2",
+      "moduleId": "AI-A06",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gradient Boost Part 1 (of 4): Regression Main Ideas",
+      "instructorOrOrg": "StatQuest with Josh Starmer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3CC4N4z3GJc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Residual fitting",
+        "Decision tree ensembles",
+        "Learning rate",
+        "Bias-variance trade-off"
+      ],
+      "chapters": [],
+      "whyRecommended": "Crystal-clear intuitive math behind gradient boosting, XGBoost, and LightGBM.",
+      "takeaways": [
+        "Explain and tune gradient-boosted trees on real enterprise tabular datasets"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A07-1",
+      "moduleId": "AI-A07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A07-2",
+      "moduleId": "AI-A07",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gradient Boost Part 1 (of 4): Regression Main Ideas",
+      "instructorOrOrg": "StatQuest with Josh Starmer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3CC4N4z3GJc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Residual fitting",
+        "Decision tree ensembles",
+        "Learning rate",
+        "Bias-variance trade-off"
+      ],
+      "chapters": [],
+      "whyRecommended": "Crystal-clear intuitive math behind gradient boosting, XGBoost, and LightGBM.",
+      "takeaways": [
+        "Explain and tune gradient-boosted trees on real enterprise tabular datasets"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A08-1",
+      "moduleId": "AI-A08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A08-2",
+      "moduleId": "AI-A08",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gradient Boost Part 1 (of 4): Regression Main Ideas",
+      "instructorOrOrg": "StatQuest with Josh Starmer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3CC4N4z3GJc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Residual fitting",
+        "Decision tree ensembles",
+        "Learning rate",
+        "Bias-variance trade-off"
+      ],
+      "chapters": [],
+      "whyRecommended": "Crystal-clear intuitive math behind gradient boosting, XGBoost, and LightGBM.",
+      "takeaways": [
+        "Explain and tune gradient-boosted trees on real enterprise tabular datasets"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A09-1",
+      "moduleId": "AI-A09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A09-2",
+      "moduleId": "AI-A09",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gradient Boost Part 1 (of 4): Regression Main Ideas",
+      "instructorOrOrg": "StatQuest with Josh Starmer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3CC4N4z3GJc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Residual fitting",
+        "Decision tree ensembles",
+        "Learning rate",
+        "Bias-variance trade-off"
+      ],
+      "chapters": [],
+      "whyRecommended": "Crystal-clear intuitive math behind gradient boosting, XGBoost, and LightGBM.",
+      "takeaways": [
+        "Explain and tune gradient-boosted trees on real enterprise tabular datasets"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A10-1",
+      "moduleId": "AI-A10",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Machine Learning for Everybody – Full Course",
+      "instructorOrOrg": "Kylie Ying (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Supervised vs unsupervised ML",
+        "Classification",
+        "Regression",
+        "Feature scaling",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear conceptual + Python scikit-learn foundation for classical ML workflows.",
+      "takeaways": [
+        "Train, split, evaluate, and diagnose supervised and unsupervised ML models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-A10-2",
+      "moduleId": "AI-A10",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gradient Boost Part 1 (of 4): Regression Main Ideas",
+      "instructorOrOrg": "StatQuest with Josh Starmer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3CC4N4z3GJc",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Residual fitting",
+        "Decision tree ensembles",
+        "Learning rate",
+        "Bias-variance trade-off"
+      ],
+      "chapters": [],
+      "whyRecommended": "Crystal-clear intuitive math behind gradient boosting, XGBoost, and LightGBM.",
+      "takeaways": [
+        "Explain and tune gradient-boosted trees on real enterprise tabular datasets"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-A01-1",
+      "moduleId": "AI-A01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A02-1",
+      "moduleId": "AI-A02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A03-1",
+      "moduleId": "AI-A03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A04-1",
+      "moduleId": "AI-A04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A05-1",
+      "moduleId": "AI-A05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A06-1",
+      "moduleId": "AI-A06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A07-1",
+      "moduleId": "AI-A07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A08-1",
+      "moduleId": "AI-A08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A09-1",
+      "moduleId": "AI-A09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-A10-1",
+      "moduleId": "AI-A10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "scikit-learn Official User Guide",
+      "authorOrOrg": "scikit-learn developers",
+      "resourceType": "official_docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "relevantSections": [
+        "Supervised Learning",
+        "Pipelines",
+        "Cross-validation",
+        "Metrics & Scoring"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build leakage-free ML pipelines, cross-validation splits, and calibrated evaluations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIA01-L1",
+      "moduleId": "AI-A01",
+      "level": 1,
+      "title": "Linear Algebra Hands-On Experiment & Baseline",
+      "description": "Implement cosine similarity, batch matmul, and SVD dimensionality reduction from scratch in NumPy. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA01-L3",
+      "moduleId": "AI-A01",
+      "level": 3,
+      "title": "Evaluated Production Linear Algebra Pipeline",
+      "description": "Wrap Linear Algebra into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA02-L1",
+      "moduleId": "AI-A02",
+      "level": 1,
+      "title": "Calculus Hands-On Experiment & Baseline",
+      "description": "Verify numerical vs analytical gradients for a 2-layer scalar autograd graph. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA02-L3",
+      "moduleId": "AI-A02",
+      "level": 3,
+      "title": "Evaluated Production Calculus Pipeline",
+      "description": "Wrap Calculus into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA03-L1",
+      "moduleId": "AI-A03",
+      "level": 1,
+      "title": "Probability Hands-On Experiment & Baseline",
+      "description": "Simulate pass@k vs pass^k agent reliability curves across 5-step workflows with varying per-step accuracy. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA03-L3",
+      "moduleId": "AI-A03",
+      "level": 3,
+      "title": "Evaluated Production Probability Pipeline",
+      "description": "Wrap Probability into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA04-L1",
+      "moduleId": "AI-A04",
+      "level": 1,
+      "title": "Statistics Hands-On Experiment & Baseline",
+      "description": "Compute paired bootstrap confidence intervals comparing two RAG prompt variants on a 100-query golden set. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA04-L3",
+      "moduleId": "AI-A04",
+      "level": 3,
+      "title": "Evaluated Production Statistics Pipeline",
+      "description": "Wrap Statistics into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA05-L1",
+      "moduleId": "AI-A05",
+      "level": 1,
+      "title": "Optimization Hands-On Experiment & Baseline",
+      "description": "Implement SGD with momentum and L2 weight decay on logistic regression and plot convergence. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA05-L3",
+      "moduleId": "AI-A05",
+      "level": 3,
+      "title": "Evaluated Production Optimization Pipeline",
+      "description": "Wrap Optimization into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA06-L1",
+      "moduleId": "AI-A06",
+      "level": 1,
+      "title": "Supervised Learning Hands-On Experiment & Baseline",
+      "description": "Build a leak-free scikit-learn ColumnTransformer + Pipeline predicting customer churn. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA06-L3",
+      "moduleId": "AI-A06",
+      "level": 3,
+      "title": "Evaluated Production Supervised Learning Pipeline",
+      "description": "Wrap Supervised Learning into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA07-L1",
+      "moduleId": "AI-A07",
+      "level": 1,
+      "title": "Unsupervised Learning Hands-On Experiment & Baseline",
+      "description": "Cluster 2,000 unlabeled support tickets via embeddings + UMAP + HDBSCAN to discover top automation intents. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA07-L3",
+      "moduleId": "AI-A07",
+      "level": 3,
+      "title": "Evaluated Production Unsupervised Learning Pipeline",
+      "description": "Wrap Unsupervised Learning into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA08-L1",
+      "moduleId": "AI-A08",
+      "level": 1,
+      "title": "Reinforcement Learning & DPO Hands-On Experiment & Baseline",
+      "description": "Curate a 100-pair chosen/rejected preference dataset from human thumbs-up/down agent traces. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA08-L3",
+      "moduleId": "AI-A08",
+      "level": 3,
+      "title": "Evaluated Production Reinforcement Learning & DPO Pipeline",
+      "description": "Wrap Reinforcement Learning & DPO into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA09-L1",
+      "moduleId": "AI-A09",
+      "level": 1,
+      "title": "Classification Hands-On Experiment & Baseline",
+      "description": "Optimize classification decision thresholds against asymmetric false-positive vs false-negative business costs. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA09-L3",
+      "moduleId": "AI-A09",
+      "level": 3,
+      "title": "Evaluated Production Classification Pipeline",
+      "description": "Wrap Classification into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA10-L1",
+      "moduleId": "AI-A10",
+      "level": 1,
+      "title": "Regression Hands-On Experiment & Baseline",
+      "description": "Train a quantile regression model predicting p50 and p90 ticket resolution times. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIA10-L3",
+      "moduleId": "AI-A10",
+      "level": 3,
+      "title": "Evaluated Production Regression Pipeline",
+      "description": "Wrap Regression into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for AI-Powered Decision Support System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

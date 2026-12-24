@@ -240,7 +240,7 @@ const CUSTOMER_SPECS: CustomerSpec[] = [
     why: 'Surfaces deal-breaking network, SSO, or compliance blockers in week 1 instead of week 6.',
     simulation: 'Lead a 20-minute technical discovery call with a client CISO and Principal Infra Engineer.',
     caseStudy: 'Uncovering PrivateLink-only egress requirements early allowed BYOC Terraform design before writing code.',
-    assessmentGate: 'Completed 20-item Technical & InfoSec Discovery workbook with zero "TBD" critical blockers.',
+    assessmentGate: 'Completed 20-item Technical & InfoSec Discovery workbook with zero unresolved critical blockers.',
     project: 'End-to-End Client Deployment Simulation',
   },
   {

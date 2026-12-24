@@ -11,7 +11,9 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "verify:batch": "node scripts/verify-batch.ts",
+    "verify:links": "node scripts/verify-links.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

@@ -8,10 +8,11 @@ import {
   Lock,
   Moon,
   SlidersHorizontal,
+  Sparkles,
   Sun,
   Sunrise,
 } from 'lucide-react';
-import { HeadquartersScene } from '@/components/building/HeadquartersScene';
+import { HeadquartersScene, type CameraPresetKey } from '@/components/building/HeadquartersScene';
 import type { InspectTarget } from '@/components/building/ArchitecturalWings';
 import { RoomInspectorDrawer } from '@/components/common/RoomInspectorDrawer';
 import { CONSTRUCTION_STAGES } from '@/engine/constructionEngine';
@@ -27,9 +28,9 @@ export const ExploreBuildingPage: React.FC<ExploreBuildingPageProps> = ({
   onNavigate,
   onOpenSkill,
 }) => {
-  const { evaluation, state, updateSettings } = useCareerStore();
+  const { evaluation, state, updateSettings, activeConstructionWork } = useCareerStore();
   const [selectedTarget, setSelectedTarget] = useState<InspectTarget | null>('core');
-  const [cameraPreset, setCameraPreset] = useState<InspectTarget | 'aerial' | 'ground'>('aerial');
+  const [cameraPreset, setCameraPreset] = useState<CameraPresetKey>('aerial');
   const [interiorCutaway, setInteriorCutaway] = useState(false);
   const [activeFloor, setActiveFloor] = useState<'all' | 0 | 1 | 2 | 3>('all');
   const [blueprintPreviewMode, setBlueprintPreviewMode] = useState(false);
@@ -52,6 +53,7 @@ export const ExploreBuildingPage: React.FC<ExploreBuildingPageProps> = ({
         interiorCutaway={interiorCutaway}
         activeFloor={activeFloor}
         blueprintStageOverride={blueprintPreviewMode ? previewStage : null}
+        activeWork={blueprintPreviewMode ? null : activeConstructionWork}
         lightingPreset={state.settings.lightingPreset}
         graphicsQuality={state.settings.graphicsQuality}
       />
@@ -189,8 +191,29 @@ export const ExploreBuildingPage: React.FC<ExploreBuildingPageProps> = ({
           </div>
         </div>
 
-        {/* Read-Only Blueprint Vision Preview & Dependency Drawer Toggle */}
+        {/* Read-Only Final Look & Blueprint Vision Preview */}
         <div className="arch-panel rounded-2xl p-3.5 space-y-2.5">
+          <button
+            type="button"
+            onClick={() => {
+              const enableFinal = !(blueprintPreviewMode && previewStage === 7);
+              setBlueprintPreviewMode(enableFinal);
+              setPreviewStage(enableFinal ? 7 : evaluation.currentStage);
+              setCameraPreset(enableFinal ? 'finalShowcase' : 'aerial');
+              if (enableFinal) setSelectedTarget(null);
+            }}
+            className={`flex w-full items-center justify-center gap-1.5 rounded-xl border py-2 text-xs font-semibold transition ${
+              blueprintPreviewMode && previewStage === 7
+                ? 'border-violet-400/70 bg-violet-600/30 text-white'
+                : 'border-violet-400/35 bg-violet-600/15 text-violet-200 hover:bg-violet-600/25'
+            }`}
+          >
+            <Sparkles className="h-3.5 w-3.5" />
+            {blueprintPreviewMode && previewStage === 7
+              ? 'Exit Final Look (Return to Live Site)'
+              : 'Preview Final Look (Stage 7 HQ)'}
+          </button>
+
           <div className="flex items-center justify-between">
             <span className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-cyan-300">
               <Eye className="h-3.5 w-3.5" /> Blueprint Vision (Read-Only)

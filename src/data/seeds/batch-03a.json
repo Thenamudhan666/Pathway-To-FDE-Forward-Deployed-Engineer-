@@ -1,0 +1,1900 @@
+{
+  "batchMeta": {
+    "batchId": "03A",
+    "name": "SDE DSA & Problem Solving",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "SDE-A06",
+      "SDE-A07"
+    ]
+  },
+  "modules": [
+    {
+      "id": "SDE-A06",
+      "pdfCode": "SDE-A06",
+      "skillName": "Data Structures & Algorithms (DSA)",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "CS Fundamentals",
+      "priority": "Must Learn",
+      "category": "coding_major",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Essential both for clearing FDE technical interviews (150+ problems target) and solving real graph/DAG scheduling, caching, and retrieval ranking problems.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Distributed Job Processing System.",
+        "expectedOutcome": "Operate Data Structures & Algorithms (DSA) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Data Structures & Algorithms (DSA)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Data Structures & Algorithms (DSA)",
+          "How Data Structures & Algorithms (DSA) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Data Structures & Algorithms (DSA)",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Distributed Job Processing System",
+          "Big-O analysis, hash tables, stacks/queues, binary trees, graphs (BFS/DFS/topological sort), priority queues, sliding window, two pointers, "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 20,
+        "requiredProblemsByDifficulty": {
+          "easy": 8,
+          "medium": 8,
+          "hard": 4
+        },
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A06"
+    },
+    {
+      "id": "SDE-A07",
+      "pdfCode": "SDE-A07",
+      "skillName": "Problem Solving",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "CS Fundamentals",
+      "priority": "Must Learn",
+      "category": "coding_major",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "FDEs confront poorly specified client data and live incidents where disciplined problem framing separates fast resolution from thrashing.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Scalable REST API Platform.",
+        "expectedOutcome": "Operate Problem Solving in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Problem Solving",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Problem Solving",
+          "How Problem Solving integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Problem Solving",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Scalable REST API Platform",
+          "Systematic decomposition of ambiguous engineering problems into crisp inputs, invariants, boundary cases, and testable increments."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 20,
+        "requiredProblemsByDifficulty": {
+          "easy": 8,
+          "medium": 8,
+          "hard": 4
+        },
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A07"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-SDE-A06-1",
+      "moduleId": "SDE-A06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Data Structures and Algorithms Visually – Crash Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=RpLnQnurpLY",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Big-O",
+        "Arrays",
+        "Hash Maps",
+        "Linked Lists",
+        "Trees",
+        "Graphs",
+        "Dynamic Programming"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual mental model for core data structures and algorithmic patterns required in FDE screens.",
+      "takeaways": [
+        "Choose the optimal data structure and analyze time/space trade-offs accurately"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A07-1",
+      "moduleId": "SDE-A07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn Data Structures and Algorithms Visually – Crash Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=RpLnQnurpLY",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Big-O",
+        "Arrays",
+        "Hash Maps",
+        "Linked Lists",
+        "Trees",
+        "Graphs",
+        "Dynamic Programming"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual mental model for core data structures and algorithmic patterns required in FDE screens.",
+      "takeaways": [
+        "Choose the optimal data structure and analyze time/space trade-offs accurately"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-SDE-A06-1",
+      "moduleId": "SDE-A06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "NeetCode 150 Roadmap",
+      "authorOrOrg": "NeetCode",
+      "resourceType": "guide",
+      "url": "https://neetcode.io/roadmap",
+      "relevantSections": [
+        "Arrays & Hashing",
+        "Two Pointers",
+        "Trees",
+        "Graphs",
+        "1-D & 2-D DP"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Follow the dependency-ordered DSA graph systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A06-2",
+      "moduleId": "SDE-A06",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "VisuAlgo — Visualising Data Structures and Algorithms",
+      "authorOrOrg": "NUS (Steven Halim)",
+      "resourceType": "guide",
+      "url": "https://visualgo.net/en",
+      "relevantSections": [
+        "Sorting",
+        "Binary Heap",
+        "BST",
+        "Graph Traversal",
+        "Dijkstra"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Visualize pointer updates, tree rotations, heapify, and shortest paths.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A06-3",
+      "moduleId": "SDE-A06",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Python TimeComplexity Wiki",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://wiki.python.org/moin/TimeComplexity",
+      "relevantSections": [
+        "list",
+        "collections.deque",
+        "set",
+        "dict"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Avoid hidden O(n) built-in operations when analyzing Python solutions.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A07-1",
+      "moduleId": "SDE-A07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Algorithms for Competitive Programming (CP-Algorithms)",
+      "authorOrOrg": "CP-Algorithms",
+      "resourceType": "handbook",
+      "url": "https://cp-algorithms.com/",
+      "relevantSections": [
+        "Data Structures (DSU, Monotonic Queue)",
+        "Graphs",
+        "Dynamic Programming"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Reference clean proofs and implementations for advanced algorithmic patterns.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A07-2",
+      "moduleId": "SDE-A07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Python TimeComplexity Wiki",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://wiki.python.org/moin/TimeComplexity",
+      "relevantSections": [
+        "list",
+        "collections.deque",
+        "set",
+        "dict"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Avoid hidden O(n) built-in operations when analyzing Python solutions.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A07-3",
+      "moduleId": "SDE-A07",
+      "stage": "fundamentals",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "NeetCode 150 Roadmap",
+      "authorOrOrg": "NeetCode",
+      "resourceType": "guide",
+      "url": "https://neetcode.io/roadmap",
+      "relevantSections": [
+        "Arrays & Hashing",
+        "Two Pointers",
+        "Trees",
+        "Graphs",
+        "1-D & 2-D DP"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Follow the dependency-ordered DSA graph systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [
+    {
+      "id": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "title": "Core DSA Across All 18 Topics (20)",
+      "track": "dsa",
+      "targetCount": 20,
+      "distribution": {
+        "easy": 8,
+        "medium": 8,
+        "hard": 4
+      }
+    },
+    {
+      "id": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "title": "Problem-Solving Patterns & Optimization (20)",
+      "track": "dsa",
+      "targetCount": 20,
+      "distribution": {
+        "easy": 8,
+        "medium": 8,
+        "hard": 4
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "DSA-01",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 1,
+      "title": "Classify 8 Code Snippets by Big-O Time & Space",
+      "summary": "Analyze loops, halving searches, nested dependent bounds, and recursive call stacks to state exact tight Big-O bounds.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Time Complexity",
+        "Space Complexity"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Distinguish O(n log n) from O(n) when inner work halves each step."
+      ],
+      "expectedTimeComplexity": "Varies",
+      "expectedSpaceComplexity": "Varies",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Sum work per level/iteration and include recursion stack frame depth in auxiliary space.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-02",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 2,
+      "title": "In-Place Sorted Array Deduplication",
+      "summary": "Remove duplicates from a sorted array in-place and return the new unique length using O(1) extra space.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Arrays",
+        "Two Pointers"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Maintain a slow write index and fast scan index."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Copy nums[fast] to nums[slow] whenever nums[fast] != nums[slow - 1].",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-03",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 3,
+      "title": "Immutable Range Sum Query (Prefix Sums)",
+      "summary": "Precompute prefix sums so any sumRange(left, right) answers in O(1) time.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Arrays",
+        "Prefix Sum"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Store prefix[0] = 0 so sum(l..r) = prefix[r+1] - prefix[l]."
+      ],
+      "expectedTimeComplexity": "O(1) query",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Build prefix array of length n+1 during init and subtract prefix[left] from prefix[right+1].",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-04",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 4,
+      "title": "Alphanumeric Palindrome Validator",
+      "summary": "Verify whether a string is a palindrome ignoring case and non-alphanumeric characters in O(1) space.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Strings",
+        "Two Pointers"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Advance left/right pointers past non-alphanumeric chars before comparing lowercased chars."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Converge l and r inward skipping !isalnum() characters and checking s[l].lower() == s[r].lower().",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-05",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 5,
+      "title": "Two-Sum Index Lookup",
+      "summary": "Return indices of two numbers summing to target in one pass using a hash map.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Hash Maps",
+        "Arrays"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Check if (target - num) is already in seen before inserting num."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Store value -> index in a dict; when complement exists, return [seen[comp], i].",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-06",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 6,
+      "title": "Reverse a Singly Linked List",
+      "summary": "Reverse a singly linked list iteratively in O(1) space and also trace the recursive equivalent.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Linked Lists",
+        "Pointers"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Save next_node before reassigning curr.next = prev."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Iterate updating nxt = curr.next; curr.next = prev; prev = curr; curr = nxt until curr is None.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-07",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 7,
+      "title": "Valid Balanced Brackets",
+      "summary": "Validate nested (), [], and {} brackets using a LIFO stack.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Stacks",
+        "Strings"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Map closing brackets to expected opening brackets."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Push opening brackets, pop and match on closing brackets, and assert stack is empty at the end.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-08",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 8,
+      "title": "Moving Average Over a Fixed Data Stream",
+      "summary": "Compute the rolling average of the last W latency samples in O(1) per sample using a queue.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Queues",
+        "Sliding Window"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Use collections.deque and maintain a running window_sum."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(W)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Append new value, add to running sum, popleft and subtract when len(q) > W.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-09",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 9,
+      "title": "Search in a Rotated Sorted Array",
+      "summary": "Find target in a distinct rotated sorted array in O(log n) time.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Searching",
+        "Binary Search"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "At every mid, at least one half [l..mid] or [mid..r] is strictly sorted."
+      ],
+      "expectedTimeComplexity": "O(log n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Identify the sorted half, check if target lies inside its range, and narrow search space by half.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-10",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 10,
+      "title": "Implement Merge Sort From Scratch",
+      "summary": "Write stable top-down Merge Sort and prove its O(n log n) time and O(n) space complexity.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Sorting",
+        "Recursion",
+        "Divide & Conquer"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Use <= when picking from the left half to guarantee stability."
+      ],
+      "expectedTimeComplexity": "O(n log n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Split at mid, recursively sort halves, and merge linearly into an output buffer.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-11",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 11,
+      "title": "Fast Exponentiation (Binary Power)",
+      "summary": "Compute x^n (supporting negative exponents) using divide-and-conquer recursion/iteration in O(log n) time.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Recursion",
+        "Divide & Conquer"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Square base and halve exponent each step; invert x for negative n."
+      ],
+      "expectedTimeComplexity": "O(log n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Handle n < 0 by inverting x; multiply result by x whenever n is odd while squaring x and right-shifting n.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-12",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 12,
+      "title": "Binary Tree Level-Order Traversal (BFS)",
+      "summary": "Return node values grouped level by level from top to bottom using a FIFO queue.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Trees",
+        "Queues",
+        "BFS"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Snapshot level_size = len(queue) at the start of each level loop."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(w)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Dequeue level_size nodes per iteration, record values, and enqueue non-null children.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-13",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 13,
+      "title": "Validate BST & Find Kth Smallest",
+      "summary": "Verify strict Binary Search Tree bounds (-inf, +inf) and retrieve the kth smallest node via in-order traversal.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Binary Search Trees",
+        "DFS"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Pass tight (low, high) ancestor bounds down recursion rather than only checking immediate children."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(h)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Validate low < node.val < high recursively; use iterative in-order stack to stop at step k.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-14",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 14,
+      "title": "Top K Frequent Error Codes (Min-Heap)",
+      "summary": "Return the k most frequent error codes from a log stream in O(n log k) time using a bounded heap.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Heaps",
+        "Hash Maps"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Keep a min-heap of size k keyed by frequency; pop whenever size exceeds k."
+      ],
+      "expectedTimeComplexity": "O(n log k)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Count with Counter, push (freq, code) into heapq, and pop smallest when len(heap) > k.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-15",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 15,
+      "title": "Service Startup Order (Topological Sort)",
+      "summary": "Given microservice dependency edges, compute a valid startup order or detect circular dependencies.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Graphs",
+        "Topological Sort",
+        "BFS"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Enqueue all 0-indegree nodes and decrement neighbor indegrees as nodes are emitted."
+      ],
+      "expectedTimeComplexity": "O(V + E)",
+      "expectedSpaceComplexity": "O(V + E)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Apply Kahn BFS; if emitted count < V, a dependency cycle exists.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-16",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 16,
+      "title": "Non-Overlapping Interval Scheduling (Greedy)",
+      "summary": "Find the minimum number of intervals to remove so remaining deployments do not overlap.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Greedy Algorithms",
+        "Sorting"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Sort intervals by earliest END time to maximize remaining room."
+      ],
+      "expectedTimeComplexity": "O(n log n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Greedily keep the interval finishing earliest whenever a conflict occurs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-17",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 17,
+      "title": "N-Queens Valid Board Placement",
+      "summary": "Find all distinct N-Queens placements using backtracking with O(1) column and diagonal conflict sets.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Backtracking",
+        "Recursion"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Track cols, (r - c) main diagonals, and (r + c) anti-diagonals in sets."
+      ],
+      "expectedTimeComplexity": "O(N!)",
+      "expectedSpaceComplexity": "O(N)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Place one queen per row, prune invalid columns/diagonals in O(1), and backtrack state cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-18",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 18,
+      "title": "Lowest-Latency Network Path (Dijkstra)",
+      "summary": "Compute shortest weighted latency from gateway node 0 to all services in a non-negative weighted graph.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Graphs",
+        "Heaps",
+        "Dijkstra"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Skip stale heap entries where popped dist > best[u]."
+      ],
+      "expectedTimeComplexity": "O((V + E) log V)",
+      "expectedSpaceComplexity": "O(V + E)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Use a min-heap of (dist, node), relax outgoing edges when dist + w < best[v], and skip stale pops.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-19",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 19,
+      "title": "Minimum Edit Distance (2-D Dynamic Programming)",
+      "summary": "Compute minimum insert/delete/replace edits to transform word1 into word2 using space-optimized DP.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Dynamic Programming",
+        "Strings"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Compare dp[i-1][j-1] (match/replace), dp[i-1][j] (delete), and dp[i][j-1] (insert)."
+      ],
+      "expectedTimeComplexity": "O(m * n)",
+      "expectedSpaceComplexity": "O(min(m, n))",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Fill 2-row DP table with base cases for empty prefixes and transition on char equality.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "DSA-20",
+      "problemSetId": "PS-DSA-01",
+      "moduleId": "SDE-A06",
+      "orderIndex": 20,
+      "title": "Serialize & Deserialize a Binary Tree",
+      "summary": "Design a lossless string codec serializing and reconstructing any binary tree including null children.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Trees",
+        "DFS/BFS",
+        "Recursion"
+      ],
+      "skillsRequired": [
+        "SDE-A06"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Emit sentinel \"#\" for null nodes in preorder DFS so reconstruction is unambiguous."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Encode preorder values + \"#\" sentinels separated by commas; rebuild consuming an iterator.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-01",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 1,
+      "title": "Constraints-to-Algorithm Mapping Drill",
+      "summary": "Given 10 input constraint bounds (n <= 20 up to n <= 10^7), choose the tightest passing Big-O target and algorithm family.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Constraints Analysis",
+        "Big-O"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Assume ~10^7-10^8 simple ops/sec in interview time limits."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "n<=20 -> backtracking/bitmask; n<=10^3 -> O(n^2); n<=10^5 -> O(n log n)/O(n); n>=10^7 -> O(n)/O(log n).",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-02",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 2,
+      "title": "Eliminate O(n^2) Duplicate Detection",
+      "summary": "Refactor a quadratic nested-loop duplicate check into a single-pass O(n) hash-set solution.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Hash Sets",
+        "Optimization"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Trade O(n) space for O(1) average lookup."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Check membership in a set while scanning once and short-circuit immediately on match.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-03",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 3,
+      "title": "Two-Pointer Pair Sum on Sorted Array",
+      "summary": "Find two elements summing to target in a sorted array using O(1) extra space.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Two Pointers",
+        "Invariants"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Move left up if sum < target; move right down if sum > target."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Exploit sorted monotonicity from both ends until pointers meet.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-04",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 4,
+      "title": "Max Throughput in Any K-Second Window",
+      "summary": "Find the maximum sum of any contiguous subarray of fixed length K.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Fixed Sliding Window"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Add entering element and subtract exiting element in O(1)."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Slide window by window_sum += nums[i] - nums[i - k] and track global max.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-05",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 5,
+      "title": "Detect Linked List Cycle (Fast/Slow Pointers)",
+      "summary": "Determine if a linked list contains a cycle using Floyd tortoise-and-hare pointers in O(1) space.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Fast/Slow Pointers",
+        "Linked Lists"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Advance slow by 1 and fast by 2 while fast and fast.next exist."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "If fast catches slow, a cycle exists; if fast hits None, list is acyclic.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-06",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 6,
+      "title": "Adversarial Edge-Case Checklist Drill",
+      "summary": "Write unit tests covering empty, single-element, all-equal, negative, overflow, and skewed inputs for a utility.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Edge Cases",
+        "Testing"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Always test boundaries before submitting in live coding screens."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Enumerate 6 canonical boundary inputs and assert deterministic non-crashing outputs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-07",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 7,
+      "title": "Best Single Buy/Sell Stock Profit",
+      "summary": "Track running minimum price to compute maximum single-transaction profit in one pass.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Greedy",
+        "Running State"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Update min_price seen so far and compare price - min_price."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Maintain min_so_far and best_profit across a single O(n) pass.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-08",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 8,
+      "title": "Fix Off-by-One Binary Search Bounds",
+      "summary": "Find the first index >= target (lower_bound) without infinite loops on duplicate elements.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Binary Search",
+        "Loop Invariants"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Use half-open [lo, hi) with hi = len(nums) and while lo < hi:."
+      ],
+      "expectedTimeComplexity": "O(log n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Maintain invariant nums[..lo) < target and nums[hi..] >= target; shrink hi=mid or lo=mid+1.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-09",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 9,
+      "title": "Longest Substring Without Repeating Characters",
+      "summary": "Find the length of the longest substring with all unique characters using a variable sliding window.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Variable Sliding Window",
+        "Hash Map"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Store last seen index of each char and jump left = max(left, last[ch] + 1)."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(min(n, alphabet))",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Maintain character -> last index dict; advance left monotonically on repeats.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-10",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 10,
+      "title": "Next Greater Latency Spike (Monotonic Stack)",
+      "summary": "For each timestamp, compute how many steps until a strictly higher latency occurs.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Monotonic Stack"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Keep indices of unresolved decreasing latencies on a stack."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Pop indices with latency < current and record i - popped_idx; every index pushes/pops at most once.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-11",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 11,
+      "title": "Minimum Worker Speed (Binary Search on Answer)",
+      "summary": "Find the minimum processing rate per hour to finish all job batches within H hours.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Binary Search on Answer",
+        "Monotonicity"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Feasibility is monotonic: if speed k works, all speeds > k also work."
+      ],
+      "expectedTimeComplexity": "O(n log max_batch)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Binary search speed in [1, max(batches)] using ceil division sum((b + k - 1)//k) <= H.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-12",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 12,
+      "title": "Subarrays Summing to Exact Target K",
+      "summary": "Count contiguous subarrays summing to K (with negative numbers allowed) in O(n) time.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Prefix Sum",
+        "Hash Map"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Count how many prior prefix sums equal current_prefix - K."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Initialize freq = {0: 1}; accumulate total += freq[prefix - k] before incrementing freq[prefix].",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-13",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 13,
+      "title": "Peak Concurrent Active Sessions (Sweep Line)",
+      "summary": "Given login/logout intervals, compute the maximum number of simultaneous users.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Sweep Line",
+        "Sorting"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Emit (start, +1) and (end, -1) events and sort carefully on ties."
+      ],
+      "expectedTimeComplexity": "O(n log n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Sort events with -1 before +1 on ties, sweep running active count, and record peak.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-14",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 14,
+      "title": "Connected Tenant Clusters (Union-Find DSU)",
+      "summary": "Count connected components across dynamic tenant merge events using path compression and union by rank.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Union-Find",
+        "Graphs"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Decrement component count only when find(a) != find(b)."
+      ],
+      "expectedTimeComplexity": "O(E * alpha(V))",
+      "expectedSpaceComplexity": "O(V)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Maintain parent & rank arrays; compress paths during find() for near-O(1) amortized merges.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-15",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 15,
+      "title": "Alert Propagation Time (Multi-Source BFS)",
+      "summary": "Given a grid with initially failing nodes, compute minimum minutes until all reachable nodes are affected.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Multi-Source BFS",
+        "Grids"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Seed the BFS queue with ALL initial sources simultaneously at minute 0."
+      ],
+      "expectedTimeComplexity": "O(R * C)",
+      "expectedSpaceComplexity": "O(R * C)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Enqueue all initial failing cells together and expand level by level until healthy cells reach 0.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-16",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 16,
+      "title": "3-Way In-Place Partition (Dutch National Flag)",
+      "summary": "Partition priorities 0, 1, 2 in-place in a single pass with O(1) space.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Three Pointers",
+        "In-Place Partition"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 16,
+      "hints": [
+        "Do NOT increment mid after swapping with high because the incoming element is uninspected."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Keep [0..low)=0, [low..mid)=1, (high..n-1]=2 and swap mid with low or high.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-17",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 17,
+      "title": "LRU Cache (O(1) Get & Put From Scratch)",
+      "summary": "Implement an LRU cache using a hash map and a custom doubly linked list with sentinel head/tail nodes.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Hash Map",
+        "Doubly Linked List",
+        "System Design"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Dummy head and tail sentinels eliminate all null pointer edge cases on insert/remove."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(capacity)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Map key -> node; move touched nodes to MRU sentinel and evict LRU sentinel neighbor on overflow.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-18",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 18,
+      "title": "Running Median of a Latency Stream (Two Heaps)",
+      "summary": "Support addNum(x) in O(log n) and findMedian() in O(1) using balanced max-heap and min-heap.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Two Heaps",
+        "Streaming"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 28,
+      "hints": [
+        "Negate values in Python heapq to emulate a max-heap for the lower half."
+      ],
+      "expectedTimeComplexity": "O(log n) add, O(1) median",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Maintain len(low) == len(high) or len(low) == len(high) + 1 after each insert.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-19",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 19,
+      "title": "Minimum Window Substring Covering Required Tokens",
+      "summary": "Find the shortest substring of s containing every character (with multiplicity) of t in O(n) time.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Sliding Window",
+        "Frequency Map"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Track `formed == required` unique chars satisfied; shrink left aggressively while valid."
+      ],
+      "expectedTimeComplexity": "O(n + m)",
+      "expectedSpaceComplexity": "O(m)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Expand right until all required counts are met, record best window, then contract left.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PS-20",
+      "problemSetId": "PS-PS-01",
+      "moduleId": "SDE-A07",
+      "orderIndex": 20,
+      "title": "Trapping Rain Water (O(1) Space Two Pointers)",
+      "summary": "Compute trapped water across elevation bars using O(1) space without precomputing prefix/suffix arrays.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Two Pointers",
+        "Invariants"
+      ],
+      "skillsRequired": [
+        "SDE-A07"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Always advance the side with the smaller boundary max."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Maintain leftMax and rightMax; whichever side is lower determines water trapped at that pointer.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-SDEA06-L1",
+      "moduleId": "SDE-A06",
+      "level": 1,
+      "title": "Data Structures & Algorithms (DSA) Foundations Lab",
+      "description": "Build a clean, typed standalone utility applying core Data Structures & Algorithms (DSA) fundamentals with deterministic unit tests.",
+      "requirements": [
+        "Strict typing / clean lint pass",
+        "At least 8 passing unit tests covering edge cases",
+        "Concise README with run instructions"
+      ],
+      "expectedOutput": "GitHub repository with source code and passing test run.",
+      "constraints": [
+        "No copy-pasted boilerplate without tests"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass from a clean environment",
+        "Handles empty and invalid inputs gracefully"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Correctness & edge cases",
+          "maxPoints": 60,
+          "passingStandard": "All unit tests pass reliably"
+        },
+        {
+          "criterion": "Code clarity & typing",
+          "maxPoints": 40,
+          "passingStandard": "Clean naming, modular functions, zero lint errors"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA06-L3",
+      "moduleId": "SDE-A06",
+      "level": 3,
+      "title": "Data Structures & Algorithms (DSA) Integrated Production Module",
+      "description": "Solve and log 75 core NeetCode patterns in typed Python, including DAG topological execution and LRU cache implementation. Integrate it with realistic client data, error handling, and automated regression checks.",
+      "requirements": [
+        "Handles messy real-world input safely",
+        "Automated pytest/Vitest suite >= 80% coverage",
+        "Structured logging & clear README"
+      ],
+      "expectedOutput": "Production-ready module contributing directly toward Distributed Job Processing System.",
+      "constraints": [
+        "Must run deterministically via a single CLI or test command"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration tests verify end-to-end data flow",
+        "Error paths never crash silently"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "End-to-end integration",
+          "maxPoints": 50,
+          "passingStandard": "Works on messy realistic inputs"
+        },
+        {
+          "criterion": "Testing & error resilience",
+          "maxPoints": 50,
+          "passingStandard": "Automated tests cover both success and failure modes"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA06-L4",
+      "moduleId": "SDE-A06",
+      "level": 4,
+      "title": "Production-Hardened Data Structures & Algorithms (DSA) Benchmark & CI",
+      "description": "Harden your Data Structures & Algorithms (DSA) implementation with GitHub Actions CI, latency/memory measurements, security boundary checks, and technical docs.",
+      "requirements": [
+        "Automated CI workflow running lint + tests on push",
+        "Documented performance/complexity benchmark",
+        "Security & input-validation review notes"
+      ],
+      "expectedOutput": "Public GitHub repo with green CI badge and benchmark report.",
+      "constraints": [
+        "Zero hardcoded secrets or unvalidated inputs"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "CI passes cleanly",
+        "Benchmark numbers are measured locally and reproducible"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Production engineering hygiene",
+          "maxPoints": 60,
+          "passingStandard": "CI, logging, validation, and tests all verified"
+        },
+        {
+          "criterion": "Benchmark & documentation",
+          "maxPoints": 40,
+          "passingStandard": "Clear reproducible measurements and runbook"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA07-L1",
+      "moduleId": "SDE-A07",
+      "level": 1,
+      "title": "Problem Solving Foundations Lab",
+      "description": "Build a clean, typed standalone utility applying core Problem Solving fundamentals with deterministic unit tests.",
+      "requirements": [
+        "Strict typing / clean lint pass",
+        "At least 8 passing unit tests covering edge cases",
+        "Concise README with run instructions"
+      ],
+      "expectedOutput": "GitHub repository with source code and passing test run.",
+      "constraints": [
+        "No copy-pasted boilerplate without tests"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass from a clean environment",
+        "Handles empty and invalid inputs gracefully"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Correctness & edge cases",
+          "maxPoints": 60,
+          "passingStandard": "All unit tests pass reliably"
+        },
+        {
+          "criterion": "Code clarity & typing",
+          "maxPoints": 40,
+          "passingStandard": "Clean naming, modular functions, zero lint errors"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA07-L3",
+      "moduleId": "SDE-A07",
+      "level": 3,
+      "title": "Problem Solving Integrated Production Module",
+      "description": "Document edge-case matrices and invariant assertions for 10 production bug scenarios before writing fixes. Integrate it with realistic client data, error handling, and automated regression checks.",
+      "requirements": [
+        "Handles messy real-world input safely",
+        "Automated pytest/Vitest suite >= 80% coverage",
+        "Structured logging & clear README"
+      ],
+      "expectedOutput": "Production-ready module contributing directly toward Scalable REST API Platform.",
+      "constraints": [
+        "Must run deterministically via a single CLI or test command"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration tests verify end-to-end data flow",
+        "Error paths never crash silently"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "End-to-end integration",
+          "maxPoints": 50,
+          "passingStandard": "Works on messy realistic inputs"
+        },
+        {
+          "criterion": "Testing & error resilience",
+          "maxPoints": 50,
+          "passingStandard": "Automated tests cover both success and failure modes"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA07-L4",
+      "moduleId": "SDE-A07",
+      "level": 4,
+      "title": "Production-Hardened Problem Solving Benchmark & CI",
+      "description": "Harden your Problem Solving implementation with GitHub Actions CI, latency/memory measurements, security boundary checks, and technical docs.",
+      "requirements": [
+        "Automated CI workflow running lint + tests on push",
+        "Documented performance/complexity benchmark",
+        "Security & input-validation review notes"
+      ],
+      "expectedOutput": "Public GitHub repo with green CI badge and benchmark report.",
+      "constraints": [
+        "Zero hardcoded secrets or unvalidated inputs"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "CI passes cleanly",
+        "Benchmark numbers are measured locally and reproducible"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Production engineering hygiene",
+          "maxPoints": 60,
+          "passingStandard": "CI, logging, validation, and tests all verified"
+        },
+        {
+          "criterion": "Benchmark & documentation",
+          "maxPoints": 40,
+          "passingStandard": "Clear reproducible measurements and runbook"
+        }
+      ]
+    }
+  ]
+}

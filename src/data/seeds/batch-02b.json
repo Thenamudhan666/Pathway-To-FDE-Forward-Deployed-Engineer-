@@ -1,0 +1,3825 @@
+{
+  "batchMeta": {
+    "batchId": "02B",
+    "name": "SDE Prog Foundations Rest",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "SDE-A02",
+      "SDE-A03",
+      "SDE-A05",
+      "SDE-A08",
+      "SDE-A10",
+      "SDE-A11",
+      "SDE-A13",
+      "SDE-A14"
+    ]
+  },
+  "modules": [
+    {
+      "id": "SDE-A02",
+      "pdfCode": "SDE-A02",
+      "skillName": "JavaScript & TypeScript",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Core Languages",
+      "priority": "Must Learn",
+      "category": "coding_major",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "FDEs build interactive streaming AI frontends, BFF APIs, and integrate directly with enterprise JS/TS stacks.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate JavaScript & TypeScript in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of JavaScript & TypeScript",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of JavaScript & TypeScript",
+          "How JavaScript & TypeScript integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "JavaScript & TypeScript",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Type-safe JavaScript/TypeScript programming including closures, event loop, modules, generic types, utility types, and Zod runtime validatio"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 20,
+        "requiredProblemsByDifficulty": {
+          "easy": 8,
+          "medium": 8,
+          "hard": 4
+        },
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A02"
+    },
+    {
+      "id": "SDE-A03",
+      "pdfCode": "SDE-A03",
+      "skillName": "Java Fundamentals & Advanced Concepts",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Core Languages",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Large enterprise clients in banking, insurance, and telecom frequently run Java backends that FDE AI systems must integrate with.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Integration Connector.",
+        "expectedOutcome": "Operate Java Fundamentals & Advanced Concepts in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Java Fundamentals & Advanced Concepts",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Java Fundamentals & Advanced Concepts",
+          "How Java Fundamentals & Advanced Concepts integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Java Fundamentals & Advanced Concepts",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Enterprise Integration Connector",
+          "Core Java syntax, JVM memory/GC model, collections framework, streams, concurrency utilities, and navigating enterprise Spring Boot services"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A03"
+    },
+    {
+      "id": "SDE-A05",
+      "pdfCode": "SDE-A05",
+      "skillName": "Functional Programming",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Paradigms",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Predictable immutable pipelines make AI agent state graphs, RAG transforms, and frontend UI state dramatically easier to test and debug.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Autonomous Business Workflow Agent.",
+        "expectedOutcome": "Operate Functional Programming in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Functional Programming",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Functional Programming",
+          "How Functional Programming integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Functional Programming",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Autonomous Business Workflow Agent",
+          "Immutable state updates, pure transformations, function composition, and avoiding side-effect bugs in data pipelines and React/LangGraph red"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A05"
+    },
+    {
+      "id": "SDE-A08",
+      "pdfCode": "SDE-A08",
+      "skillName": "Memory Management",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Systems",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Document ingestion, PDF parsing, and embedding pipelines routinely OOM containers if FDEs load entire corpora into RAM.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping AI Document Processing Pipeline.",
+        "expectedOutcome": "Operate Memory Management in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Memory Management",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Memory Management",
+          "How Memory Management integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Memory Management",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside AI Document Processing Pipeline",
+          "Understanding Python reference counting/cyclic GC, Node V8 heap limits, memory profiling (tracemalloc), and streaming generators to prevent "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A08"
+    },
+    {
+      "id": "SDE-A10",
+      "pdfCode": "SDE-A10",
+      "skillName": "Concurrency & Parallelism",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Systems",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01",
+        "SDE-A09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Production AI systems run concurrent tool calls, parallel document ingestion, and high-throughput FastAPI workers simultaneously.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Distributed Job Processing System.",
+        "expectedOutcome": "Operate Concurrency & Parallelism in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Concurrency & Parallelism",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Concurrency & Parallelism",
+          "How Concurrency & Parallelism integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Concurrency & Parallelism",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Distributed Job Processing System",
+          "Distinguishing I/O-bound vs CPU-bound workloads, threading, multiprocessing, GIL constraints, deadlocks, race conditions, and bounded worker"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A10"
+    },
+    {
+      "id": "SDE-A11",
+      "pdfCode": "SDE-A11",
+      "skillName": "Asynchronous Programming (Asyncio)",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Systems",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "FastAPI, streaming LLM responses, parallel RAG retrieval, and multi-agent fan-out all rely directly on correct async I/O without blocking the event loop.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Real-Time Collaboration App.",
+        "expectedOutcome": "Operate Asynchronous Programming (Asyncio) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Asynchronous Programming (Asyncio)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Asynchronous Programming (Asyncio)",
+          "How Asynchronous Programming (Asyncio) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Asynchronous Programming (Asyncio)",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Real-Time Collaboration App",
+          "Non-blocking I/O with Python asyncio and JS Promises: event loop mechanics, structured concurrency (TaskGroup), cancellation, timeouts, and "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A11"
+    },
+    {
+      "id": "SDE-A13",
+      "pdfCode": "SDE-A13",
+      "skillName": "Design Patterns",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Craftsmanship",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Allows FDEs to isolate client-specific quirks behind clean Adapter interfaces while preserving a reusable core platform.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Microservices E-Commerce Platform.",
+        "expectedOutcome": "Operate Design Patterns in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Design Patterns",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Design Patterns",
+          "How Design Patterns integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Design Patterns",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Microservices E-Commerce Platform",
+          "Applying practical Gang-of-Four and cloud resilience patterns without over-engineering: Repository, Adapter, Strategy, Factory, Observer, an"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A13"
+    },
+    {
+      "id": "SDE-A14",
+      "pdfCode": "SDE-A14",
+      "skillName": "SOLID Principles",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Craftsmanship",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A04",
+        "SDE-A12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enables testable dependency injection (e.g., swapping real DBs/LLMs for fakes in CI) and prevents tightly coupled client deployments.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate SOLID Principles in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of SOLID Principles",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of SOLID Principles",
+          "How SOLID Principles integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "SOLID Principles",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion applied pragmatically in modern bac"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A14"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-SDE-A02-1",
+      "moduleId": "SDE-A02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn JavaScript - Full Course for Beginners",
+      "instructorOrOrg": "Beau Carnes (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+      "durationText": "3:26:43",
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Basic JavaScript",
+        "Functions & scope",
+        "Arrays & objects",
+        "ES6 fundamentals"
+      ],
+      "chapters": [],
+      "whyRecommended": "Compact, high-signal walkthrough of core JavaScript and ES6 essentials before layering TypeScript.",
+      "takeaways": [
+        "Write idiomatic ES6 JavaScript",
+        "Understand scope, arrays, objects, and functions"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A02-2",
+      "moduleId": "SDE-A02",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Learn TypeScript – Full Tutorial",
+      "instructorOrOrg": "Hitesh Choudhary (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=30LWjhZzg50",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Static typing",
+        "Everyday types",
+        "Interfaces & types",
+        "Unions",
+        "Generics",
+        "Narrowing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical, developer-focused walkthrough showing why TypeScript catches bugs before code runs.",
+      "takeaways": [
+        "Model API payloads and functions safely with TypeScript's static type system"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A03-1",
+      "moduleId": "SDE-A03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Java Programming for Beginners – Full Course",
+      "instructorOrOrg": "Farhan Hasin Chowdhury (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=A74TOX803D0",
+      "durationText": "4:11:00",
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Java 17 features",
+        "Variables & control flow",
+        "Arrays & collections",
+        "OOP in Java"
+      ],
+      "chapters": [],
+      "whyRecommended": "Covers modern Java 17 fundamentals cleanly in one focused session.",
+      "takeaways": [
+        "Read and build basic Java 17 applications confidently"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A05-1",
+      "moduleId": "SDE-A05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Functional Programming Will Make You a Better Python Developer",
+      "instructorOrOrg": "ArjanCodes",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=bcdZlYPn3BA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pure functions",
+        "Transformations over mutation",
+        "Function composition",
+        "Functional Core, Imperative Shell"
+      ],
+      "chapters": [
+        {
+          "label": "Intro",
+          "timestamp": "0:00"
+        },
+        {
+          "label": "Start With a Stateful Fraud Detector",
+          "timestamp": "1:00"
+        },
+        {
+          "label": "1. Make the Calculations Pure",
+          "timestamp": "1:37"
+        },
+        {
+          "label": "2. Think in Transformations Instead of Mutations",
+          "timestamp": "5:04"
+        },
+        {
+          "label": "Function Composition",
+          "timestamp": "8:18"
+        },
+        {
+          "label": "What Happens When We Add a Model?",
+          "timestamp": "9:57"
+        },
+        {
+          "label": "Functional Core, Imperative Shell",
+          "timestamp": "11:05"
+        },
+        {
+          "label": "Why This Still Matters When AI Writes the Code",
+          "timestamp": "13:02"
+        },
+        {
+          "label": "Final Thoughts",
+          "timestamp": "13:51"
+        }
+      ],
+      "whyRecommended": "Practical refactor of a stateful Python/ML fraud detector into a pure functional core.",
+      "takeaways": [
+        "Separate pure transformations from side-effecting I/O shells"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A08-1",
+      "moduleId": "SDE-A08",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Demystifying Python Memory Management & Choosing a Project Layout | Real Python Podcast #317",
+      "instructorOrOrg": "Real Python",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8NHkUIqQ7KU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Python memory management overview",
+        "Practical project layout considerations"
+      ],
+      "chapters": [],
+      "whyRecommended": "Pairs directly with Real Python's written CPython memory management guide.",
+      "takeaways": [
+        "Build mental clarity on how Python manages object memory before reading CPython internals"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A10-1",
+      "moduleId": "SDE-A10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python Threading Tutorial: Run Code Concurrently Using the Threading Module",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=IEEhzQoKtQU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "I/O-bound concurrency",
+        "threading module",
+        "ThreadPoolExecutor",
+        "as_completed"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear step-by-step progression from raw threads to modern ThreadPoolExecutor.",
+      "takeaways": [
+        "Speed up blocking I/O workloads cleanly with ThreadPoolExecutor"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A10-2",
+      "moduleId": "SDE-A10",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Python Multiprocessing Tutorial: Run Code in Parallel Using the Multiprocessing Module",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fKl2JW_qrso",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "CPU-bound parallelism",
+        "multiprocessing module",
+        "ProcessPoolExecutor"
+      ],
+      "chapters": [],
+      "whyRecommended": "Direct companion demonstrating true multi-core parallelism for CPU-bound tasks.",
+      "takeaways": [
+        "Offload CPU-heavy tasks to multiple cores with ProcessPoolExecutor"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A11-1",
+      "moduleId": "SDE-A11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python Tutorial: AsyncIO - Complete Guide to Asynchronous Programming with Animations",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=oAkLSJNr5zY",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Event loop animations",
+        "Coroutines",
+        "Tasks",
+        "Asyncio execution flow"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual walkthrough that makes the single-threaded event loop click immediately.",
+      "takeaways": [
+        "Trace exactly when control yields back to the event loop"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A11-2",
+      "moduleId": "SDE-A11",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Asyncio in Python - Full Tutorial",
+      "instructorOrOrg": "Tech With Tim",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Qb9s3UiMSTA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "What is Asyncio",
+        "Event loop",
+        "Coroutines",
+        "Tasks",
+        "Futures",
+        "Synchronization"
+      ],
+      "chapters": [
+        {
+          "label": "What is Asyncio?",
+          "timestamp": "00:00"
+        },
+        {
+          "label": "When to use Async IO?",
+          "timestamp": "00:48"
+        },
+        {
+          "label": "#1 - The Event Loop",
+          "timestamp": "02:04"
+        },
+        {
+          "label": "#2 - Coroutines",
+          "timestamp": "02:47"
+        },
+        {
+          "label": "#3 - Tasks",
+          "timestamp": "09:52"
+        },
+        {
+          "label": "#4 - Futures",
+          "timestamp": "16:50"
+        },
+        {
+          "label": "#5 - Synchronization",
+          "timestamp": "18:23"
+        }
+      ],
+      "whyRecommended": "Timestamped, concise walkthrough covering synchronization primitives like locks and semaphores.",
+      "takeaways": [
+        "Coordinate concurrent coroutines safely using asyncio synchronization primitives"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A13-1",
+      "moduleId": "SDE-A13",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "10 Design Patterns Explained in 10 Minutes",
+      "instructorOrOrg": "Fireship",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=tv-_1er1mWI",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Creational patterns",
+        "Structural patterns",
+        "Behavioral patterns",
+        "TypeScript examples"
+      ],
+      "chapters": [],
+      "whyRecommended": "Rapid high-level map of the 10 most common patterns before diving into Refactoring.Guru's catalog.",
+      "takeaways": [
+        "Recognize the core intent behind the 10 most widely used design patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A14-1",
+      "moduleId": "SDE-A14",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Uncle Bob's SOLID Principles Made Easy - In Python!",
+      "instructorOrOrg": "ArjanCodes",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=pTB30aXS77U",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "SRP",
+        "OCP",
+        "LSP",
+        "ISP",
+        "Composition",
+        "Dependency inversion"
+      ],
+      "chapters": [
+        {
+          "label": "Intro",
+          "timestamp": "0:00"
+        },
+        {
+          "label": "Example explanation",
+          "timestamp": "1:08"
+        },
+        {
+          "label": "Single responsibility principle",
+          "timestamp": "1:45"
+        },
+        {
+          "label": "Open/closed principle",
+          "timestamp": "5:01"
+        },
+        {
+          "label": "Liskov substitution principle",
+          "timestamp": "7:36"
+        },
+        {
+          "label": "Interface segregation principle",
+          "timestamp": "9:48"
+        },
+        {
+          "label": "Interface segregation variety using composition",
+          "timestamp": "12:12"
+        },
+        {
+          "label": "Dependency inversion",
+          "timestamp": "15:25"
+        },
+        {
+          "label": "Final thoughts",
+          "timestamp": "17:29"
+        }
+      ],
+      "whyRecommended": "Shows all five SOLID principles applied step-by-step on a real Python payment-processing refactor.",
+      "takeaways": [
+        "Refactor tightly coupled Python classes using all five SOLID principles"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-SDE-A02-1",
+      "moduleId": "SDE-A02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The Modern JavaScript Tutorial",
+      "authorOrOrg": "javascript.info",
+      "resourceType": "guide",
+      "url": "https://javascript.info/",
+      "relevantSections": [
+        "The JavaScript language",
+        "Promises, async/await",
+        "Document & Events"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build crisp intuition for JS fundamentals, closures, prototypes, DOM events, and Promises.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A02-2",
+      "moduleId": "SDE-A02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The TypeScript Handbook",
+      "authorOrOrg": "Microsoft (TypeScript)",
+      "resourceType": "handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "relevantSections": [
+        "The Basics",
+        "Everyday Types",
+        "Narrowing",
+        "Generics",
+        "Object Types"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Predict TypeScript compiler behavior and use strict narrowing and generics cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A03-1",
+      "moduleId": "SDE-A03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Java Language Basics",
+      "authorOrOrg": "Oracle (Dev.java)",
+      "resourceType": "official_docs",
+      "url": "https://dev.java/learn/language-basics/",
+      "relevantSections": [
+        "Variables",
+        "Arrays",
+        "Control Flow",
+        "Classes & Objects"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Understand official modern Java syntax, records, streams, and JVM fundamentals.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A05-1",
+      "moduleId": "SDE-A05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Functional Programming HOWTO — Python 3 Official Docs",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/howto/functional.html",
+      "relevantSections": [
+        "Iterators",
+        "Generator expressions",
+        "itertools",
+        "functools"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Apply Python's official patterns for pure functions, iterators, itertools, and functools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A08-1",
+      "moduleId": "SDE-A08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": false,
+      "title": "Memory Management in Python",
+      "authorOrOrg": "Real Python",
+      "resourceType": "guide",
+      "url": "https://realpython.com/python-memory-management/",
+      "relevantSections": [
+        "GIL",
+        "Garbage Collection",
+        "CPython Pools & Arenas"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Explain CPython reference counting, cyclic GC, and diagnose memory leaks.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 403,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-SDE-A08-2",
+      "moduleId": "SDE-A08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Design and History FAQ — Python Memory Management",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/faq/design.html",
+      "relevantSections": [
+        "How does Python manage memory?",
+        "Reference counting trade-offs"
+      ],
+      "priority": "recommended",
+      "pricing": "free",
+      "expectedOutcome": "Understand CPython's memory allocation model and context-manager cleanup.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A10-1",
+      "moduleId": "SDE-A10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "concurrent.futures — Launching parallel tasks",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "relevantSections": [
+        "ThreadPoolExecutor",
+        "ProcessPoolExecutor",
+        "Future Objects",
+        "as_completed"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use Python's unified Executor API safely with timeouts and bounded concurrency.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A11-1",
+      "moduleId": "SDE-A11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "asyncio — Asynchronous I/O — Python 3 Official Docs",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "relevantSections": [
+        "Coroutines and Tasks",
+        "TaskGroup",
+        "Synchronization Primitives",
+        "Streams"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Coordinate high-concurrency async tasks with Semaphores, timeouts, and cancellation.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A13-1",
+      "moduleId": "SDE-A13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Design Patterns Overview & Catalog",
+      "authorOrOrg": "Refactoring.Guru",
+      "resourceType": "guide",
+      "url": "https://refactoring.guru/design-patterns",
+      "relevantSections": [
+        "Creational",
+        "Structural (Adapter, Facade, Proxy)",
+        "Behavioral (Strategy, Observer, Chain)"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Apply pragmatic design patterns cleanly without over-engineering.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A14-1",
+      "moduleId": "SDE-A14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": false,
+      "title": "SOLID Design Principles: Improve Object-Oriented Code in Python",
+      "authorOrOrg": "Real Python",
+      "resourceType": "guide",
+      "url": "https://realpython.com/solid-principles-python/",
+      "relevantSections": [
+        "SRP",
+        "OCP",
+        "LSP",
+        "ISP",
+        "DIP"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Apply all five SOLID principles idiomatically in Python and catch LSP/DIP violations.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 403,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [
+    {
+      "id": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "title": "JavaScript & TypeScript Strict Track (20)",
+      "track": "typescript",
+      "targetCount": 20,
+      "distribution": {
+        "easy": 8,
+        "medium": 8,
+        "hard": 4
+      }
+    },
+    {
+      "id": "PS-A03",
+      "moduleId": "SDE-A03",
+      "title": "Java Fundamentals & Advanced Concepts Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A05",
+      "moduleId": "SDE-A05",
+      "title": "Functional Programming Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A08",
+      "moduleId": "SDE-A08",
+      "title": "Memory Management Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A10",
+      "moduleId": "SDE-A10",
+      "title": "Concurrency & Parallelism Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A11",
+      "moduleId": "SDE-A11",
+      "title": "Asynchronous Programming (Asyncio) Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A13",
+      "moduleId": "SDE-A13",
+      "title": "Design Patterns Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A14",
+      "moduleId": "SDE-A14",
+      "title": "SOLID Principles Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "JS-01",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 1,
+      "title": "Strict Default Config Merger",
+      "summary": "Merge partial runtime options with defaults using nullish coalescing (??) so 0 and false are never overwritten.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "nullish coalescing",
+        "Partial<T>"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 8,
+      "hints": [
+        "Use ?? instead of || to preserve falsy numbers/booleans."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Return { retries: opts.retries ?? 3, debug: opts.debug ?? false } with strict types.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-02",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 2,
+      "title": "Typed Currency Formatter",
+      "summary": "Format numeric cents into localized USD/EUR strings using Intl.NumberFormat with a strict union currency type.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "union types",
+        "Intl.NumberFormat"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 8,
+      "hints": [
+        "Restrict currency to \"USD\" | \"EUR\" | \"INR\"."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Divide integer cents by 100 and format via new Intl.NumberFormat(locale, { style: \"currency\", currency }).",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-03",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 3,
+      "title": "Safe Nested Access With Optional Chaining",
+      "summary": "Extract nested client webhook metadata safely from an untyped JSON object using optional chaining and default fallbacks.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "optional chaining",
+        "unknown"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 8,
+      "hints": [
+        "Narrow unknown objects before reading nested fields."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Guard typeof x === \"object\" && x !== null then read nested fields with ?. and ??.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-04",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 4,
+      "title": "Deduplicate String Tags Case-Insensitively",
+      "summary": "Return unique tags preserving first-seen casing while ignoring case duplicates.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Set",
+        "string normalization"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Track seen lowercase keys in a Set<string>."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Iterate tags, check seen.has(t.toLowerCase()), add normalized key, and push original casing.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-05",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 5,
+      "title": "Generic Array First-Or-Default Helper",
+      "summary": "Write firstOr<T>(items: readonly T[], fallback: T): T handling empty arrays safely under noUncheckedIndexedAccess.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "generics",
+        "readonly arrays"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 8,
+      "hints": [
+        "Check items.length > 0 or items[0] ?? fallback."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Return items.length > 0 ? items[0]! : fallback (or handle undefined explicitly).",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-06",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 6,
+      "title": "Closure Counter With Reset & Step",
+      "summary": "Implement createCounter(initial, step) returning { next, reset, value } using lexical closure state.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "closures",
+        "encapsulation"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Keep current value private inside the factory function scope."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Capture let count = initial inside createCounter and return typed accessor/mutator methods.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-07",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 7,
+      "title": "Immutable Object Patch Helper",
+      "summary": "Update a single item inside a readonly array of records by id without mutating the original array or record.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "immutability",
+        "Array.map",
+        "spread"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Use items.map(item => item.id === id ? { ...item, ...patch } : item)."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Map over the array, spreading patch only onto the matching ID to preserve referential equality for unchanged items.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-08",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 8,
+      "title": "Chunk an Array Into Fixed Batches",
+      "summary": "Write chunk<T>(items: readonly T[], size: number): T[][] validating size >= 1.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "generics",
+        "slice",
+        "validation"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Throw RangeError when size <= 0."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Loop i += size pushing items.slice(i, i + size) after validating positive integer size.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-09",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 9,
+      "title": "Generic groupBy Helper",
+      "summary": "Implement groupBy<T, K extends PropertyKey>(items: readonly T[], keyFn: (item: T) => K): Record<K, T[]>.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "generics",
+        "PropertyKey",
+        "Record"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Use Object.create(null) or Map to avoid prototype collisions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Accumulate into a keyed dictionary initializing missing buckets to empty arrays.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-10",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 10,
+      "title": "Exhaustive Discriminated Union Handler",
+      "summary": "Model API stream events (start | token | tool_call | error | done) and enforce compile-time exhaustiveness with a never helper.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "discriminated unions",
+        "never",
+        "narrowing"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Add default: assertNever(event) where assertNever(x: never): never."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Switch on event.type and pass default branch to assertNever(event) so missing cases fail tsc.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-11",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 11,
+      "title": "Runtime Type Guard for Untrusted Webhook JSON",
+      "summary": "Write a type predicate isOrderPayload(data: unknown): data is OrderPayload validating every field at runtime.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "type predicates",
+        "unknown",
+        "runtime validation"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Check typeof, Number.isFinite, and non-empty string checks explicitly."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Narrow typeof data === \"object\" && data !== null, inspect keys via Record<string, unknown>, and verify field types.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-12",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 12,
+      "title": "Type-Safe pick() and omit() Utilities",
+      "summary": "Implement runtime pick<T, K extends keyof T>(obj: T, keys: K[]): Pick<T, K> and matching omit().",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "keyof",
+        "Pick",
+        "Omit"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Construct a fresh partial result and iterate keys cleanly."
+      ],
+      "expectedTimeComplexity": "O(k)",
+      "expectedSpaceComplexity": "O(k)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Copy only specified keys for pick() and filter Object.keys with a Set for omit().",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-13",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 13,
+      "title": "Debounce With Cancel Support",
+      "summary": "Build a typed debounce(fn, delayMs) returning a callable function with a .cancel() method to clear pending timers.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "timers",
+        "closures",
+        "Parameters<T>"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Store ReturnType<typeof setTimeout> | null and clearTimeout on each call or cancel()."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Clear prior timer on invocation, schedule fresh timer, and expose cancel() to clear pending execution.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-14",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 14,
+      "title": "Promise.withTimeout Wrapper",
+      "summary": "Wrap any Promise<T> with a timeout that rejects with TimeoutError and clears its timer when the promise settles first.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Promises",
+        "Promise.race",
+        "timer cleanup"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Always clearTimeout inside .finally() to avoid dangling handles."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Race the input promise against a timeout promise and clear the timer in finally().",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-15",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 15,
+      "title": "Typed Result<T, E> Union & Chain Helpers",
+      "summary": "Implement Ok/Err Result types with map, flatMap, and unwrapOr helpers for explicit error handling without throws.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "algebraic types",
+        "generics",
+        "error modeling"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Use { ok: true; value: T } | { ok: false; error: E }."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Provide ok(v), err(e), and narrow on result.ok in map/flatMap combinators.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-16",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 16,
+      "title": "Event Loop Execution Order Trace",
+      "summary": "Predict and verify exact output ordering across synchronous code, Promise.then microtasks, queueMicrotask, and setTimeout macrotasks.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "event loop",
+        "microtasks",
+        "macrotasks"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Microtask queue drains completely before the next macrotask runs."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Synchronous stack runs first, then all queued microtasks (including nested ones), then timer macrotasks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-17",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 17,
+      "title": "Concurrent Async Pool With Order Preservation",
+      "summary": "Implement mapWithConcurrency<T, R>(items, limit, worker) limiting active promises to `limit` while preserving input index order.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "async concurrency",
+        "worker pool",
+        "generics"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Launch min(limit, items.length) workers pulling the next shared index atomically."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Share a monotonically increasing cursor index; each worker awaits worker(items[i]) and stores at results[i].",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-18",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 18,
+      "title": "Type-Safe EventEmitter<EventMap>",
+      "summary": "Build an EventEmitter generic over an EventMap record where on/off/emit infer exact listener payload types per event name.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "mapped types",
+        "keyof",
+        "pub/sub"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Store Map<keyof Events, Set<Function>> and return an unsubscribe callback from on()."
+      ],
+      "expectedTimeComplexity": "O(listeners)",
+      "expectedSpaceComplexity": "O(listeners)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Constrain K extends keyof Events on on/off/emit so TypeScript checks payload shapes at compile time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-19",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 19,
+      "title": "DeepReadonly<T> & DeepPartial<T> Recursive Types",
+      "summary": "Write recursive conditional utility types preserving functions, arrays, and nested objects cleanly.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "conditional types",
+        "mapped types",
+        "recursion"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Check T extends (...args: any[]) => any before recursing on object keys."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Handle primitives/functions as base cases, ReadonlyArray for arrays, and mapped recursion for objects.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "JS-20",
+      "problemSetId": "PS-JS-01",
+      "moduleId": "SDE-A02",
+      "orderIndex": 20,
+      "title": "Resilient Typed Fetch Client With Retry & Abort",
+      "summary": "Build fetchJson<T>(url, opts) combining AbortSignal timeout, exponential backoff on 429/5xx, response.ok checking, and custom validator.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Fetch API",
+        "AbortController",
+        "backoff",
+        "type guards"
+      ],
+      "skillsRequired": [
+        "SDE-A02"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Never retry 400/401/403/404; only retry network errors, 429, and 5xx."
+      ],
+      "expectedTimeComplexity": "O(retries)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Loop up to maxRetries, compose AbortSignal, validate parsed JSON via validator(data), and back off with jitter.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "A03-P1",
+      "problemSetId": "PS-A03",
+      "moduleId": "SDE-A03",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Java Fundamentals & Advanced Concepts",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Java Fundamentals & Advanced Concepts.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Java Fundamentals & Advanced Concepts",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A03"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Java Fundamentals & Advanced Concepts operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A03-P2",
+      "problemSetId": "PS-A03",
+      "moduleId": "SDE-A03",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Java Fundamentals & Advanced Concepts",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Java Fundamentals & Advanced Concepts.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Java Fundamentals & Advanced Concepts",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A03"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A03-P3",
+      "problemSetId": "PS-A03",
+      "moduleId": "SDE-A03",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Java Fundamentals & Advanced Concepts",
+      "summary": "Read and trace a Spring Boot REST controller and write a typed Python/HTTP adapter consuming its OAuth-secured endpoints.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Java Fundamentals & Advanced Concepts",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A03"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A03-P4",
+      "problemSetId": "PS-A03",
+      "moduleId": "SDE-A03",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Java Fundamentals & Advanced Concepts",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Java Fundamentals & Advanced Concepts code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Java Fundamentals & Advanced Concepts",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A03"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A03-P5",
+      "problemSetId": "PS-A03",
+      "moduleId": "SDE-A03",
+      "orderIndex": 5,
+      "title": "Production-Hardened Java Fundamentals & Advanced Concepts Component",
+      "summary": "Combine Java Fundamentals & Advanced Concepts with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Java Fundamentals & Advanced Concepts",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A03"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A05-P1",
+      "problemSetId": "PS-A05",
+      "moduleId": "SDE-A05",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Functional Programming",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Functional Programming.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Functional Programming",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A05"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Functional Programming operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A05-P2",
+      "problemSetId": "PS-A05",
+      "moduleId": "SDE-A05",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Functional Programming",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Functional Programming.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Functional Programming",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A05"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A05-P3",
+      "problemSetId": "PS-A05",
+      "moduleId": "SDE-A05",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Functional Programming",
+      "summary": "Refactor a stateful document-chunking script into pure composable pipeline functions with deterministic snapshot tests.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Functional Programming",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A05"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A05-P4",
+      "problemSetId": "PS-A05",
+      "moduleId": "SDE-A05",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Functional Programming",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Functional Programming code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Functional Programming",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A05"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A05-P5",
+      "problemSetId": "PS-A05",
+      "moduleId": "SDE-A05",
+      "orderIndex": 5,
+      "title": "Production-Hardened Functional Programming Component",
+      "summary": "Combine Functional Programming with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Functional Programming",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A05"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A08-P1",
+      "problemSetId": "PS-A08",
+      "moduleId": "SDE-A08",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Memory Management",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Memory Management.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Memory Management",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A08"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Memory Management operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A08-P2",
+      "problemSetId": "PS-A08",
+      "moduleId": "SDE-A08",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Memory Management",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Memory Management.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Memory Management",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A08"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A08-P3",
+      "problemSetId": "PS-A08",
+      "moduleId": "SDE-A08",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Memory Management",
+      "summary": "Profile and refactor a 500MB file ingestion job from full-buffer read into bounded-memory streaming chunks.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Memory Management",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A08"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A08-P4",
+      "problemSetId": "PS-A08",
+      "moduleId": "SDE-A08",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Memory Management",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Memory Management code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Memory Management",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A08"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A08-P5",
+      "problemSetId": "PS-A08",
+      "moduleId": "SDE-A08",
+      "orderIndex": 5,
+      "title": "Production-Hardened Memory Management Component",
+      "summary": "Combine Memory Management with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Memory Management",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A08"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A10-P1",
+      "problemSetId": "PS-A10",
+      "moduleId": "SDE-A10",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Concurrency & Parallelism",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Concurrency & Parallelism.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Concurrency & Parallelism",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A10"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Concurrency & Parallelism operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A10-P2",
+      "problemSetId": "PS-A10",
+      "moduleId": "SDE-A10",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Concurrency & Parallelism",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Concurrency & Parallelism.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Concurrency & Parallelism",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A10"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A10-P3",
+      "problemSetId": "PS-A10",
+      "moduleId": "SDE-A10",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Concurrency & Parallelism",
+      "summary": "Benchmark sequential vs ThreadPoolExecutor vs ProcessPoolExecutor across I/O API calls and CPU PDF parsing.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Concurrency & Parallelism",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A10"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A10-P4",
+      "problemSetId": "PS-A10",
+      "moduleId": "SDE-A10",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Concurrency & Parallelism",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Concurrency & Parallelism code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Concurrency & Parallelism",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A10"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A10-P5",
+      "problemSetId": "PS-A10",
+      "moduleId": "SDE-A10",
+      "orderIndex": 5,
+      "title": "Production-Hardened Concurrency & Parallelism Component",
+      "summary": "Combine Concurrency & Parallelism with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Concurrency & Parallelism",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A10"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A11-P1",
+      "problemSetId": "PS-A11",
+      "moduleId": "SDE-A11",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Asynchronous Programming (Asyncio)",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Asynchronous Programming (Asyncio).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Asynchronous Programming (Asyncio)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A11"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Asynchronous Programming (Asyncio) operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A11-P2",
+      "problemSetId": "PS-A11",
+      "moduleId": "SDE-A11",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Asynchronous Programming (Asyncio)",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Asynchronous Programming (Asyncio).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Asynchronous Programming (Asyncio)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A11"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A11-P3",
+      "problemSetId": "PS-A11",
+      "moduleId": "SDE-A11",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Asynchronous Programming (Asyncio)",
+      "summary": "Build an async fan-out LLM/API aggregator with concurrency semaphore limits, per-task timeouts, and SSE streaming.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Asynchronous Programming (Asyncio)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A11"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A11-P4",
+      "problemSetId": "PS-A11",
+      "moduleId": "SDE-A11",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Asynchronous Programming (Asyncio)",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Asynchronous Programming (Asyncio) code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Asynchronous Programming (Asyncio)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A11"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A11-P5",
+      "problemSetId": "PS-A11",
+      "moduleId": "SDE-A11",
+      "orderIndex": 5,
+      "title": "Production-Hardened Asynchronous Programming (Asyncio) Component",
+      "summary": "Combine Asynchronous Programming (Asyncio) with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Asynchronous Programming (Asyncio)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A11"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A13-P1",
+      "problemSetId": "PS-A13",
+      "moduleId": "SDE-A13",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Design Patterns",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Design Patterns.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Design Patterns",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A13"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Design Patterns operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A13-P2",
+      "problemSetId": "PS-A13",
+      "moduleId": "SDE-A13",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Design Patterns",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Design Patterns.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Design Patterns",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A13"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A13-P3",
+      "problemSetId": "PS-A13",
+      "moduleId": "SDE-A13",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Design Patterns",
+      "summary": "Implement a Strategy + Factory LLM router supporting OpenAI, Gemini, and Anthropic behind a single typed interface.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Design Patterns",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A13"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A13-P4",
+      "problemSetId": "PS-A13",
+      "moduleId": "SDE-A13",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Design Patterns",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Design Patterns code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Design Patterns",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A13"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A13-P5",
+      "problemSetId": "PS-A13",
+      "moduleId": "SDE-A13",
+      "orderIndex": 5,
+      "title": "Production-Hardened Design Patterns Component",
+      "summary": "Combine Design Patterns with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Design Patterns",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A13"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A14-P1",
+      "problemSetId": "PS-A14",
+      "moduleId": "SDE-A14",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: SOLID Principles",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of SOLID Principles.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "SOLID Principles",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A14"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary SOLID Principles operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A14-P2",
+      "problemSetId": "PS-A14",
+      "moduleId": "SDE-A14",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for SOLID Principles",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in SOLID Principles.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "SOLID Principles",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A14"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A14-P3",
+      "problemSetId": "PS-A14",
+      "moduleId": "SDE-A14",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: SOLID Principles",
+      "summary": "Audit a FastAPI service against SOLID and decouple persistence/LLM providers using Dependency Inversion.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "SOLID Principles",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A14"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A14-P4",
+      "problemSetId": "PS-A14",
+      "moduleId": "SDE-A14",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in SOLID Principles",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production SOLID Principles code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "SOLID Principles",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A14"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A14-P5",
+      "problemSetId": "PS-A14",
+      "moduleId": "SDE-A14",
+      "orderIndex": 5,
+      "title": "Production-Hardened SOLID Principles Component",
+      "summary": "Combine SOLID Principles with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "SOLID Principles",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A14"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-SDEA02-L1",
+      "moduleId": "SDE-A02",
+      "level": 1,
+      "title": "JavaScript & TypeScript Foundations Lab",
+      "description": "Build a clean, typed standalone utility applying core JavaScript & TypeScript fundamentals with deterministic unit tests.",
+      "requirements": [
+        "Strict typing / clean lint pass",
+        "At least 8 passing unit tests covering edge cases",
+        "Concise README with run instructions"
+      ],
+      "expectedOutput": "GitHub repository with source code and passing test run.",
+      "constraints": [
+        "No copy-pasted boilerplate without tests"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass from a clean environment",
+        "Handles empty and invalid inputs gracefully"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Correctness & edge cases",
+          "maxPoints": 60,
+          "passingStandard": "All unit tests pass reliably"
+        },
+        {
+          "criterion": "Code clarity & typing",
+          "maxPoints": 40,
+          "passingStandard": "Clean naming, modular functions, zero lint errors"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA02-L3",
+      "moduleId": "SDE-A02",
+      "level": 3,
+      "title": "JavaScript & TypeScript Integrated Production Module",
+      "description": "Implement a strongly typed API client with runtime schema validation and discriminated union error handling. Integrate it with realistic client data, error handling, and automated regression checks.",
+      "requirements": [
+        "Handles messy real-world input safely",
+        "Automated pytest/Vitest suite >= 80% coverage",
+        "Structured logging & clear README"
+      ],
+      "expectedOutput": "Production-ready module contributing directly toward Multi-Tenant Production SaaS App.",
+      "constraints": [
+        "Must run deterministically via a single CLI or test command"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration tests verify end-to-end data flow",
+        "Error paths never crash silently"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "End-to-end integration",
+          "maxPoints": 50,
+          "passingStandard": "Works on messy realistic inputs"
+        },
+        {
+          "criterion": "Testing & error resilience",
+          "maxPoints": 50,
+          "passingStandard": "Automated tests cover both success and failure modes"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA02-L4",
+      "moduleId": "SDE-A02",
+      "level": 4,
+      "title": "Production-Hardened JavaScript & TypeScript Benchmark & CI",
+      "description": "Harden your JavaScript & TypeScript implementation with GitHub Actions CI, latency/memory measurements, security boundary checks, and technical docs.",
+      "requirements": [
+        "Automated CI workflow running lint + tests on push",
+        "Documented performance/complexity benchmark",
+        "Security & input-validation review notes"
+      ],
+      "expectedOutput": "Public GitHub repo with green CI badge and benchmark report.",
+      "constraints": [
+        "Zero hardcoded secrets or unvalidated inputs"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "CI passes cleanly",
+        "Benchmark numbers are measured locally and reproducible"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Production engineering hygiene",
+          "maxPoints": 60,
+          "passingStandard": "CI, logging, validation, and tests all verified"
+        },
+        {
+          "criterion": "Benchmark & documentation",
+          "maxPoints": 40,
+          "passingStandard": "Clear reproducible measurements and runbook"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA03-L1",
+      "moduleId": "SDE-A03",
+      "level": 1,
+      "title": "Java Fundamentals & Advanced Concepts Practical Implementation",
+      "description": "Read and trace a Spring Boot REST controller and write a typed Python/HTTP adapter consuming its OAuth-secured endpoints.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA03-L2",
+      "moduleId": "SDE-A03",
+      "level": 2,
+      "title": "Java Fundamentals & Advanced Concepts Integration Into Enterprise Integration Connector",
+      "description": "Apply Java Fundamentals & Advanced Concepts inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA05-L1",
+      "moduleId": "SDE-A05",
+      "level": 1,
+      "title": "Functional Programming Practical Implementation",
+      "description": "Refactor a stateful document-chunking script into pure composable pipeline functions with deterministic snapshot tests.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA05-L2",
+      "moduleId": "SDE-A05",
+      "level": 2,
+      "title": "Functional Programming Integration Into Autonomous Business Workflow Agent",
+      "description": "Apply Functional Programming inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA08-L1",
+      "moduleId": "SDE-A08",
+      "level": 1,
+      "title": "Memory Management Practical Implementation",
+      "description": "Profile and refactor a 500MB file ingestion job from full-buffer read into bounded-memory streaming chunks.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA08-L2",
+      "moduleId": "SDE-A08",
+      "level": 2,
+      "title": "Memory Management Integration Into AI Document Processing Pipeline",
+      "description": "Apply Memory Management inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA10-L1",
+      "moduleId": "SDE-A10",
+      "level": 1,
+      "title": "Concurrency & Parallelism Practical Implementation",
+      "description": "Benchmark sequential vs ThreadPoolExecutor vs ProcessPoolExecutor across I/O API calls and CPU PDF parsing.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA10-L2",
+      "moduleId": "SDE-A10",
+      "level": 2,
+      "title": "Concurrency & Parallelism Integration Into Distributed Job Processing System",
+      "description": "Apply Concurrency & Parallelism inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA11-L1",
+      "moduleId": "SDE-A11",
+      "level": 1,
+      "title": "Asynchronous Programming (Asyncio) Practical Implementation",
+      "description": "Build an async fan-out LLM/API aggregator with concurrency semaphore limits, per-task timeouts, and SSE streaming.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA11-L2",
+      "moduleId": "SDE-A11",
+      "level": 2,
+      "title": "Asynchronous Programming (Asyncio) Integration Into Real-Time Collaboration App",
+      "description": "Apply Asynchronous Programming (Asyncio) inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA13-L1",
+      "moduleId": "SDE-A13",
+      "level": 1,
+      "title": "Design Patterns Practical Implementation",
+      "description": "Implement a Strategy + Factory LLM router supporting OpenAI, Gemini, and Anthropic behind a single typed interface.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA13-L2",
+      "moduleId": "SDE-A13",
+      "level": 2,
+      "title": "Design Patterns Integration Into Microservices E-Commerce Platform",
+      "description": "Apply Design Patterns inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA14-L1",
+      "moduleId": "SDE-A14",
+      "level": 1,
+      "title": "SOLID Principles Practical Implementation",
+      "description": "Audit a FastAPI service against SOLID and decouple persistence/LLM providers using Dependency Inversion.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA14-L2",
+      "moduleId": "SDE-A14",
+      "level": 2,
+      "title": "SOLID Principles Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply SOLID Principles inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    }
+  ]
+}

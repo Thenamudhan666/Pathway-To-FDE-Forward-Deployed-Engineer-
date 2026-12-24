@@ -1,0 +1,2712 @@
+{
+  "batchMeta": {
+    "batchId": "06B",
+    "name": "AI GenAI & LLMs Part 2",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-C12",
+      "AI-C13",
+      "AI-C14",
+      "AI-C15",
+      "AI-C16",
+      "AI-C17",
+      "AI-C18",
+      "AI-C19",
+      "AI-C20",
+      "AI-C21"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-C12",
+      "pdfCode": "AI-C12",
+      "skillName": "Gemini API (google-genai)",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Providers",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Leading multimodal & long-context API with seamless migration between Gemini Developer API and enterprise GCP Vertex AI.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Gemini API (google-genai) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Gemini API (google-genai)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Gemini API (google-genai) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Gemini API (google-genai)",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Official modern `google-genai` SDK (never deprecated `google-generativeai`), native multimodal PDF/video/audio inputs, context caching, and "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C12"
+    },
+    {
+      "id": "AI-C13",
+      "pdfCode": "AI-C13",
+      "skillName": "Anthropic API",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Providers",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Dominant choice for enterprise coding, nuanced instruction following, agentic tool execution, and regulated AWS Bedrock workloads.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Anthropic API in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Anthropic API",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Anthropic API behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Anthropic API",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Claude Messages API, explicit prompt cache breakpoints, extended thinking, tool use, citations API, and AWS Bedrock / GCP Vertex deployment "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C13"
+    },
+    {
+      "id": "AI-C14",
+      "pdfCode": "AI-C14",
+      "skillName": "Open-Weight / Open-Source LLMs",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Open Models",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B17",
+        "AI-C01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Regulated clients (defense, banking, healthcare) often mandate self-hosted open-weight models inside private VPCs.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Open-Weight / Open-Source LLMs in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Open-Weight / Open-Source LLMs",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Open-Weight / Open-Source LLMs behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Open-Weight / Open-Source LLMs",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Evaluating Llama, Qwen, DeepSeek, Mistral, and Gemma families: licenses (Apache 2.0 vs custom), privacy/air-gapped VPC hosting, and cost tra"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C14"
+    },
+    {
+      "id": "AI-C15",
+      "pdfCode": "AI-C15",
+      "skillName": "Model Selection & Routing",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Economics & Quality",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C11",
+        "AI-C12",
+        "AI-C13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Smart routing regularly cuts enterprise AI spend 50–75% while preserving flagship answer quality.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Model Selection & Routing in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Model Selection & Routing",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Model Selection & Routing behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Model Selection & Routing",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Benchmarking 3+ models on accuracy, p95 latency, and $/1M tokens; cascading cheap fast models for triage/extraction and frontier models for "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C15"
+    },
+    {
+      "id": "AI-C16",
+      "pdfCode": "AI-C16",
+      "skillName": "Quantization",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Efficiency",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C02",
+        "AI-C14"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enables fitting 70B-class models onto affordable GPU topologies for BYOC clients.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Quantization in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Quantization",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Quantization behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Quantization",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "FP16/BF16 vs FP8 vs INT8/INT4 (AWQ, GPTQ, GGUF): memory reduction, throughput speedup, and verifying accuracy retention on golden evals."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C16"
+    },
+    {
+      "id": "AI-C17",
+      "pdfCode": "AI-C17",
+      "skillName": "Fine-Tuning (SFT / DPO)",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Adaptation",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B14",
+        "AI-C14"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Lets FDEs distill an expensive frontier prompt into a fast, cheap 8B model once production traces reach critical mass.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Fine-Tuning (SFT / DPO) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Fine-Tuning (SFT / DPO)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Fine-Tuning (SFT / DPO) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Fine-Tuning (SFT / DPO)",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Supervised Fine-Tuning and DPO for narrow high-volume classification, formatting, latency distillation, or specialized terminology when RAG/"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C17"
+    },
+    {
+      "id": "AI-C18",
+      "pdfCode": "AI-C18",
+      "skillName": "LoRA & QLoRA",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Adaptation",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C17",
+        "AI-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Makes domain adaptation accessible on a single 24GB GPU and supports per-tenant lightweight adapters.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy LoRA & QLoRA in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of LoRA & QLoRA",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How LoRA & QLoRA behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "LoRA & QLoRA",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Low-Rank Adaptation (rank r, alpha, target modules) and 4-bit NormalFloat QLoRA using PEFT/Unsloth plus multi-LoRA adapter serving."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C18"
+    },
+    {
+      "id": "AI-C19",
+      "pdfCode": "AI-C19",
+      "skillName": "Inference Optimization",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Systems Optimization",
+      "priority": "Advanced Spec",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C02",
+        "AI-C16"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Critical when optimizing high-volume self-hosted LLM clusters to hit tight TTFT and ITL SLAs.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Inference Optimization in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Inference Optimization",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Inference Optimization behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Inference Optimization",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Continuous batching, PagedAttention, prefix caching, speculative decoding, tensor parallelism, and disaggregated prefill/decode."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C19"
+    },
+    {
+      "id": "AI-C20",
+      "pdfCode": "AI-C20",
+      "skillName": "Model Evaluation (LLM Bench)",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Evaluation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Without automated evals, every prompt tweak or model upgrade is blind guesswork.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Model Evaluation (LLM Bench) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Model Evaluation (LLM Bench)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Model Evaluation (LLM Bench) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Model Evaluation (LLM Bench)",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Task-specific golden datasets, deterministic assertions + calibrated LLM-as-a-judge rubrics, pairwise win-rate evals, and CI regression gate"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C20"
+    },
+    {
+      "id": "AI-C21",
+      "pdfCode": "AI-C21",
+      "skillName": "Hallucination Reduction",
+      "pillar": "ai_solutionist",
+      "domain": "Generative AI & LLM Engineering",
+      "topic": "Reliability",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C06",
+        "AI-C20"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "A single fabricated clause or dollar figure can destroy executive trust and trigger legal exposure.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Hallucination Reduction in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Hallucination Reduction",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Hallucination Reduction behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Generative AI & LLM Engineering pipelines"
+        ],
+        "terminology": [
+          "Hallucination Reduction",
+          "Generative AI & LLM Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Grounding with strict verbatim citations, calibrated abstention (\"I don't have verified evidence\"), deterministic verification tools, and cl"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-C21"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-C12-1",
+      "moduleId": "AI-C12",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C13-1",
+      "moduleId": "AI-C13",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C14-1",
+      "moduleId": "AI-C14",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C14-2",
+      "moduleId": "AI-C14",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C15-1",
+      "moduleId": "AI-C15",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C15-2",
+      "moduleId": "AI-C15",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C16-1",
+      "moduleId": "AI-C16",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C16-2",
+      "moduleId": "AI-C16",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C17-1",
+      "moduleId": "AI-C17",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C17-2",
+      "moduleId": "AI-C17",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C18-1",
+      "moduleId": "AI-C18",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C18-2",
+      "moduleId": "AI-C18",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C19-1",
+      "moduleId": "AI-C19",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C19-2",
+      "moduleId": "AI-C19",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C20-1",
+      "moduleId": "AI-C20",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C20-2",
+      "moduleId": "AI-C20",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C21-1",
+      "moduleId": "AI-C21",
+      "stage": "introduction",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pretraining",
+        "Fine-tuning & RLHF",
+        "Tool use",
+        "Multimodality",
+        "Prompt injection security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential high-level systems framing of how modern LLMs work and where security threats arise.",
+      "takeaways": [
+        "Explain LLM training stages, scaling laws, capabilities, and security failure modes clearly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-C21-2",
+      "moduleId": "AI-C21",
+      "stage": "advanced_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "instructorOrOrg": "Andrej Karpathy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Self-attention",
+        "Multi-head attention",
+        "Positional encodings",
+        "Transformer blocks",
+        "Sampling"
+      ],
+      "chapters": [],
+      "whyRecommended": "Definitive code-level walkthrough of Transformer architecture and causal self-attention.",
+      "takeaways": [
+        "Understand Transformer attention, KV context mechanics, and autoregressive generation deeply"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-C12-1",
+      "moduleId": "AI-C12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C13-1",
+      "moduleId": "AI-C13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C14-1",
+      "moduleId": "AI-C14",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C14-2",
+      "moduleId": "AI-C14",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-AI-C15-1",
+      "moduleId": "AI-C15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C15-2",
+      "moduleId": "AI-C15",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C15-3",
+      "moduleId": "AI-C15",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C16-1",
+      "moduleId": "AI-C16",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C16-2",
+      "moduleId": "AI-C16",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-AI-C17-1",
+      "moduleId": "AI-C17",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C17-2",
+      "moduleId": "AI-C17",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-AI-C18-1",
+      "moduleId": "AI-C18",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C18-2",
+      "moduleId": "AI-C18",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-AI-C19-1",
+      "moduleId": "AI-C19",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Hugging Face LLM & NLP Course (Free)",
+      "authorOrOrg": "Hugging Face",
+      "resourceType": "guide",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "relevantSections": [
+        "Transformers Architecture",
+        "Tokenizers",
+        "Fine-tuning (PEFT/LoRA)",
+        "Datasets"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Use tokenizers, open-weight models, datasets, and LoRA/QLoRA fine-tuning fluently.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C19-2",
+      "moduleId": "AI-C19",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "vLLM Official High-Throughput LLM Serving Docs",
+      "authorOrOrg": "vLLM Project",
+      "resourceType": "official_docs",
+      "url": "https://docs.vllm.ai/",
+      "relevantSections": [
+        "PagedAttention",
+        "OpenAI-Compatible Server",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Serve self-hosted open-weight LLMs at high throughput with bounded TTFT and TPOT.",
+      "verification": {
+        "verified": false,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 429,
+        "notes": "bot_blocked_or_embed_restricted_manual_check"
+      }
+    },
+    {
+      "id": "DOC-AI-C20-1",
+      "moduleId": "AI-C20",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C20-2",
+      "moduleId": "AI-C20",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C20-3",
+      "moduleId": "AI-C20",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C21-1",
+      "moduleId": "AI-C21",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenAI API Platform Documentation",
+      "authorOrOrg": "OpenAI",
+      "resourceType": "official_docs",
+      "url": "https://platform.openai.com/docs/overview",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function/Tool Calling",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Integrate OpenAI models with structured JSON schemas, tool calls, and retries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C21-2",
+      "moduleId": "AI-C21",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-C21-3",
+      "moduleId": "AI-C21",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Anthropic Claude API & Prompt Engineering Docs",
+      "authorOrOrg": "Anthropic",
+      "resourceType": "official_docs",
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "relevantSections": [
+        "Prompt Engineering",
+        "Tool Use",
+        "Extended Thinking",
+        "Prompt Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Design reliable system prompts, tool definitions, and agentic loops with Claude.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-HF-LLM",
+      "moduleIds": [
+        "AI-B10",
+        "AI-B17",
+        "AI-C01",
+        "AI-C03",
+        "AI-C17",
+        "AI-C18"
+      ],
+      "title": "Hugging Face LLM Course (Free)",
+      "provider": "Hugging Face",
+      "instructor": "Hugging Face Engineering Team",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "pricing": "free",
+      "estimatedHours": null,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "SDE-A01",
+        "AI-B15"
+      ],
+      "offersCertificate": true,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIC12-L1",
+      "moduleId": "AI-C12",
+      "level": 1,
+      "title": "Gemini API (google-genai) Hands-On Experiment & Baseline",
+      "description": "Build a multimodal PDF+chart analyzer using the `google-genai` SDK with explicit context caching and schema enforcement. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC12-L3",
+      "moduleId": "AI-C12",
+      "level": 3,
+      "title": "Evaluated Production Gemini API (google-genai) Pipeline",
+      "description": "Wrap Gemini API (google-genai) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC13-L1",
+      "moduleId": "AI-C13",
+      "level": 1,
+      "title": "Anthropic API Hands-On Experiment & Baseline",
+      "description": "Build a cached multi-document Q&A endpoint using Anthropic prompt cache breakpoints and measure cache-read cost savings. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC13-L3",
+      "moduleId": "AI-C13",
+      "level": 3,
+      "title": "Evaluated Production Anthropic API Pipeline",
+      "description": "Wrap Anthropic API into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC14-L1",
+      "moduleId": "AI-C14",
+      "level": 1,
+      "title": "Open-Weight / Open-Source LLMs Hands-On Experiment & Baseline",
+      "description": "Benchmark an open-weight Qwen/Llama model served via vLLM/Ollama against frontier APIs on an enterprise extraction task. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC14-L3",
+      "moduleId": "AI-C14",
+      "level": 3,
+      "title": "Evaluated Production Open-Weight / Open-Source LLMs Pipeline",
+      "description": "Wrap Open-Weight / Open-Source LLMs into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC15-L1",
+      "moduleId": "AI-C15",
+      "level": 1,
+      "title": "Model Selection & Routing Hands-On Experiment & Baseline",
+      "description": "Build a 3-model benchmark harness + complexity router via LiteLLM and publish a Pareto accuracy-vs-cost chart. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC15-L3",
+      "moduleId": "AI-C15",
+      "level": 3,
+      "title": "Evaluated Production Model Selection & Routing Pipeline",
+      "description": "Wrap Model Selection & Routing into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC16-L1",
+      "moduleId": "AI-C16",
+      "level": 1,
+      "title": "Quantization Hands-On Experiment & Baseline",
+      "description": "Benchmark BF16 vs FP8 vs AWQ-INT4 throughput, VRAM, and JSON schema accuracy on a self-hosted model. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC16-L3",
+      "moduleId": "AI-C16",
+      "level": 3,
+      "title": "Evaluated Production Quantization Pipeline",
+      "description": "Wrap Quantization into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC17-L1",
+      "moduleId": "AI-C17",
+      "level": 1,
+      "title": "Fine-Tuning (SFT / DPO) Hands-On Experiment & Baseline",
+      "description": "Distill 1,000 frontier-model golden examples into an 8B model via SFT and compare accuracy/latency/cost. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC17-L3",
+      "moduleId": "AI-C17",
+      "level": 3,
+      "title": "Evaluated Production Fine-Tuning (SFT / DPO) Pipeline",
+      "description": "Wrap Fine-Tuning (SFT / DPO) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC18-L1",
+      "moduleId": "AI-C18",
+      "level": 1,
+      "title": "LoRA & QLoRA Hands-On Experiment & Baseline",
+      "description": "Run a QLoRA adapter fine-tune on a structured extraction dataset and evaluate pre vs post adapter metrics. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC18-L3",
+      "moduleId": "AI-C18",
+      "level": 3,
+      "title": "Evaluated Production LoRA & QLoRA Pipeline",
+      "description": "Wrap LoRA & QLoRA into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC19-L1",
+      "moduleId": "AI-C19",
+      "level": 1,
+      "title": "Inference Optimization Hands-On Experiment & Baseline",
+      "description": "Tune vLLM prefix caching and max_num_batched_tokens under synthetic concurrent traffic and measure TTFT/TPS. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC19-L3",
+      "moduleId": "AI-C19",
+      "level": 3,
+      "title": "Evaluated Production Inference Optimization Pipeline",
+      "description": "Wrap Inference Optimization into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC20-L1",
+      "moduleId": "AI-C20",
+      "level": 1,
+      "title": "Model Evaluation (LLM Bench) Hands-On Experiment & Baseline",
+      "description": "Build a 3-model evaluation script scoring schema validity, correctness, latency, and cost per 1,000 calls. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC20-L3",
+      "moduleId": "AI-C20",
+      "level": 3,
+      "title": "Evaluated Production Model Evaluation (LLM Bench) Pipeline",
+      "description": "Wrap Model Evaluation (LLM Bench) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC21-L1",
+      "moduleId": "AI-C21",
+      "level": 1,
+      "title": "Hallucination Reduction Hands-On Experiment & Baseline",
+      "description": "Implement a citation-verifier post-check that abstains whenever answer claims lack retrieved chunk support. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIC21-L3",
+      "moduleId": "AI-C21",
+      "level": 3,
+      "title": "Evaluated Production Hallucination Reduction Pipeline",
+      "description": "Wrap Hallucination Reduction into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import {
   AlertTriangle,
+  ArrowRight,
   Award,
   BookOpen,
   CheckCircle2,
   ExternalLink,
   FolderGit2,
+  GraduationCap,
   Link2,
   Plus,
   Trash2,
@@ -15,6 +17,7 @@ import { SKILLS_BY_ID } from '@/data/skills';
 import { WINGS_BY_ID } from '@/data/wings';
 import { hasSkillEvidence } from '@/engine/constructionEngine';
 import { useCareerStore } from '@/store/useCareerStore';
+import { skillIdToPdfCode } from '@/types/learning';
 import type { ProficiencyScore, SkillDefinition, SkillStatus } from '@/types/fde';
 
 const STATUSES: SkillStatus[] = [
@@ -39,12 +42,14 @@ interface SkillDetailDrawerProps {
   skill: SkillDefinition | null;
   onClose: () => void;
   onSelectSkill: (skillId: string) => void;
+  onOpenMasteryStudio?: (moduleId: string) => void;
 }
 
 export const SkillDetailDrawer: React.FC<SkillDetailDrawerProps> = ({
   skill,
   onClose,
   onSelectSkill,
+  onOpenMasteryStudio,
 }) => {
   const { state, updateSkill } = useCareerStore();
   const progress = skill ? state.skills[skill.id] : undefined;
@@ -170,6 +175,30 @@ export const SkillDetailDrawer: React.FC<SkillDetailDrawerProps> = ({
 
         {/* Body */}
         <div className="flex-1 space-y-6 overflow-y-auto px-6 py-5">
+          {/* Direct Launch into the 8-Tab Skill Mastery Studio */}
+          {onOpenMasteryStudio && (
+            <button
+              type="button"
+              onClick={() => onOpenMasteryStudio(skillIdToPdfCode(skill.id))}
+              className="flex w-full items-center justify-between rounded-xl border border-blue-400/45 bg-gradient-to-r from-blue-600/25 to-violet-600/25 px-4 py-3 text-left transition hover:from-blue-600/35 hover:to-violet-600/35"
+            >
+              <div className="flex items-center gap-3">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-500/25 text-blue-300">
+                  <GraduationCap className="h-4 w-4" />
+                </div>
+                <div>
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-wider text-blue-300">
+                    {skillIdToPdfCode(skill.id)} · FULL 8-TAB MASTERY STUDIO
+                  </div>
+                  <div className="text-xs text-slate-200">
+                    Open Videos, Docs, Concept Checklist, Coding Drills, Labs, Quiz &amp; Notes
+                  </div>
+                </div>
+              </div>
+              <ArrowRight className="h-4 w-4 shrink-0 text-blue-300" />
+            </button>
+          )}
+
           {/* Interactive Progress & Evidence Tracker */}
           <section className="rounded-xl border border-white/10 bg-[#161d29] p-4 space-y-4">
             <div className="flex items-center justify-between">

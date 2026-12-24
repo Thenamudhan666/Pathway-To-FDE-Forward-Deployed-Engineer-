@@ -1,0 +1,3582 @@
+{
+  "batchMeta": {
+    "batchId": "07A",
+    "name": "AI RAG & Vector DBs Part 1",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-D01",
+      "AI-D02",
+      "AI-D03",
+      "AI-D04",
+      "AI-D05",
+      "AI-D06",
+      "AI-D07",
+      "AI-D08",
+      "AI-D09",
+      "AI-D10",
+      "AI-D11",
+      "AI-D12"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-D01",
+      "pdfCode": "AI-D01",
+      "skillName": "RAG Architecture",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Core RAG",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C04",
+        "SDE-C13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "RAG is the single most deployed enterprise AI pattern for grounding LLMs on live private corporate knowledge.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy RAG Architecture in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of RAG Architecture",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How RAG Architecture behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "RAG Architecture",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "End-to-end indexing pipeline (ingest → parse → chunk → embed → index → sync/delete) and online query pipeline (rewrite → ACL filter → hybrid"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D01"
+    },
+    {
+      "id": "AI-D02",
+      "pdfCode": "AI-D02",
+      "skillName": "Document Ingestion (Docling)",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Ingestion",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Garbage-in parsing breaks 80% of naive RAG demos; preserving tables and section headers dramatically boosts answer accuracy.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Document Ingestion (Docling) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Document Ingestion (Docling)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Document Ingestion (Docling) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Document Ingestion (Docling)",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Layout-aware parsing of messy enterprise PDFs, multi-column layouts, nested tables, DOCX, PPTX, HTML, and scanned pages using Docling/Unstru"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D02"
+    },
+    {
+      "id": "AI-D03",
+      "pdfCode": "AI-D03",
+      "skillName": "Data Chunking",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Ingestion",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Proper chunking preserves semantic boundaries and ensures tables and policy exceptions are never sliced in half.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Data Chunking in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Data Chunking",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Data Chunking behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Data Chunking",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Structure-aware, heading-preserving, contextual retrieval (prepending doc/section summaries), parent-child hierarchical chunking, and table-"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D03"
+    },
+    {
+      "id": "AI-D04",
+      "pdfCode": "AI-D04",
+      "skillName": "Embedding Models & Ops",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Retrieval",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Switching embedding models without versioned blue-green re-indexing silently corrupts vector search spaces.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Embedding Models & Ops in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Embedding Models & Ops",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Embedding Models & Ops behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Embedding Models & Ops",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Managing embedding versions, batch rate limits, zero-downtime re-indexing migrations, query/passage prefixes, and dimension truncation (MRL)"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D04"
+    },
+    {
+      "id": "AI-D05",
+      "pdfCode": "AI-D05",
+      "skillName": "Vector Search",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Retrieval",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-C13",
+        "AI-D04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Guarantees sub-50ms retrieval at millions of chunks without sacrificing recall.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Vector Search in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Vector Search",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Vector Search behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Vector Search",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Exact kNN vs ANN (HNSW M/ef_construction/ef_search, IVF), scalar/binary quantization, memory footprint, and recall-latency tuning."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D05"
+    },
+    {
+      "id": "AI-D06",
+      "pdfCode": "AI-D06",
+      "skillName": "Semantic Search",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Retrieval",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Knowing semantic search failure modes immediately motivates hybrid lexical + dense search.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Semantic Search in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Semantic Search",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Semantic Search behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Semantic Search",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Dense vector similarity retrieval capturing paraphrases and conceptual intent — and recognizing its blind spots on exact SKUs, error codes, "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D06"
+    },
+    {
+      "id": "AI-D07",
+      "pdfCode": "AI-D07",
+      "skillName": "Hybrid Search (BM25 + RRF)",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Retrieval",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "The non-negotiable production RAG baseline: catches both paraphrased intent and exact enterprise codes/names.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Hybrid Search (BM25 + RRF) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Hybrid Search (BM25 + RRF)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Hybrid Search (BM25 + RRF) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Hybrid Search (BM25 + RRF)",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Combining lexical BM25 / sparse SPLADE with dense vector search via Reciprocal Rank Fusion (RRF) or weighted score normalization."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D07"
+    },
+    {
+      "id": "AI-D08",
+      "pdfCode": "AI-D08",
+      "skillName": "Metadata & ACL Filtering",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Enterprise Security",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D07",
+        "SDE-B09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Post-filtering leaks private HR/M&A docs or returns 0 results; strict pre-filtered ACLs are an enterprise security gate.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Metadata & ACL Filtering in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Metadata & ACL Filtering",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Metadata & ACL Filtering behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Metadata & ACL Filtering",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Enforcing tenant ID, document recency, department, and user-group Access Control Lists via indexed PRE-filtering before top-K ANN retrieval."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D08"
+    },
+    {
+      "id": "AI-D09",
+      "pdfCode": "AI-D09",
+      "skillName": "Reranking",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Retrieval Quality",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Cross-encoders attend jointly across query and passage, regularly boosting Precision@5 by 15–30% at tiny latency cost.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Reranking in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Reranking",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Reranking behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Reranking",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Two-stage retrieval: retrieve top-40 via hybrid search, then rescore with a cross-encoder reranker (Cohere Rerank, BGE-Reranker, Jina) to ke"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D09"
+    },
+    {
+      "id": "AI-D10",
+      "pdfCode": "AI-D10",
+      "skillName": "Query Rewriting & Decomposition",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Retrieval Quality",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Real users ask messy multi-turn conversational questions that break single-shot raw query embedding.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Query Rewriting & Decomposition in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Query Rewriting & Decomposition",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Query Rewriting & Decomposition behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Query Rewriting & Decomposition",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Contextualizing multi-turn follow-ups (\"what about last quarter?\"), acronym expansion, HyDE, and decomposing multi-hop questions into parall"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D10"
+    },
+    {
+      "id": "AI-D11",
+      "pdfCode": "AI-D11",
+      "skillName": "Context Retrieval & Assembly",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Generation Quality",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Clean assembled context eliminates contradictory snippets and enables verifiable `[source_id, p.12]` UI citations.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Context Retrieval & Assembly in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Context Retrieval & Assembly",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Context Retrieval & Assembly behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Context Retrieval & Assembly",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Parent-document expansion, deduplication, chronological/conflict tagging, strict token budgeting, and source-ID formatting for clickable inl"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D11"
+    },
+    {
+      "id": "AI-D12",
+      "pdfCode": "AI-D12",
+      "skillName": "Advanced / Agentic RAG",
+      "pillar": "ai_solutionist",
+      "domain": "RAG & Vector DBs",
+      "topic": "Advanced RAG",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D11",
+        "AI-E01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Handles complex comparative or cross-repository enterprise queries that single-pass static RAG cannot answer.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade RAG System and enterprise client engagements.",
+        "expectedOutcome": "Deploy Advanced / Agentic RAG in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Advanced / Agentic RAG",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Advanced / Agentic RAG behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production RAG & Vector DBs pipelines"
+        ],
+        "terminology": [
+          "Advanced / Agentic RAG",
+          "RAG & Vector DBs",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade RAG System",
+          "Adaptive retrieval where an agent decides whether to retrieve, picks across multiple specialized indexes/SQL tools, grades relevance, and re"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-D12"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-D01-1",
+      "moduleId": "AI-D01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D01-2",
+      "moduleId": "AI-D01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D02-1",
+      "moduleId": "AI-D02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D03-1",
+      "moduleId": "AI-D03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D03-2",
+      "moduleId": "AI-D03",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D04-1",
+      "moduleId": "AI-D04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D04-2",
+      "moduleId": "AI-D04",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D05-1",
+      "moduleId": "AI-D05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D05-2",
+      "moduleId": "AI-D05",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D06-1",
+      "moduleId": "AI-D06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D06-2",
+      "moduleId": "AI-D06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D07-1",
+      "moduleId": "AI-D07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D07-2",
+      "moduleId": "AI-D07",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D08-1",
+      "moduleId": "AI-D08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D08-2",
+      "moduleId": "AI-D08",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D09-1",
+      "moduleId": "AI-D09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D09-2",
+      "moduleId": "AI-D09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D10-1",
+      "moduleId": "AI-D10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D10-2",
+      "moduleId": "AI-D10",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D11-1",
+      "moduleId": "AI-D11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D11-2",
+      "moduleId": "AI-D11",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D12-1",
+      "moduleId": "AI-D12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "instructorOrOrg": "Lance Martin (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Indexing",
+        "Chunking",
+        "Query translation",
+        "Multi-Query",
+        "RAG Fusion",
+        "Routing",
+        "Reranking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Authoritative engineering deep dive into modern RAG architectures beyond naive cosine lookup.",
+      "takeaways": [
+        "Implement query rewriting, hybrid retrieval, reranking, and adaptive RAG pipelines"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-D12-2",
+      "moduleId": "AI-D12",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Production RAG with LangChain & Vector Databases – Full Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Hybrid search",
+        "Vector databases",
+        "Observability",
+        "RBAC security",
+        "GraphRAG",
+        "Evaluation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Directly addresses why enterprise RAG demos fail in production and how to evaluate and harden them.",
+      "takeaways": [
+        "Ship evaluated, access-controlled production RAG systems with observability"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-D01-1",
+      "moduleId": "AI-D01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D01-2",
+      "moduleId": "AI-D01",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D01-3",
+      "moduleId": "AI-D01",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D02-1",
+      "moduleId": "AI-D02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D02-2",
+      "moduleId": "AI-D02",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D03-1",
+      "moduleId": "AI-D03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D03-2",
+      "moduleId": "AI-D03",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D03-3",
+      "moduleId": "AI-D03",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D04-1",
+      "moduleId": "AI-D04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D04-2",
+      "moduleId": "AI-D04",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D04-3",
+      "moduleId": "AI-D04",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D05-1",
+      "moduleId": "AI-D05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D05-2",
+      "moduleId": "AI-D05",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D05-3",
+      "moduleId": "AI-D05",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D06-1",
+      "moduleId": "AI-D06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D06-2",
+      "moduleId": "AI-D06",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D06-3",
+      "moduleId": "AI-D06",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D07-1",
+      "moduleId": "AI-D07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D07-2",
+      "moduleId": "AI-D07",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D07-3",
+      "moduleId": "AI-D07",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D08-1",
+      "moduleId": "AI-D08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D08-2",
+      "moduleId": "AI-D08",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D08-3",
+      "moduleId": "AI-D08",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D09-1",
+      "moduleId": "AI-D09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D09-2",
+      "moduleId": "AI-D09",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D09-3",
+      "moduleId": "AI-D09",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D10-1",
+      "moduleId": "AI-D10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D10-2",
+      "moduleId": "AI-D10",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D10-3",
+      "moduleId": "AI-D10",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D11-1",
+      "moduleId": "AI-D11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D11-2",
+      "moduleId": "AI-D11",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D11-3",
+      "moduleId": "AI-D11",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D12-1",
+      "moduleId": "AI-D12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Qdrant Vector Database Official Documentation",
+      "authorOrOrg": "Qdrant",
+      "resourceType": "official_docs",
+      "url": "https://qdrant.tech/documentation/",
+      "relevantSections": [
+        "Collections & Vectors",
+        "Payload Filtering",
+        "Hybrid Search",
+        "Quantization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement pre-filtered, hybrid dense+sparse retrieval in production Qdrant.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D12-2",
+      "moduleId": "AI-D12",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "DeepLearning.AI: Building and Evaluating Advanced RAG",
+      "authorOrOrg": "DeepLearning.AI",
+      "resourceType": "guide",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "relevantSections": [
+        "Sentence-Window Retrieval",
+        "Auto-Merging Retrieval",
+        "RAG Triad Evaluation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Measure and iteratively tune Context Relevance, Groundedness, and Answer Relevance.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-D12-3",
+      "moduleId": "AI-D12",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pgvector Official Repository & Documentation",
+      "authorOrOrg": "pgvector",
+      "resourceType": "official_docs",
+      "url": "https://github.com/pgvector/pgvector",
+      "relevantSections": [
+        "Getting Started",
+        "Distance Operators",
+        "HNSW & IVFFlat Indexing",
+        "Iterative Scans"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Store, index, and pre-filter vector embeddings natively in PostgreSQL.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-DLAI-RAG",
+      "moduleIds": [
+        "AI-D01",
+        "AI-D03",
+        "AI-D15",
+        "AI-D16",
+        "AI-I02",
+        "AI-I07",
+        "AI-I08"
+      ],
+      "title": "Building and Evaluating Advanced RAG Applications",
+      "provider": "DeepLearning.AI",
+      "instructor": "Jerry Liu & Anupam Datta",
+      "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "pricing": "free",
+      "estimatedHours": 2,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "SDE-A01",
+        "AI-C01"
+      ],
+      "offersCertificate": false,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "CRS-DLAI-AGENTIC",
+      "moduleIds": [
+        "AI-D12",
+        "AI-E01",
+        "AI-E05",
+        "AI-F03"
+      ],
+      "title": "Building Agentic RAG with LlamaIndex",
+      "provider": "DeepLearning.AI",
+      "instructor": "Jerry Liu",
+      "url": "https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/",
+      "pricing": "free",
+      "estimatedHours": 1,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "AI-D01"
+      ],
+      "offersCertificate": false,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AID01-L1",
+      "moduleId": "AI-D01",
+      "level": 1,
+      "title": "RAG Architecture Hands-On Experiment & Baseline",
+      "description": "Draw and implement the complete offline indexing + online retrieval architecture with document deletion propagation. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID01-L3",
+      "moduleId": "AI-D01",
+      "level": 3,
+      "title": "Evaluated Production RAG Architecture Pipeline",
+      "description": "Wrap RAG Architecture into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID02-L1",
+      "moduleId": "AI-D02",
+      "level": 1,
+      "title": "Document Ingestion (Docling) Hands-On Experiment & Baseline",
+      "description": "Parse 15 complex multi-column PDFs with tables using Docling into structured Markdown + page/bounding metadata. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID02-L3",
+      "moduleId": "AI-D02",
+      "level": 3,
+      "title": "Evaluated Production Document Ingestion (Docling) Pipeline",
+      "description": "Wrap Document Ingestion (Docling) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID03-L1",
+      "moduleId": "AI-D03",
+      "level": 1,
+      "title": "Data Chunking Hands-On Experiment & Baseline",
+      "description": "Ablate fixed 512-token vs heading-aware + contextual prefix chunking on Recall@5 over real policy docs. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID03-L3",
+      "moduleId": "AI-D03",
+      "level": 3,
+      "title": "Evaluated Production Data Chunking Pipeline",
+      "description": "Wrap Data Chunking into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID04-L1",
+      "moduleId": "AI-D04",
+      "level": 1,
+      "title": "Embedding Models & Ops Hands-On Experiment & Baseline",
+      "description": "Implement idempotent content-hash deduplicated batch embedding with embedding_model_version tracking. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID04-L3",
+      "moduleId": "AI-D04",
+      "level": 3,
+      "title": "Evaluated Production Embedding Models & Ops Pipeline",
+      "description": "Wrap Embedding Models & Ops into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID05-L1",
+      "moduleId": "AI-D05",
+      "level": 1,
+      "title": "Vector Search Hands-On Experiment & Baseline",
+      "description": "Benchmark HNSW ef_search settings against brute-force exact recall on 100k vectors. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID05-L3",
+      "moduleId": "AI-D05",
+      "level": 3,
+      "title": "Evaluated Production Vector Search Pipeline",
+      "description": "Wrap Vector Search into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID06-L1",
+      "moduleId": "AI-D06",
+      "level": 1,
+      "title": "Semantic Search Hands-On Experiment & Baseline",
+      "description": "Construct 10 exact-ID/SKU queries where pure semantic search fails and verify hybrid fixes them. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID06-L3",
+      "moduleId": "AI-D06",
+      "level": 3,
+      "title": "Evaluated Production Semantic Search Pipeline",
+      "description": "Wrap Semantic Search into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID07-L1",
+      "moduleId": "AI-D07",
+      "level": 1,
+      "title": "Hybrid Search (BM25 + RRF) Hands-On Experiment & Baseline",
+      "description": "Implement BM25 + dense vector RRF fusion in Postgres (tsvector + pgvector) and Qdrant; measure MRR lift. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID07-L3",
+      "moduleId": "AI-D07",
+      "level": 3,
+      "title": "Evaluated Production Hybrid Search (BM25 + RRF) Pipeline",
+      "description": "Wrap Hybrid Search (BM25 + RRF) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID08-L1",
+      "moduleId": "AI-D08",
+      "level": 1,
+      "title": "Metadata & ACL Filtering Hands-On Experiment & Baseline",
+      "description": "Build pre-filtered tenant+group ACL enforcement and write automated negative security tests proving zero unauthorized retrieval. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID08-L3",
+      "moduleId": "AI-D08",
+      "level": 3,
+      "title": "Evaluated Production Metadata & ACL Filtering Pipeline",
+      "description": "Wrap Metadata & ACL Filtering into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID09-L1",
+      "moduleId": "AI-D09",
+      "level": 1,
+      "title": "Reranking Hands-On Experiment & Baseline",
+      "description": "Add a cross-encoder reranker over top-30 hybrid candidates and report NDCG@5 and latency impact. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID09-L3",
+      "moduleId": "AI-D09",
+      "level": 3,
+      "title": "Evaluated Production Reranking Pipeline",
+      "description": "Wrap Reranking into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID10-L1",
+      "moduleId": "AI-D10",
+      "level": 1,
+      "title": "Query Rewriting & Decomposition Hands-On Experiment & Baseline",
+      "description": "Implement conversational query condensation + multi-query expansion and test on 25 multi-turn threads. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID10-L3",
+      "moduleId": "AI-D10",
+      "level": 3,
+      "title": "Evaluated Production Query Rewriting & Decomposition Pipeline",
+      "description": "Wrap Query Rewriting & Decomposition into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID11-L1",
+      "moduleId": "AI-D11",
+      "level": 1,
+      "title": "Context Retrieval & Assembly Hands-On Experiment & Baseline",
+      "description": "Build a context assembler that merges adjacent chunks, flags conflicting document dates, and formats citation handles. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID11-L3",
+      "moduleId": "AI-D11",
+      "level": 3,
+      "title": "Evaluated Production Context Retrieval & Assembly Pipeline",
+      "description": "Wrap Context Retrieval & Assembly into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID12-L1",
+      "moduleId": "AI-D12",
+      "level": 1,
+      "title": "Advanced / Agentic RAG Hands-On Experiment & Baseline",
+      "description": "Build a LangGraph corrective/agentic RAG flow that falls back to reformulated search when retrieval grade is low. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AID12-L3",
+      "moduleId": "AI-D12",
+      "level": 3,
+      "title": "Evaluated Production Advanced / Agentic RAG Pipeline",
+      "description": "Wrap Advanced / Agentic RAG into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade RAG System.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

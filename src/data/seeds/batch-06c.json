@@ -1,0 +1,2992 @@
+{
+  "batchMeta": {
+    "batchId": "06C",
+    "name": "AI CV & Multimodal",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-H01",
+      "AI-H02",
+      "AI-H03",
+      "AI-H04",
+      "AI-H05",
+      "AI-H06",
+      "AI-H07",
+      "AI-H08",
+      "AI-H09",
+      "AI-H10"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-H01",
+      "pdfCode": "AI-H01",
+      "skillName": "Image Classification",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Vision",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-B06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Fast low-cost routing of incoming client images (e.g., damage photo vs invoice vs ID card) before expensive VLMs.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Image Classification in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Image Classification",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Image Classification behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Image Classification",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Pretrained ViT/ConvNeXt and zero-shot CLIP/SigLIP image categorization for defect screening and document type routing."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H01"
+    },
+    {
+      "id": "AI-H02",
+      "pdfCode": "AI-H02",
+      "skillName": "Object Detection",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Vision",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Solves physical-operations client problems in manufacturing, logistics, and structured form zone detection.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Object Detection in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Object Detection",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Object Detection behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Object Detection",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Bounding-box localization (YOLO/RT-DETR/Grounding DINO) and IoU/mAP evaluation for industrial inspection, retail shelves, and document layou"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H02"
+    },
+    {
+      "id": "AI-H03",
+      "pdfCode": "AI-H03",
+      "skillName": "Image Segmentation",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Vision",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Specialized visual inspection tool when bounding boxes are too coarse.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Image Segmentation in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Image Segmentation",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Image Segmentation behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Image Segmentation",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Pixel-level semantic/instance segmentation (SAM 2) for medical, geospatial, or manufacturing defect measurement."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H03"
+    },
+    {
+      "id": "AI-H04",
+      "pdfCode": "AI-H04",
+      "skillName": "OCR & Document Understanding",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Document AI",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Billions of enterprise workflows still run on messy PDFs, invoices, bills of lading, and scanned forms.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy OCR & Document Understanding in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of OCR & Document Understanding",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How OCR & Document Understanding behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "OCR & Document Understanding",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Smart routing between native digital PDF extraction, modern OCR (PaddleOCR/Tesseract/Azure Doc Intel), and VLM vision extraction for skewed "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H04"
+    },
+    {
+      "id": "AI-H05",
+      "pdfCode": "AI-H05",
+      "skillName": "Vision-Language Models (VLMs)",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Multimodal",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C12",
+        "AI-H04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Unlocks previously impossible document intelligence and visual claims workflows.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Vision-Language Models (VLMs) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Vision-Language Models (VLMs)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Vision-Language Models (VLMs) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Vision-Language Models (VLMs)",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Applying Gemini, Claude, GPT-4o/5, and Qwen-VL to interpret charts, complex tables, UI screenshots, and physical photos with bounding-box gr"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H05"
+    },
+    {
+      "id": "AI-H06",
+      "pdfCode": "AI-H06",
+      "skillName": "Speech Recognition (STT / ASR)",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Audio",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Powers contact-center intelligence, sales call analysis, and real-time voice agents.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Speech Recognition (STT / ASR) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Speech Recognition (STT / ASR)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Speech Recognition (STT / ASR) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Speech Recognition (STT / ASR)",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Streaming and batch Speech-to-Text (Deepgram, Whisper, Chirp), speaker diarization, custom vocabulary boosting, and Word Error Rate (WER) ev"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H06"
+    },
+    {
+      "id": "AI-H07",
+      "pdfCode": "AI-H07",
+      "skillName": "Text-to-Speech (TTS)",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Audio",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Essential synthesis leg of real-time conversational voice agents.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Text-to-Speech (TTS) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Text-to-Speech (TTS)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Text-to-Speech (TTS) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Text-to-Speech (TTS)",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Low-latency streaming neural TTS (Cartesia, ElevenLabs, OpenAI/Google TTS) with time-to-first-audio optimization and pronunciation dictionar"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H07"
+    },
+    {
+      "id": "AI-H08",
+      "pdfCode": "AI-H08",
+      "skillName": "Audio Processing",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Audio",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Telephony audio mismatches cause silent failures when integrating voice AI into enterprise SIP/Twilio stacks.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Audio Processing in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Audio Processing",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Audio Processing behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Audio Processing",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Audio codecs (PCM/Opus/G.711 telephony), sample rates, Silero VAD voice activity detection, and noise suppression."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H08"
+    },
+    {
+      "id": "AI-H09",
+      "pdfCode": "AI-H09",
+      "skillName": "Video Understanding",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Multimodal",
+      "priority": "Optional/Emerging",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enables rapid prototyping for field-operations and compliance video review use cases.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Video Understanding in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Video Understanding",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Video Understanding behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Video Understanding",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Keyframe sampling, timestamped audio+visual indexing, and native video VLM prompting (Gemini) for training, QA, and safety inspection."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H09"
+    },
+    {
+      "id": "AI-H10",
+      "pdfCode": "AI-H10",
+      "skillName": "Multimodal Agents",
+      "pillar": "ai_solutionist",
+      "domain": "Computer Vision & Multimodal AI",
+      "topic": "Multimodal",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H05",
+        "AI-E05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Real client claims, QA tickets, and field reports mix text, screenshots, audio, and spreadsheets.",
+        "realWorldUsage": "Core applied AI capability powering Multimodal AI Application and enterprise client engagements.",
+        "expectedOutcome": "Deploy Multimodal Agents in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Multimodal Agents",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Multimodal Agents behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Computer Vision & Multimodal AI pipelines"
+        ],
+        "terminology": [
+          "Multimodal Agents",
+          "Computer Vision & Multimodal AI",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Multimodal AI Application",
+          "Agents that natively ingest PDFs, images, audio, and tool screenshots, store binary artifacts in S3/object storage, and synthesize grounded "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-H10"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-H01-1",
+      "moduleId": "AI-H01",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H01-2",
+      "moduleId": "AI-H01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H02-1",
+      "moduleId": "AI-H02",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H02-2",
+      "moduleId": "AI-H02",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H03-1",
+      "moduleId": "AI-H03",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H03-2",
+      "moduleId": "AI-H03",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H04-1",
+      "moduleId": "AI-H04",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H04-2",
+      "moduleId": "AI-H04",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H05-1",
+      "moduleId": "AI-H05",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H05-2",
+      "moduleId": "AI-H05",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H06-1",
+      "moduleId": "AI-H06",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H06-2",
+      "moduleId": "AI-H06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H07-1",
+      "moduleId": "AI-H07",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H07-2",
+      "moduleId": "AI-H07",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H08-1",
+      "moduleId": "AI-H08",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H08-2",
+      "moduleId": "AI-H08",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H09-1",
+      "moduleId": "AI-H09",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H09-2",
+      "moduleId": "AI-H09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H10-1",
+      "moduleId": "AI-H10",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "instructorOrOrg": "Daniel Bourke (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z_ikDlimN6A",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Tensors",
+        "Autograd",
+        "nn.Module",
+        "DataLoaders",
+        "CNNs",
+        "Transfer Learning",
+        "Deployment"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive code-first PyTorch course covering tensors through real computer vision and model deployment.",
+      "takeaways": [
+        "Build, train, evaluate, and export PyTorch models cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-H10-2",
+      "moduleId": "AI-H10",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Deploying AI Models with Hugging Face – Hands-On Course",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=R8h_gpSpEVU",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Transformers library",
+        "Model Hub",
+        "Spaces",
+        "Inference endpoints",
+        "Fine-tuning"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on workflow using Hugging Face open-weight models, tokenizers, and deployment pipelines.",
+      "takeaways": [
+        "Load, customize, and deploy open-weight Transformer and multimodal models"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-H01-1",
+      "moduleId": "AI-H01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H01-2",
+      "moduleId": "AI-H01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H01-3",
+      "moduleId": "AI-H01",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H02-1",
+      "moduleId": "AI-H02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H02-2",
+      "moduleId": "AI-H02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H02-3",
+      "moduleId": "AI-H02",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H03-1",
+      "moduleId": "AI-H03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H03-2",
+      "moduleId": "AI-H03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H03-3",
+      "moduleId": "AI-H03",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H04-1",
+      "moduleId": "AI-H04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H04-2",
+      "moduleId": "AI-H04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H04-3",
+      "moduleId": "AI-H04",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H05-1",
+      "moduleId": "AI-H05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H05-2",
+      "moduleId": "AI-H05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H05-3",
+      "moduleId": "AI-H05",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H06-1",
+      "moduleId": "AI-H06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H06-2",
+      "moduleId": "AI-H06",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H06-3",
+      "moduleId": "AI-H06",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H07-1",
+      "moduleId": "AI-H07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H07-2",
+      "moduleId": "AI-H07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H07-3",
+      "moduleId": "AI-H07",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H08-1",
+      "moduleId": "AI-H08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H08-2",
+      "moduleId": "AI-H08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H08-3",
+      "moduleId": "AI-H08",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H09-1",
+      "moduleId": "AI-H09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H09-2",
+      "moduleId": "AI-H09",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H09-3",
+      "moduleId": "AI-H09",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H10-1",
+      "moduleId": "AI-H10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Gemini API Official Documentation (google-genai)",
+      "authorOrOrg": "Google AI for Developers",
+      "resourceType": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "relevantSections": [
+        "Structured Outputs",
+        "Function Calling",
+        "Multimodal Understanding",
+        "Context Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build multimodal, long-context, tool-calling AI apps with the google-genai SDK.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H10-2",
+      "moduleId": "AI-H10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docling Official Document Parsing Documentation",
+      "authorOrOrg": "Docling Project (LF AI & Data)",
+      "resourceType": "official_docs",
+      "url": "https://docling-project.github.io/docling/",
+      "relevantSections": [
+        "PDF Layout & Table Extraction",
+        "OCR Integration",
+        "Chunking Export"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Extract clean structured Markdown and tables from complex enterprise PDFs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-H10-3",
+      "moduleId": "AI-H10",
+      "stage": "official_documentation",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "PyTorch Official Documentation & Tutorials",
+      "authorOrOrg": "PyTorch Foundation",
+      "resourceType": "official_docs",
+      "url": "https://pytorch.org/docs/stable/index.html",
+      "relevantSections": [
+        "Tensors",
+        "Autograd",
+        "torch.nn",
+        "torch.utils.data",
+        "Export & Inference"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement, debug, fine-tune, and serve deep learning models in PyTorch.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIH01-L1",
+      "moduleId": "AI-H01",
+      "level": 1,
+      "title": "Image Classification Hands-On Experiment & Baseline",
+      "description": "Build a zero-shot SigLIP/CLIP classifier routing incoming insurance claim attachments into 5 buckets. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH01-L3",
+      "moduleId": "AI-H01",
+      "level": 3,
+      "title": "Evaluated Production Image Classification Pipeline",
+      "description": "Wrap Image Classification into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH02-L1",
+      "moduleId": "AI-H02",
+      "level": 1,
+      "title": "Object Detection Hands-On Experiment & Baseline",
+      "description": "Run pretrained layout/object detection to crop signatures and tables from scanned documents. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH02-L3",
+      "moduleId": "AI-H02",
+      "level": 3,
+      "title": "Evaluated Production Object Detection Pipeline",
+      "description": "Wrap Object Detection into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH03-L1",
+      "moduleId": "AI-H03",
+      "level": 1,
+      "title": "Image Segmentation Hands-On Experiment & Baseline",
+      "description": "Run SAM 2 mask extraction on sample inspection imagery and compute defect area ratio. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH03-L3",
+      "moduleId": "AI-H03",
+      "level": 3,
+      "title": "Evaluated Production Image Segmentation Pipeline",
+      "description": "Wrap Image Segmentation into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH04-L1",
+      "moduleId": "AI-H04",
+      "level": 1,
+      "title": "OCR & Document Understanding Hands-On Experiment & Baseline",
+      "description": "Build a hybrid digital-vs-scanned PDF router with Pydantic field extraction and cross-field math checks. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH04-L3",
+      "moduleId": "AI-H04",
+      "level": 3,
+      "title": "Evaluated Production OCR & Document Understanding Pipeline",
+      "description": "Wrap OCR & Document Understanding into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH05-L1",
+      "moduleId": "AI-H05",
+      "level": 1,
+      "title": "Vision-Language Models (VLMs) Hands-On Experiment & Baseline",
+      "description": "Build a multimodal claims analyzer extracting structured JSON from PDF + chart + damage photo with visual evidence refs. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH05-L3",
+      "moduleId": "AI-H05",
+      "level": 3,
+      "title": "Evaluated Production Vision-Language Models (VLMs) Pipeline",
+      "description": "Wrap Vision-Language Models (VLMs) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH06-L1",
+      "moduleId": "AI-H06",
+      "level": 1,
+      "title": "Speech Recognition (STT / ASR) Hands-On Experiment & Baseline",
+      "description": "Transcribe and diarize a noisy 5-minute support call with custom enterprise product terms and extract structured action items. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH06-L3",
+      "moduleId": "AI-H06",
+      "level": 3,
+      "title": "Evaluated Production Speech Recognition (STT / ASR) Pipeline",
+      "description": "Wrap Speech Recognition (STT / ASR) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH07-L1",
+      "moduleId": "AI-H07",
+      "level": 1,
+      "title": "Text-to-Speech (TTS) Hands-On Experiment & Baseline",
+      "description": "Benchmark time-to-first-audio across 2 streaming TTS endpoints inside a sentence-chunked pipeline. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH07-L3",
+      "moduleId": "AI-H07",
+      "level": 3,
+      "title": "Evaluated Production Text-to-Speech (TTS) Pipeline",
+      "description": "Wrap Text-to-Speech (TTS) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH08-L1",
+      "moduleId": "AI-H08",
+      "level": 1,
+      "title": "Audio Processing Hands-On Experiment & Baseline",
+      "description": "Implement Silero VAD segmentation on a noisy audio stream prior to ASR. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH08-L3",
+      "moduleId": "AI-H08",
+      "level": 3,
+      "title": "Evaluated Production Audio Processing Pipeline",
+      "description": "Wrap Audio Processing into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH09-L1",
+      "moduleId": "AI-H09",
+      "level": 1,
+      "title": "Video Understanding Hands-On Experiment & Baseline",
+      "description": "Analyze a 3-minute product walkthrough video with Gemini returning timestamped structured defect/step notes. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH09-L3",
+      "moduleId": "AI-H09",
+      "level": 3,
+      "title": "Evaluated Production Video Understanding Pipeline",
+      "description": "Wrap Video Understanding into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH10-L1",
+      "moduleId": "AI-H10",
+      "level": 1,
+      "title": "Multimodal Agents Hands-On Experiment & Baseline",
+      "description": "Build an end-to-end multimodal claims intake agent processing PDF + photo + voice note with S3 artifact links. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIH10-L3",
+      "moduleId": "AI-H10",
+      "level": 3,
+      "title": "Evaluated Production Multimodal Agents Pipeline",
+      "description": "Wrap Multimodal Agents into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Multimodal AI Application.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

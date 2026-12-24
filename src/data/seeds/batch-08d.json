@@ -1,0 +1,3632 @@
+{
+  "batchMeta": {
+    "batchId": "08D",
+    "name": "Model Context Protocol (MCP)",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-G01",
+      "AI-G02",
+      "AI-G03",
+      "AI-G04",
+      "AI-G05",
+      "AI-G06",
+      "AI-G07",
+      "AI-G08",
+      "AI-G09",
+      "AI-G10",
+      "AI-G11",
+      "AI-G12",
+      "AI-G13",
+      "AI-G14",
+      "AI-G15"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-G01",
+      "pdfCode": "AI-G01",
+      "skillName": "MCP Fundamentals",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Core MCP",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Eliminates bespoke one-off connector glue across client systems — rapidly becoming the USB-C of enterprise AI.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Fundamentals in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Fundamentals",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Fundamentals behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Fundamentals",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "The open JSON-RPC 2.0 protocol standardizing how AI applications discover and invoke external tools, resources, and prompts across N×M integ"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G01"
+    },
+    {
+      "id": "AI-G02",
+      "pdfCode": "AI-G02",
+      "skillName": "MCP Architecture",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Core MCP",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Essential for architecting secure enterprise MCP gateways across internal VPCs.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Architecture in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Architecture",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Architecture behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Architecture",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Host ↔ Client ↔ Server topology, lifecycle management, capability negotiation, stateless vs stateful sessions, and trust boundaries."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G02"
+    },
+    {
+      "id": "AI-G03",
+      "pdfCode": "AI-G03",
+      "skillName": "MCP Client",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Components",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Lets your deployed enterprise agents consume any compliant internal or vendor MCP server cleanly.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Client in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Client",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Client behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Client",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Connecting Python/TS agent runtimes (LangGraph, Google ADK, OpenAI Agents SDK, custom apps) to one or more MCP servers dynamically."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G03"
+    },
+    {
+      "id": "AI-G04",
+      "pdfCode": "AI-G04",
+      "skillName": "MCP Server (FastMCP)",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Components",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G02",
+        "SDE-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "FDEs routinely wrap client internal ERPs, ticketing systems, and SQL marts as clean FastMCP servers.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Server (FastMCP) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Server (FastMCP)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Server (FastMCP) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Server (FastMCP)",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Building clean typed Python MCP servers with FastMCP (and official TS SDK) with structured Pydantic schemas, annotations, and error handling"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G04"
+    },
+    {
+      "id": "AI-G05",
+      "pdfCode": "AI-G05",
+      "skillName": "MCP Host",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Components",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Understanding host security UX prevents over-privileged silent tool invocations.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Host in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Host",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Host behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Host",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Host application responsibilities: coordinating multiple MCP clients, presenting user consent prompts, managing OAuth tokens, and sampling/e"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G05"
+    },
+    {
+      "id": "AI-G06",
+      "pdfCode": "AI-G06",
+      "skillName": "MCP Resources",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Primitives",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Cleanly separates safe deterministic context loading from side-effecting tool execution.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Resources in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Resources",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Resources behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Resources",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Exposing read-only URI-addressable context (`crm://accounts/{id}`, schemas, docs) with MIME types and resource templates."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G06"
+    },
+    {
+      "id": "AI-G07",
+      "pdfCode": "AI-G07",
+      "skillName": "MCP Tools",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Primitives",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Tool annotations allow hosts to automatically require human confirmation for destructive operations.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Tools in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Tools",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Tools behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Tools",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Defining model-invoked MCP tools with strict JSON schemas, readOnlyHint/destructiveHint annotations, pagination, and structured tool outputs"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G07"
+    },
+    {
+      "id": "AI-G08",
+      "pdfCode": "AI-G08",
+      "skillName": "MCP Prompts",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Primitives",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Centralizes standard operating procedures (e.g., incident triage or QBR prep) across all enterprise MCP hosts.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Prompts in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Prompts",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Prompts behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Prompts",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Exposing reusable, server-managed workflow prompt templates parameterized by user/domain arguments."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G08"
+    },
+    {
+      "id": "AI-G09",
+      "pdfCode": "AI-G09",
+      "skillName": "MCP Transports (stdio + Streamable HTTP)",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Networking",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G04",
+        "SDE-B08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise remote deployments require Streamable HTTP behind standard load balancers and API gateways.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Transports (stdio + Streamable HTTP) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Transports (stdio + Streamable HTTP)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Transports (stdio + Streamable HTTP) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Transports (stdio + Streamable HTTP)",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Local `stdio` transport for developer/CLI tools vs remote production `Streamable HTTP` transport (replacing legacy standalone HTTP+SSE) with"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G09"
+    },
+    {
+      "id": "AI-G10",
+      "pdfCode": "AI-G10",
+      "skillName": "MCP Authentication (OAuth 2.1 / PKCE)",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Security",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G09",
+        "SDE-B10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Static shared API keys fail enterprise InfoSec; per-user OAuth 2.1 ensures every MCP tool inherits the caller exact permissions.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Authentication (OAuth 2.1 / PKCE) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Authentication (OAuth 2.1 / PKCE)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Authentication (OAuth 2.1 / PKCE) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Authentication (OAuth 2.1 / PKCE)",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Official MCP Authorization spec: OAuth 2.1 + PKCE, Protected Resource Metadata (RFC 9728), audience-bound JWT verification, and per-user del"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G10"
+    },
+    {
+      "id": "AI-G11",
+      "pdfCode": "AI-G11",
+      "skillName": "MCP Security",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Security",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "MCP drastically expands attack surface; security-literate FDEs earn immediate CISO trust.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Security in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Security",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Security behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Security",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Defending against tool poisoning, rug-pull schema mutations, confused deputy attacks, cross-server indirect prompt injection, SSRF, and DNS "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G11"
+    },
+    {
+      "id": "AI-G12",
+      "pdfCode": "AI-G12",
+      "skillName": "MCP Integrations",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Ecosystem",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Accelerates client delivery from weeks to days by composing vetted protocol integrations.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy MCP Integrations in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of MCP Integrations",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How MCP Integrations behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "MCP Integrations",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Integrating vetted official MCP servers (Postgres, GitHub, Slack, Jira, Google Workspace, Sentry) cleanly with least-privilege credentials."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G12"
+    },
+    {
+      "id": "AI-G13",
+      "pdfCode": "AI-G13",
+      "skillName": "Custom MCP Server Development",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Implementation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G07",
+        "AI-G10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Core Readiness Competency #10 (Build + security review of custom remote Streamable HTTP MCP with OAuth 2.1).",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy Custom MCP Server Development in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Custom MCP Server Development",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Custom MCP Server Development behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "Custom MCP Server Development",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "End-to-end engineering of custom enterprise MCP servers with automated pytest suites, structured audit logging, rate limits, and MCP Inspect"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G13"
+    },
+    {
+      "id": "AI-G14",
+      "pdfCode": "AI-G14",
+      "skillName": "Connecting AI Agents to External Systems",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Integration",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G13",
+        "AI-E13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Bridges AI reasoning into actual client business systems without corrupting production records.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy Connecting AI Agents to External Systems in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Connecting AI Agents to External Systems",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Connecting AI Agents to External Systems behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Model Context Protocol (MCP) pipelines"
+        ],
+        "terminology": [
+          "Connecting AI Agents to External Systems",
+          "Model Context Protocol (MCP)",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside MCP-Powered AI Assistant",
+          "Safe enterprise integration patterns: read-before-write confirmation, idempotency, rate-limit backoff against legacy ERPs, and dry-run diff "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G14"
+    },
+    {
+      "id": "AI-G15",
+      "pdfCode": "AI-G15",
+      "skillName": "Production MCP Deployments",
+      "pillar": "ai_solutionist",
+      "domain": "Model Context Protocol (MCP)",
+      "topic": "Operations",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-G13",
+        "SDE-F04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Takes custom MCP servers from local developer tools to 99.9% SLA enterprise infrastructure.",
+        "realWorldUsage": "Core applied AI capability powering MCP-Powered AI Assistant and enterprise client engagements.",
+        "expectedOutcome": "Deploy Production MCP Deployments in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Production MCP Deployments",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Production MCP Deployments handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Production MCP Deployments",
+          "Model Context Protocol (MCP)",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Production MCP Deployments"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Production MCP Deployments reliably for MCP-Powered AI Assistant",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-G15"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-G01-1",
+      "moduleId": "AI-G01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G02-1",
+      "moduleId": "AI-G02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G03-1",
+      "moduleId": "AI-G03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G04-1",
+      "moduleId": "AI-G04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G05-1",
+      "moduleId": "AI-G05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G06-1",
+      "moduleId": "AI-G06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G07-1",
+      "moduleId": "AI-G07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G08-1",
+      "moduleId": "AI-G08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G09-1",
+      "moduleId": "AI-G09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G10-1",
+      "moduleId": "AI-G10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G10-2",
+      "moduleId": "AI-G10",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OAuth 2.0 and OpenID Connect (in plain English)",
+      "instructorOrOrg": "OktaDev",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=996OiexHze0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "OAuth 2.0 flows",
+        "PKCE",
+        "JWT access vs ID tokens",
+        "OIDC",
+        "Enterprise SSO"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard clear walkthrough of OAuth 2.0, OIDC, and PKCE used in enterprise integrations and MCP auth.",
+      "takeaways": [
+        "Implement secure OAuth 2.0/OIDC authentication and token verification"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G11-1",
+      "moduleId": "AI-G11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G11-2",
+      "moduleId": "AI-G11",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OAuth 2.0 and OpenID Connect (in plain English)",
+      "instructorOrOrg": "OktaDev",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=996OiexHze0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "OAuth 2.0 flows",
+        "PKCE",
+        "JWT access vs ID tokens",
+        "OIDC",
+        "Enterprise SSO"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard clear walkthrough of OAuth 2.0, OIDC, and PKCE used in enterprise integrations and MCP auth.",
+      "takeaways": [
+        "Implement secure OAuth 2.0/OIDC authentication and token verification"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G12-1",
+      "moduleId": "AI-G12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G13-1",
+      "moduleId": "AI-G13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G14-1",
+      "moduleId": "AI-G14",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-G15-1",
+      "moduleId": "AI-G15",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "instructorOrOrg": "Mahesh Murag (Anthropic via AI Engineer)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "MCP architecture",
+        "Hosts/Clients/Servers",
+        "Tools, Resources & Prompts",
+        "Transports",
+        "Security"
+      ],
+      "chapters": [],
+      "whyRecommended": "Official Anthropic engineer workshop covering MCP architecture, server design, and agent integration.",
+      "takeaways": [
+        "Design, secure, and connect custom MCP servers to production AI agents"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-G01-1",
+      "moduleId": "AI-G01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G01-2",
+      "moduleId": "AI-G01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G02-1",
+      "moduleId": "AI-G02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G02-2",
+      "moduleId": "AI-G02",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G03-1",
+      "moduleId": "AI-G03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G03-2",
+      "moduleId": "AI-G03",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G04-1",
+      "moduleId": "AI-G04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G04-2",
+      "moduleId": "AI-G04",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G05-1",
+      "moduleId": "AI-G05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G05-2",
+      "moduleId": "AI-G05",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G06-1",
+      "moduleId": "AI-G06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G06-2",
+      "moduleId": "AI-G06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G07-1",
+      "moduleId": "AI-G07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G07-2",
+      "moduleId": "AI-G07",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G08-1",
+      "moduleId": "AI-G08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G08-2",
+      "moduleId": "AI-G08",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G09-1",
+      "moduleId": "AI-G09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G09-2",
+      "moduleId": "AI-G09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G10-1",
+      "moduleId": "AI-G10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G10-2",
+      "moduleId": "AI-G10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OAuth 2.0 Official Specification & Guides",
+      "authorOrOrg": "OAuth.net",
+      "resourceType": "official_docs",
+      "url": "https://oauth.net/2/",
+      "relevantSections": [
+        "Authorization Code + PKCE",
+        "Client Credentials",
+        "Refresh Tokens",
+        "OAuth 2.1"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement enterprise OAuth 2.0, JWT, and OIDC authentication flows safely.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G11-1",
+      "moduleId": "AI-G11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G11-2",
+      "moduleId": "AI-G11",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OAuth 2.0 Official Specification & Guides",
+      "authorOrOrg": "OAuth.net",
+      "resourceType": "official_docs",
+      "url": "https://oauth.net/2/",
+      "relevantSections": [
+        "Authorization Code + PKCE",
+        "Client Credentials",
+        "Refresh Tokens",
+        "OAuth 2.1"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement enterprise OAuth 2.0, JWT, and OIDC authentication flows safely.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G12-1",
+      "moduleId": "AI-G12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G12-2",
+      "moduleId": "AI-G12",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G13-1",
+      "moduleId": "AI-G13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G13-2",
+      "moduleId": "AI-G13",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G14-1",
+      "moduleId": "AI-G14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G14-2",
+      "moduleId": "AI-G14",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G15-1",
+      "moduleId": "AI-G15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Model Context Protocol (MCP) Official Specification & Docs",
+      "authorOrOrg": "Model Context Protocol",
+      "resourceType": "official_docs",
+      "url": "https://modelcontextprotocol.io/",
+      "relevantSections": [
+        "Architecture",
+        "Tools, Resources & Prompts",
+        "Transports (stdio & Streamable HTTP)",
+        "Authorization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build compliant, secure MCP servers and clients connecting agents to enterprise tools.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-G15-2",
+      "moduleId": "AI-G15",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastMCP Official Documentation & GitHub",
+      "authorOrOrg": "PrefectHQ / FastMCP",
+      "resourceType": "official_docs",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "relevantSections": [
+        "Server Decorators",
+        "Auth & OAuth 2.1",
+        "Streamable HTTP Transport",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Ship production Python MCP servers rapidly with FastMCP.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIG01-L1",
+      "moduleId": "AI-G01",
+      "level": 1,
+      "title": "MCP Fundamentals Hands-On Experiment & Baseline",
+      "description": "Trace a full MCP initialization, capability negotiation, and `tools/call` JSON-RPC message exchange. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG01-L3",
+      "moduleId": "AI-G01",
+      "level": 3,
+      "title": "Evaluated Production MCP Fundamentals Pipeline",
+      "description": "Wrap MCP Fundamentals into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG02-L1",
+      "moduleId": "AI-G02",
+      "level": 1,
+      "title": "MCP Architecture Hands-On Experiment & Baseline",
+      "description": "Diagram an enterprise multi-server MCP topology showing Host, Clients, OAuth gateway, and internal CRM/DB servers. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG02-L3",
+      "moduleId": "AI-G02",
+      "level": 3,
+      "title": "Evaluated Production MCP Architecture Pipeline",
+      "description": "Wrap MCP Architecture into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG03-L1",
+      "moduleId": "AI-G03",
+      "level": 1,
+      "title": "MCP Client Hands-On Experiment & Baseline",
+      "description": "Write a Python async MCP client discovering remote tools and binding them to a LangGraph/ADK agent. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG03-L3",
+      "moduleId": "AI-G03",
+      "level": 3,
+      "title": "Evaluated Production MCP Client Pipeline",
+      "description": "Wrap MCP Client into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG04-L1",
+      "moduleId": "AI-G04",
+      "level": 1,
+      "title": "MCP Server (FastMCP) Hands-On Experiment & Baseline",
+      "description": "Build a FastMCP CRM/Postgres server exposing read-only queries and audited ticket mutations. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG04-L3",
+      "moduleId": "AI-G04",
+      "level": 3,
+      "title": "Evaluated Production MCP Server (FastMCP) Pipeline",
+      "description": "Wrap MCP Server (FastMCP) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG05-L1",
+      "moduleId": "AI-G05",
+      "level": 1,
+      "title": "MCP Host Hands-On Experiment & Baseline",
+      "description": "Configure and inspect a custom MCP server inside MCP Inspector and a web/IDE host. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG05-L3",
+      "moduleId": "AI-G05",
+      "level": 3,
+      "title": "Evaluated Production MCP Host Pipeline",
+      "description": "Wrap MCP Host into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG06-L1",
+      "moduleId": "AI-G06",
+      "level": 1,
+      "title": "MCP Resources Hands-On Experiment & Baseline",
+      "description": "Expose dynamic database schema and customer profile templates as MCP Resources. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG06-L3",
+      "moduleId": "AI-G06",
+      "level": 3,
+      "title": "Evaluated Production MCP Resources Pipeline",
+      "description": "Wrap MCP Resources into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG07-L1",
+      "moduleId": "AI-G07",
+      "level": 1,
+      "title": "MCP Tools Hands-On Experiment & Baseline",
+      "description": "Implement 5 annotated MCP tools (3 read-only, 2 audited writes) verified via MCP Inspector. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG07-L3",
+      "moduleId": "AI-G07",
+      "level": 3,
+      "title": "Evaluated Production MCP Tools Pipeline",
+      "description": "Wrap MCP Tools into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG08-L1",
+      "moduleId": "AI-G08",
+      "level": 1,
+      "title": "MCP Prompts Hands-On Experiment & Baseline",
+      "description": "Expose 2 parameterized enterprise workflow prompts (`triage_sev1`, `account_brief`) from your FastMCP server. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG08-L3",
+      "moduleId": "AI-G08",
+      "level": 3,
+      "title": "Evaluated Production MCP Prompts Pipeline",
+      "description": "Wrap MCP Prompts into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG09-L1",
+      "moduleId": "AI-G09",
+      "level": 1,
+      "title": "MCP Transports (stdio + Streamable HTTP) Hands-On Experiment & Baseline",
+      "description": "Deploy a remote FastMCP server over Streamable HTTP behind NGINX/Docker and test streaming progress events. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG09-L3",
+      "moduleId": "AI-G09",
+      "level": 3,
+      "title": "Evaluated Production MCP Transports (stdio + Streamable HTTP) Pipeline",
+      "description": "Wrap MCP Transports (stdio + Streamable HTTP) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG10-L1",
+      "moduleId": "AI-G10",
+      "level": 1,
+      "title": "MCP Authentication (OAuth 2.1 / PKCE) Hands-On Experiment & Baseline",
+      "description": "Secure a remote Streamable HTTP MCP server with OAuth 2.1/JWT audience validation and scope enforcement. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG10-L3",
+      "moduleId": "AI-G10",
+      "level": 3,
+      "title": "Evaluated Production MCP Authentication (OAuth 2.1 / PKCE) Pipeline",
+      "description": "Wrap MCP Authentication (OAuth 2.1 / PKCE) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG11-L1",
+      "moduleId": "AI-G11",
+      "level": 1,
+      "title": "MCP Security Hands-On Experiment & Baseline",
+      "description": "Run a security audit checklist against your MCP server checking Origin headers, SQL parameterization, scope checks, and tool-description sanitization. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG11-L3",
+      "moduleId": "AI-G11",
+      "level": 3,
+      "title": "Evaluated Production MCP Security Pipeline",
+      "description": "Wrap MCP Security into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG12-L1",
+      "moduleId": "AI-G12",
+      "level": 1,
+      "title": "MCP Integrations Hands-On Experiment & Baseline",
+      "description": "Connect an agent simultaneously to your custom FastMCP CRM server and a read-only Postgres MCP server. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG12-L3",
+      "moduleId": "AI-G12",
+      "level": 3,
+      "title": "Evaluated Production MCP Integrations Pipeline",
+      "description": "Wrap MCP Integrations into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG13-L1",
+      "moduleId": "AI-G13",
+      "level": 1,
+      "title": "Custom MCP Server Development Hands-On Experiment & Baseline",
+      "description": "Build, containerize, test, and inspect a custom remote FastMCP server with full audit trail. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG13-L3",
+      "moduleId": "AI-G13",
+      "level": 3,
+      "title": "Evaluated Production Custom MCP Server Development Pipeline",
+      "description": "Wrap Custom MCP Server Development into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG14-L1",
+      "moduleId": "AI-G14",
+      "level": 1,
+      "title": "Connecting AI Agents to External Systems Hands-On Experiment & Baseline",
+      "description": "Wire an agent to read an ERP order, compute an adjustment, request HITL approval, and execute an idempotent MCP update. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG14-L3",
+      "moduleId": "AI-G14",
+      "level": 3,
+      "title": "Evaluated Production Connecting AI Agents to External Systems Pipeline",
+      "description": "Wrap Connecting AI Agents to External Systems into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG15-L2",
+      "moduleId": "AI-G15",
+      "level": 2,
+      "title": "Containerized / Local Production MCP Deployments Deployment Lab",
+      "description": "Deploy your OAuth-secured FastMCP server to Docker/Cloud Run with TLS, health checks, and structured audit logs. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIG15-L4",
+      "moduleId": "AI-G15",
+      "level": 4,
+      "title": "Production Production MCP Deployments Monitoring & Rollback Drill",
+      "description": "Deploy Production MCP Deployments to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for MCP-Powered AI Assistant.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    }
+  ]
+}

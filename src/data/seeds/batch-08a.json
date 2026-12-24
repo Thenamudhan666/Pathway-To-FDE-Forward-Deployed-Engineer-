@@ -1,0 +1,3644 @@
+{
+  "batchMeta": {
+    "batchId": "08A",
+    "name": "AI Agentic Engineering Part 1",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-E01",
+      "AI-E02",
+      "AI-E03",
+      "AI-E04",
+      "AI-E05",
+      "AI-E06",
+      "AI-E07",
+      "AI-E08",
+      "AI-E09",
+      "AI-E10",
+      "AI-E11",
+      "AI-E12",
+      "AI-E13",
+      "AI-E14",
+      "AI-E15"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-E01",
+      "pdfCode": "AI-E01",
+      "skillName": "AI Agent Fundamentals",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Core Agents",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Choosing the simplest workflow that solves the problem avoids runaway latency, cost, and unpredictability.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI Agent Fundamentals in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI Agent Fundamentals",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI Agent Fundamentals behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "AI Agent Fundamentals",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Distinguishing deterministic workflows (prompt chaining, routing, parallelization) from autonomous tool-using agents in an explicit loop."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E01"
+    },
+    {
+      "id": "AI-E02",
+      "pdfCode": "AI-E02",
+      "skillName": "Agent Architecture",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Core Agents",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Clear architectural separation makes complex agents debuggable, testable, and compliant with enterprise InfoSec.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Agent Architecture in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Agent Architecture",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Agent Architecture behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Agent Architecture",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Designing bounded cognitive loops combining planner, typed state, memory store, tool registry, guardrails, and persistence layer."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E02"
+    },
+    {
+      "id": "AI-E03",
+      "pdfCode": "AI-E03",
+      "skillName": "ReAct Pattern",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Reasoning Loops",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Baseline reasoning loop powering diagnostic, search, and troubleshooting agents.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy ReAct Pattern in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of ReAct Pattern",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How ReAct Pattern behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "ReAct Pattern",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Interleaving Reasoning traces, tool Actions, and grounded Observations while preventing infinite retry loops."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E03"
+    },
+    {
+      "id": "AI-E04",
+      "pdfCode": "AI-E04",
+      "skillName": "Planning & Reasoning",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Reasoning Loops",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Separating planning from execution lowers token cost (frontier planner + fast executors) and improves auditability.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Planning & Reasoning in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Planning & Reasoning",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Planning & Reasoning behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Planning & Reasoning",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Plan-and-Execute, dynamic replanning when observations invalidate assumptions, and explicit DAG task graphs."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E04"
+    },
+    {
+      "id": "AI-E05",
+      "pdfCode": "AI-E05",
+      "skillName": "Tool Calling (Agentic Orchestration)",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Execution",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C09",
+        "AI-E01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Production agents interact with real CRMs and ticketing systems where duplicate writes cause serious client harm.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Tool Calling (Agentic Orchestration) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Tool Calling (Agentic Orchestration)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Tool Calling (Agentic Orchestration) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Tool Calling (Agentic Orchestration)",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Parallel tool execution, idempotency keys for state-mutating tools, dry-run previews, and graceful structured error recovery back to the mod"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E05"
+    },
+    {
+      "id": "AI-E06",
+      "pdfCode": "AI-E06",
+      "skillName": "Function Execution & Sandboxing",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Security & Execution",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E05",
+        "SDE-F04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Never `exec()` model-generated code on your host container — sandbox escapes are catastrophic P0 vulnerabilities.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Function Execution & Sandboxing in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Function Execution & Sandboxing",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Function Execution & Sandboxing behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Function Execution & Sandboxing",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Running LLM-generated Python/SQL safely inside ephemeral microVMs or locked-down containers (--network=none, read-only FS, CPU/RAM/timeout c"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E06"
+    },
+    {
+      "id": "AI-E07",
+      "pdfCode": "AI-E07",
+      "skillName": "Agent Memory Overview",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Memory",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents cross-user memory leakage while giving enterprise assistants genuine continuity.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Agent Memory Overview in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Agent Memory Overview",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Agent Memory Overview behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Agent Memory Overview",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Distinguishing working context, episodic conversation memory, semantic user/org facts, and procedural learned rules — with strict tenant sco"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E07"
+    },
+    {
+      "id": "AI-E08",
+      "pdfCode": "AI-E08",
+      "skillName": "Short-Term Memory",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Memory",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Keeps long multi-turn sessions fast, coherent, and within predictable token budgets.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Short-Term Memory in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Short-Term Memory",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Short-Term Memory behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Short-Term Memory",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Thread-scoped message state, sliding window trimming, rolling summarization, and tool-output compaction."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E08"
+    },
+    {
+      "id": "AI-E09",
+      "pdfCode": "AI-E09",
+      "skillName": "Long-Term Memory",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Memory",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E08",
+        "AI-D08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Personalizes repeat enterprise analyst workflows while allowing users to audit/forget stored facts.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Long-Term Memory in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Long-Term Memory",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Long-Term Memory behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Long-Term Memory",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Cross-session persistent preferences, episodic trace retrieval, conflict resolution, and user-inspectable memory controls."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E09"
+    },
+    {
+      "id": "AI-E10",
+      "pdfCode": "AI-E10",
+      "skillName": "State Management",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Orchestration",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Explicit typed state turns chaotic prompt chains into auditable, replayable software state machines.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy State Management in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of State Management",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How State Management behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "State Management",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Typed Pydantic/TypedDict state schemas, deterministic reducer functions, optimistic concurrency, and clean separation of durable vs transien"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E10"
+    },
+    {
+      "id": "AI-E11",
+      "pdfCode": "AI-E11",
+      "skillName": "Context Management",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Orchestration",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-C04",
+        "AI-E10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents sub-agent context pollution and keeps multi-agent token costs bounded.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Context Management in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Context Management",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Context Management behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Context Management",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Context isolation between sub-agents, offloading large artifacts to scratch storage by handle/URI, and passing curated briefs rather than fu"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E11"
+    },
+    {
+      "id": "AI-E12",
+      "pdfCode": "AI-E12",
+      "skillName": "Autonomous Workflows",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Orchestration",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E10",
+        "SDE-B13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Real enterprise workflows (claims, procurement, onboarding) run over hours or days, not single HTTP requests.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Autonomous Workflows in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Autonomous Workflows",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Autonomous Workflows behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Autonomous Workflows",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Long-running durable background workflows with step budgets, financial spend caps, dead-letter escalation, and deterministic resume after re"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E12"
+    },
+    {
+      "id": "AI-E13",
+      "pdfCode": "AI-E13",
+      "skillName": "Human-in-the-Loop (HITL)",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Trust & Safety",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E10",
+        "SDE-D12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprises will almost never approve fully autonomous write actions on Day 1; HITL unlocks immediate production adoption safely.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Human-in-the-Loop (HITL) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Human-in-the-Loop (HITL)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Human-in-the-Loop (HITL) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Human-in-the-Loop (HITL)",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Pause/resume `interrupt()` gates before high-impact external writes (emails, refunds, DB updates) supporting Approve, Edit-Arguments, or Rej"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E13"
+    },
+    {
+      "id": "AI-E14",
+      "pdfCode": "AI-E14",
+      "skillName": "Agent Evaluation (Trajectory & pass^k)",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Evaluation",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E05",
+        "AI-I03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "An agent that works 70% of the time in a single run fails 83% of the time across a 5-trial reliability gate (`0.7^5 = 0.17`).",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Agent Evaluation (Trajectory & pass^k) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Agent Evaluation (Trajectory & pass^k)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Agent Evaluation (Trajectory & pass^k) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Agent Evaluation (Trajectory & pass^k)",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Evaluating final outcome, tool-call trajectory accuracy, efficiency (steps/tokens), safety compliance, simulated-user dialogues, and multi-t"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E14"
+    },
+    {
+      "id": "AI-E15",
+      "pdfCode": "AI-E15",
+      "skillName": "Agent Observability (Langfuse)",
+      "pillar": "ai_solutionist",
+      "domain": "Agentic AI Engineering",
+      "topic": "Observability",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E02",
+        "SDE-F13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Makes opaque multi-step agent failures immediately inspectable during daily pilot triage.",
+        "realWorldUsage": "Core applied AI capability powering Autonomous Business Workflow Agent and enterprise client engagements.",
+        "expectedOutcome": "Deploy Agent Observability (Langfuse) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Agent Observability (Langfuse)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Agent Observability (Langfuse) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production Agentic AI Engineering pipelines"
+        ],
+        "terminology": [
+          "Agent Observability (Langfuse)",
+          "Agentic AI Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Autonomous Business Workflow Agent",
+          "Capturing hierarchical spans (trace → agent turn → retrieval → tool → LLM generation), latency, token cost, user feedback scores, and datase"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-E15"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-E01-1",
+      "moduleId": "AI-E01",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E02-1",
+      "moduleId": "AI-E02",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E03-1",
+      "moduleId": "AI-E03",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E04-1",
+      "moduleId": "AI-E04",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E05-1",
+      "moduleId": "AI-E05",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E06-1",
+      "moduleId": "AI-E06",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E07-1",
+      "moduleId": "AI-E07",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E08-1",
+      "moduleId": "AI-E08",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E09-1",
+      "moduleId": "AI-E09",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E10-1",
+      "moduleId": "AI-E10",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E11-1",
+      "moduleId": "AI-E11",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E12-1",
+      "moduleId": "AI-E12",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E13-1",
+      "moduleId": "AI-E13",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E14-1",
+      "moduleId": "AI-E14",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-E15-1",
+      "moduleId": "AI-E15",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-E01-1",
+      "moduleId": "AI-E01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E01-2",
+      "moduleId": "AI-E01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E02-1",
+      "moduleId": "AI-E02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E02-2",
+      "moduleId": "AI-E02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E03-1",
+      "moduleId": "AI-E03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E03-2",
+      "moduleId": "AI-E03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E04-1",
+      "moduleId": "AI-E04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E04-2",
+      "moduleId": "AI-E04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E05-1",
+      "moduleId": "AI-E05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E05-2",
+      "moduleId": "AI-E05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E06-1",
+      "moduleId": "AI-E06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E06-2",
+      "moduleId": "AI-E06",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E07-1",
+      "moduleId": "AI-E07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E07-2",
+      "moduleId": "AI-E07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E08-1",
+      "moduleId": "AI-E08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E08-2",
+      "moduleId": "AI-E08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E09-1",
+      "moduleId": "AI-E09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E09-2",
+      "moduleId": "AI-E09",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E10-1",
+      "moduleId": "AI-E10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E10-2",
+      "moduleId": "AI-E10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E11-1",
+      "moduleId": "AI-E11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E11-2",
+      "moduleId": "AI-E11",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E12-1",
+      "moduleId": "AI-E12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E12-2",
+      "moduleId": "AI-E12",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E13-1",
+      "moduleId": "AI-E13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E13-2",
+      "moduleId": "AI-E13",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Official Documentation",
+      "authorOrOrg": "LangChain",
+      "resourceType": "official_docs",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "relevantSections": [
+        "State Graphs",
+        "Checkpointing & Persistence",
+        "Human-in-the-Loop",
+        "Multi-Agent"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build durable, interruptible, stateful single- and multi-agent systems.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E14-1",
+      "moduleId": "AI-E14",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E14-2",
+      "moduleId": "AI-E14",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E14-3",
+      "moduleId": "AI-E14",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E15-1",
+      "moduleId": "AI-E15",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E15-2",
+      "moduleId": "AI-E15",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Arize Phoenix AI Observability & Eval Docs",
+      "authorOrOrg": "Arize AI",
+      "resourceType": "official_docs",
+      "url": "https://arize.com/docs/phoenix",
+      "relevantSections": [
+        "OpenTelemetry LLM Tracing",
+        "Evaluations",
+        "Datasets & Experiments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Trace retrieval spans, tool latencies, and eval regressions in real time.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-E15-3",
+      "moduleId": "AI-E15",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-DLAI-AGENTIC",
+      "moduleIds": [
+        "AI-D12",
+        "AI-E01",
+        "AI-E05",
+        "AI-F03"
+      ],
+      "title": "Building Agentic RAG with LlamaIndex",
+      "provider": "DeepLearning.AI",
+      "instructor": "Jerry Liu",
+      "url": "https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/",
+      "pricing": "free",
+      "estimatedHours": 1,
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "AI-D01"
+      ],
+      "offersCertificate": false,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIE01-L1",
+      "moduleId": "AI-E01",
+      "level": 1,
+      "title": "AI Agent Fundamentals Hands-On Experiment & Baseline",
+      "description": "Build a raw-Python transparent agent loop (no framework) with max_steps, budget cap, and structured tool trace. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE01-L3",
+      "moduleId": "AI-E01",
+      "level": 3,
+      "title": "Evaluated Production AI Agent Fundamentals Pipeline",
+      "description": "Wrap AI Agent Fundamentals into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE02-L1",
+      "moduleId": "AI-E02",
+      "level": 1,
+      "title": "Agent Architecture Hands-On Experiment & Baseline",
+      "description": "Author an agent C4 component diagram showing state store, tool boundary, guardrail hooks, and HITL interrupts. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE02-L3",
+      "moduleId": "AI-E02",
+      "level": 3,
+      "title": "Evaluated Production Agent Architecture Pipeline",
+      "description": "Wrap Agent Architecture into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE03-L1",
+      "moduleId": "AI-E03",
+      "level": 1,
+      "title": "ReAct Pattern Hands-On Experiment & Baseline",
+      "description": "Implement a bounded ReAct loop with loop-detection breaker and per-step trace logging. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE03-L3",
+      "moduleId": "AI-E03",
+      "level": 3,
+      "title": "Evaluated Production ReAct Pattern Pipeline",
+      "description": "Wrap ReAct Pattern into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE04-L1",
+      "moduleId": "AI-E04",
+      "level": 1,
+      "title": "Planning & Reasoning Hands-On Experiment & Baseline",
+      "description": "Implement a Plan-and-Execute research agent that revises its plan when a sub-query returns empty. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE04-L3",
+      "moduleId": "AI-E04",
+      "level": 3,
+      "title": "Evaluated Production Planning & Reasoning Pipeline",
+      "description": "Wrap Planning & Reasoning into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE05-L1",
+      "moduleId": "AI-E05",
+      "level": 1,
+      "title": "Tool Calling (Agentic Orchestration) Hands-On Experiment & Baseline",
+      "description": "Add idempotency keys + read/write policy tiers to an agent tool executor. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE05-L3",
+      "moduleId": "AI-E05",
+      "level": 3,
+      "title": "Evaluated Production Tool Calling (Agentic Orchestration) Pipeline",
+      "description": "Wrap Tool Calling (Agentic Orchestration) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE06-L1",
+      "moduleId": "AI-E06",
+      "level": 1,
+      "title": "Function Execution & Sandboxing Hands-On Experiment & Baseline",
+      "description": "Build an ephemeral `--network=none` Python sandbox runner with 10s CPU/256MB memory cap for an Agentic Data Analyst. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE06-L3",
+      "moduleId": "AI-E06",
+      "level": 3,
+      "title": "Evaluated Production Function Execution & Sandboxing Pipeline",
+      "description": "Wrap Function Execution & Sandboxing into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE07-L1",
+      "moduleId": "AI-E07",
+      "level": 1,
+      "title": "Agent Memory Overview Hands-On Experiment & Baseline",
+      "description": "Design a tenant-scoped memory taxonomy specifying TTL, provenance, and deletion rights (GDPR/DPDP). Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE07-L3",
+      "moduleId": "AI-E07",
+      "level": 3,
+      "title": "Evaluated Production Agent Memory Overview Pipeline",
+      "description": "Wrap Agent Memory Overview into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE08-L1",
+      "moduleId": "AI-E08",
+      "level": 1,
+      "title": "Short-Term Memory Hands-On Experiment & Baseline",
+      "description": "Implement rolling summary + stale tool-payload compaction keeping thread context under 8k tokens. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE08-L3",
+      "moduleId": "AI-E08",
+      "level": 3,
+      "title": "Evaluated Production Short-Term Memory Pipeline",
+      "description": "Wrap Short-Term Memory into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE09-L1",
+      "moduleId": "AI-E09",
+      "level": 1,
+      "title": "Long-Term Memory Hands-On Experiment & Baseline",
+      "description": "Implement Postgres-backed per-user semantic memory with upsert conflict resolution and forget-me endpoint. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE09-L3",
+      "moduleId": "AI-E09",
+      "level": 3,
+      "title": "Evaluated Production Long-Term Memory Pipeline",
+      "description": "Wrap Long-Term Memory into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE10-L1",
+      "moduleId": "AI-E10",
+      "level": 1,
+      "title": "State Management Hands-On Experiment & Baseline",
+      "description": "Define a typed LangGraph state schema with message + artifact reducers and unit-test every state transition. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE10-L3",
+      "moduleId": "AI-E10",
+      "level": 3,
+      "title": "Evaluated Production State Management Pipeline",
+      "description": "Wrap State Management into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE11-L1",
+      "moduleId": "AI-E11",
+      "level": 1,
+      "title": "Context Management Hands-On Experiment & Baseline",
+      "description": "Store large tool outputs in artifact storage and pass compact 200-token structured summaries + URI handles to the LLM. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE11-L3",
+      "moduleId": "AI-E11",
+      "level": 3,
+      "title": "Evaluated Production Context Management Pipeline",
+      "description": "Wrap Context Management into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE12-L1",
+      "moduleId": "AI-E12",
+      "level": 1,
+      "title": "Autonomous Workflows Hands-On Experiment & Baseline",
+      "description": "Run a multi-step workflow surviving a forced worker process kill and resuming cleanly from Postgres checkpoint. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE12-L3",
+      "moduleId": "AI-E12",
+      "level": 3,
+      "title": "Evaluated Production Autonomous Workflows Pipeline",
+      "description": "Wrap Autonomous Workflows into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE13-L1",
+      "moduleId": "AI-E13",
+      "level": 1,
+      "title": "Human-in-the-Loop (HITL) Hands-On Experiment & Baseline",
+      "description": "Build a LangGraph `interrupt()` approval workflow with a React Approve/Edit/Reject queue backed by PostgresSaver. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE13-L3",
+      "moduleId": "AI-E13",
+      "level": 3,
+      "title": "Evaluated Production Human-in-the-Loop (HITL) Pipeline",
+      "description": "Wrap Human-in-the-Loop (HITL) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE14-L1",
+      "moduleId": "AI-E14",
+      "level": 1,
+      "title": "Agent Evaluation (Trajectory & pass^k) Hands-On Experiment & Baseline",
+      "description": "Build a trajectory + simulated-user eval suite measuring `pass^3` across 20 support scenarios. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE14-L3",
+      "moduleId": "AI-E14",
+      "level": 3,
+      "title": "Evaluated Production Agent Evaluation (Trajectory & pass^k) Pipeline",
+      "description": "Wrap Agent Evaluation (Trajectory & pass^k) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE15-L1",
+      "moduleId": "AI-E15",
+      "level": 1,
+      "title": "Agent Observability (Langfuse) Hands-On Experiment & Baseline",
+      "description": "Instrument a multi-step agent with Langfuse traces, session IDs, user scores, and automated online evaluator hooks. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIE15-L3",
+      "moduleId": "AI-E15",
+      "level": 3,
+      "title": "Evaluated Production Agent Observability (Langfuse) Pipeline",
+      "description": "Wrap Agent Observability (Langfuse) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Autonomous Business Workflow Agent.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

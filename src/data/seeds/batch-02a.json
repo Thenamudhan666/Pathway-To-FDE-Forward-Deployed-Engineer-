@@ -1,0 +1,3236 @@
+{
+  "batchMeta": {
+    "batchId": "02A",
+    "name": "SDE Core Foundations",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "SDE-A01",
+      "SDE-F01",
+      "SDE-F06",
+      "SDE-F07",
+      "SDE-A12",
+      "SDE-A09",
+      "SDE-A04"
+    ]
+  },
+  "modules": [
+    {
+      "id": "SDE-A01",
+      "pdfCode": "SDE-A01",
+      "skillName": "Python (Beginner to Advanced)",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Core Languages",
+      "priority": "Must Learn",
+      "category": "coding_major",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Python is the undisputed primary language for FDE backends, data pipelines, ML, LLM orchestration, and MCP servers.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Scalable REST API Platform.",
+        "expectedOutcome": "Operate Python (Beginner to Advanced) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Python (Beginner to Advanced)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Python (Beginner to Advanced)",
+          "How Python (Beginner to Advanced) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Python (Beginner to Advanced)",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Scalable REST API Platform",
+          "Idiomatic modern Python 3.11+ covering type hints, Pydantic models, generators, decorators, descriptors, dataclasses, packaging with uv, lin"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 20,
+        "requiredProblemsByDifficulty": {
+          "easy": 8,
+          "medium": 8,
+          "hard": 4
+        },
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A01"
+    },
+    {
+      "id": "SDE-F01",
+      "pdfCode": "SDE-F01",
+      "skillName": "Git & GitHub",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Source Control",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Non-negotiable daily hygiene when collaborating inside client repositories with strict compliance audit trails.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Git & GitHub in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Git & GitHub",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Git & GitHub handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Git & GitHub",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Git & GitHub"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Git & GitHub reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F01"
+    },
+    {
+      "id": "SDE-F06",
+      "pdfCode": "SDE-F06",
+      "skillName": "Linux",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Operating Systems",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Every cloud VM, container, and Kubernetes node runs Linux; fluent CLI diagnostics cut incident triage time in half.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Linux in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Linux",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Linux handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Linux",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Linux"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Linux reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F06"
+    },
+    {
+      "id": "SDE-F07",
+      "pdfCode": "SDE-F07",
+      "skillName": "Shell Scripting",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Operating Systems",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Automates repetitive deployment checks and client handoff scripts safely.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Shell Scripting in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Shell Scripting",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Shell Scripting",
+          "How Shell Scripting integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Shell Scripting",
+          "Production Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Cloud-Native Application",
+          "Writing defensive Bash/POSIX scripts for CI glue, container entrypoints, DB backups, and repeatable ops runbooks."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F07"
+    },
+    {
+      "id": "SDE-A12",
+      "pdfCode": "SDE-A12",
+      "skillName": "Clean Code",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Craftsmanship",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Client engineering teams inherit FDE code after handoff; clean, maintainable code builds instant technical credibility and lowers handoff friction.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate Clean Code in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Clean Code",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Clean Code",
+          "How Clean Code integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Clean Code",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Writing readable, modular, self-documenting code enforced via pre-commit hooks, ruff/eslint, strict typing, and disciplined pull request hyg"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A12"
+    },
+    {
+      "id": "SDE-A09",
+      "pdfCode": "SDE-A09",
+      "skillName": "Exception Handling",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Reliability",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "External LLM APIs and client enterprise endpoints fail unpredictably; graceful, loud, non-leaking error handling keeps demos and production alive.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Scalable REST API Platform.",
+        "expectedOutcome": "Operate Exception Handling in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Exception Handling",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Exception Handling",
+          "How Exception Handling integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Exception Handling",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Scalable REST API Platform",
+          "Designing typed domain errors, failing loudly with actionable diagnostics, transient retry policies (exponential backoff + jitter), and safe"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A09"
+    },
+    {
+      "id": "SDE-A04",
+      "pdfCode": "SDE-A04",
+      "skillName": "Object-Oriented Programming (OOP)",
+      "pillar": "sde",
+      "domain": "Programming Foundations",
+      "topic": "Paradigms",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Clean abstractions allow FDEs to swap LLM providers, vector stores, and client connectors without rewriting core business logic.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate Object-Oriented Programming (OOP) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Object-Oriented Programming (OOP)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Object-Oriented Programming (OOP)",
+          "How Object-Oriented Programming (OOP) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Object-Oriented Programming (OOP)",
+          "Programming Foundations",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Multi-Tenant Production SaaS App",
+          "Designing cohesive domain objects using encapsulation, abstraction, interfaces/Protocols, and composition over deep inheritance trees."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-A04"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-SDE-A01-1",
+      "moduleId": "SDE-A01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Harvard CS50's Introduction to Programming with Python – Full University Course",
+      "instructorOrOrg": "Dr. David J. Malan (Harvard CS50 via freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Functions",
+        "Conditionals",
+        "Loops",
+        "Exceptions",
+        "Libraries",
+        "Unit tests",
+        "File I/O",
+        "OOP"
+      ],
+      "chapters": [],
+      "whyRecommended": "Rigorous university-grade foundation covering reading, writing, testing, and debugging Python.",
+      "takeaways": [
+        "Write idiomatic Python programs",
+        "Debug systematically and write unit tests"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A01-2",
+      "moduleId": "SDE-A01",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Corey Schafer — Python Tutorials (Channel Playlists)",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@coreyms/playlists",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Python setup",
+        "Strings",
+        "Decorators",
+        "Iterators",
+        "Virtual environments"
+      ],
+      "chapters": [],
+      "whyRecommended": "Focused, topic-by-topic walkthroughs ideal for filling specific gaps without rewatching a full course.",
+      "takeaways": [
+        "Apply targeted Python idioms on demand"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F01-1",
+      "moduleId": "SDE-F01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Git and GitHub for Beginners - Crash Course",
+      "instructorOrOrg": "Gwen Faraday (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Version control basics",
+        "Branching",
+        "Merging",
+        "GitHub workflow",
+        "Undo/reset"
+      ],
+      "chapters": [
+        {
+          "label": "Introduction",
+          "timestamp": "0:00"
+        },
+        {
+          "label": "What is git?",
+          "timestamp": "1:10"
+        },
+        {
+          "label": "What is version control?",
+          "timestamp": "1:30"
+        }
+      ],
+      "whyRecommended": "Clear, fast end-to-end walkthrough of daily Git and GitHub workflows.",
+      "takeaways": [
+        "Initialize, branch, commit, push, and merge cleanly"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F06-1",
+      "moduleId": "SDE-F06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Introduction to Linux & Terminal Commands - Full Course for Beginners",
+      "instructorOrOrg": "Kunal Kushwaha",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=iwolPf6kN-k",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Terminal emulator",
+        "Shell basics",
+        "Filesystem commands",
+        "Environment variables",
+        "PATH",
+        "Bash files"
+      ],
+      "chapters": [
+        {
+          "label": "Intro",
+          "timestamp": "0:00"
+        },
+        {
+          "label": "Terminal Emulator",
+          "timestamp": "3:57"
+        },
+        {
+          "label": "What is Shell",
+          "timestamp": "6:24"
+        },
+        {
+          "label": "Environment variables",
+          "timestamp": "14:45"
+        },
+        {
+          "label": "Path Environment variable",
+          "timestamp": "17:37"
+        },
+        {
+          "label": "Bash files",
+          "timestamp": "19:41"
+        }
+      ],
+      "whyRecommended": "Developer- and DevOps-focused walkthrough tailored to practical terminal usage.",
+      "takeaways": [
+        "Navigate filesystems and configure PATH and shell startup files"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F06-2",
+      "moduleId": "SDE-F06",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Linux Operating System - Crash Course for Beginners",
+      "instructorOrOrg": "KeepItTechie (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ROjZy1WbCIA",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Linux OS overview",
+        "Core CLI basics",
+        "UNIX model"
+      ],
+      "chapters": [],
+      "whyRecommended": "Accessible alternative if you want a broader OS-level introduction.",
+      "takeaways": [
+        "Understand how the Linux OS environment is organized"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F07-1",
+      "moduleId": "SDE-F07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Bash Scripting Tutorial for Beginners",
+      "instructorOrOrg": "Herbertech (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=tK9Oc6AEnR4",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Bash syntax",
+        "Variables",
+        "Conditionals",
+        "Loops",
+        "Automation basics"
+      ],
+      "chapters": [],
+      "whyRecommended": "Concise, hands-on crash course covering practical task automation in Bash.",
+      "takeaways": [
+        "Write and execute reusable Bash automation scripts"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F07-2",
+      "moduleId": "SDE-F07",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Welcome to Bash for Beginners [1 of 20]",
+      "instructorOrOrg": "Microsoft Developer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=nrfwcbYJZfc",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Terminal vs shell",
+        "Bite-sized Bash scripting series"
+      ],
+      "chapters": [],
+      "whyRecommended": "Short, structured official vendor series with a companion repo.",
+      "takeaways": [
+        "Follow incremental scripting lessons one concept at a time"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A12-1",
+      "moduleId": "SDE-A12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "5 Tips for Writing Clean Python Code",
+      "instructorOrOrg": "ArjanCodes",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=vhdUyGs_f6c",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Meaningful names",
+        "Comments",
+        "Single responsibility",
+        "Error handling as logic",
+        "Formatting"
+      ],
+      "chapters": [
+        {
+          "label": "Intro",
+          "timestamp": "0:00"
+        },
+        {
+          "label": "Example",
+          "timestamp": "0:30"
+        },
+        {
+          "label": "#1 Meaningful Names",
+          "timestamp": "3:57"
+        },
+        {
+          "label": "#2 Comment Wisely",
+          "timestamp": "6:48"
+        },
+        {
+          "label": "#3 Functions/Modules Should Be Responsible For One Thing",
+          "timestamp": "8:38"
+        },
+        {
+          "label": "#4 Error Handling as Logic",
+          "timestamp": "13:49"
+        },
+        {
+          "label": "BONUS: Formatting",
+          "timestamp": "15:54"
+        },
+        {
+          "label": "#5 Become a domain expert without becoming a domain expert",
+          "timestamp": "16:29"
+        },
+        {
+          "label": "Final thoughts",
+          "timestamp": "25:02"
+        }
+      ],
+      "whyRecommended": "Python-specific refactoring walkthrough demonstrating concrete before/after code.",
+      "takeaways": [
+        "Spot common code smells and refactor toward cohesive domain code"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A09-1",
+      "moduleId": "SDE-A09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python Tutorial: Using Try/Except Blocks for Error Handling",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=NIWwJbo-9_8",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "try/except",
+        "Specific exceptions",
+        "else clause",
+        "finally clause",
+        "Raising exceptions"
+      ],
+      "chapters": [],
+      "whyRecommended": "Crystal-clear explanation of Python's exact try/except/else/finally control flow.",
+      "takeaways": [
+        "Distinguish when else vs finally executes and avoid broad catches"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A04-1",
+      "moduleId": "SDE-A04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python OOP Tutorial 1: Classes and Instances",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZDa-Z5JzLYM",
+      "durationText": "15:24",
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Classes",
+        "Instances",
+        "__init__",
+        "self",
+        "Methods"
+      ],
+      "chapters": [],
+      "whyRecommended": "Industry-standard starting point for the 6-part Python OOP series.",
+      "takeaways": [
+        "Model objects cleanly with attributes, __init__, and instance methods"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-A04-2",
+      "moduleId": "SDE-A04",
+      "stage": "intermediate_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Python OOP Tutorial 5: Special (Magic/Dunder) Methods",
+      "instructorOrOrg": "Corey Schafer",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3ohzBxoFHAY",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "__repr__",
+        "__str__",
+        "__add__",
+        "__len__",
+        "Operator overloading"
+      ],
+      "chapters": [],
+      "whyRecommended": "Shows how custom classes plug cleanly into Python's built-in functions and debugging output.",
+      "takeaways": [
+        "Implement unambiguous __repr__ and readable __str__ on every domain class"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-SDE-A01-1",
+      "moduleId": "SDE-A01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "CS50P Week 0: Functions, Variables (Notes & Problem Set)",
+      "authorOrOrg": "Harvard CS50",
+      "resourceType": "university_notes",
+      "url": "https://cs50.harvard.edu/python/weeks/0/",
+      "relevantSections": [
+        "Functions, Arguments, Side Effects",
+        "Bugs and Debugging",
+        "Return Values"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Understand CS50P's structured note + problem-set loop across Weeks 0–9.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A01-2",
+      "moduleId": "SDE-A01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pytest Official Documentation",
+      "authorOrOrg": "pytest-dev",
+      "resourceType": "official_docs",
+      "url": "https://docs.pytest.org/en/stable/",
+      "relevantSections": [
+        "Get Started",
+        "Writing assertions",
+        "pytest.raises",
+        "Fixtures"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write and run repeatable unit and integration tests for every Python service.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A01-3",
+      "moduleId": "SDE-A01",
+      "stage": "revision",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Exercism Python Track Documentation",
+      "authorOrOrg": "Exercism",
+      "resourceType": "guide",
+      "url": "https://exercism.org/docs/tracks/python",
+      "relevantSections": [
+        "Tools",
+        "Tests",
+        "Idiomatic Python exercises"
+      ],
+      "priority": "recommended",
+      "pricing": "free",
+      "expectedOutcome": "Use test-driven Python exercises for deliberate practice.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F01-1",
+      "moduleId": "SDE-F01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Version Control and Git — MIT Missing Semester",
+      "authorOrOrg": "MIT CSAIL",
+      "resourceType": "university_notes",
+      "url": "https://missing.csail.mit.edu/2020/version-control/",
+      "relevantSections": [
+        "Git data model",
+        "Branching & merging",
+        "Exercises"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Grasp Git's underlying DAG object model so commands make intuitive sense.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F01-2",
+      "moduleId": "SDE-F01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Pro Git Book (2nd Edition)",
+      "authorOrOrg": "Scott Chacon & Ben Straub (git-scm)",
+      "resourceType": "book",
+      "url": "https://git-scm.com/book/en/v2",
+      "relevantSections": [
+        "Ch. 2 Git Basics",
+        "Ch. 3 Git Branching",
+        "Ch. 7.7 Reset Demystified"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Master branching, rebasing, and safe reset/revert operations.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F01-3",
+      "moduleId": "SDE-F01",
+      "stage": "revision",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "GitHub Skills Interactive Courses",
+      "authorOrOrg": "GitHub",
+      "resourceType": "guide",
+      "url": "https://skills.github.com/",
+      "relevantSections": [
+        "Pull Requests",
+        "Merge Conflicts",
+        "GitHub Actions"
+      ],
+      "priority": "recommended",
+      "pricing": "free",
+      "expectedOutcome": "Practice PRs, reviews, and merges inside real GitHub repositories.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F06-1",
+      "moduleId": "SDE-F06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Course Overview + The Shell — MIT Missing Semester",
+      "authorOrOrg": "MIT CSAIL",
+      "resourceType": "university_notes",
+      "url": "https://missing.csail.mit.edu/2020/course-shell/",
+      "relevantSections": [
+        "Navigating in the shell",
+        "Pipes & streams",
+        "Shell scripting",
+        "Exercises"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Compose Linux shell commands, pipes, and Bash scripts cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F06-2",
+      "moduleId": "SDE-F06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OverTheWire: Bandit Wargame",
+      "authorOrOrg": "OverTheWire",
+      "resourceType": "guide",
+      "url": "https://overthewire.org/wargames/bandit/",
+      "relevantSections": [
+        "Levels 0 through 15 (SSH, man pages, grep, find, permissions, pipes)"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build real muscle memory debugging Linux over SSH using man pages.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F07-1",
+      "moduleId": "SDE-F07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Course Overview + The Shell — MIT Missing Semester",
+      "authorOrOrg": "MIT CSAIL",
+      "resourceType": "university_notes",
+      "url": "https://missing.csail.mit.edu/2020/course-shell/",
+      "relevantSections": [
+        "Navigating in the shell",
+        "Pipes & streams",
+        "Shell scripting",
+        "Exercises"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Compose Linux shell commands, pipes, and Bash scripts cleanly.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A12-1",
+      "moduleId": "SDE-A12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "PEP 8 – Style Guide for Python Code",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://peps.python.org/pep-0008/",
+      "relevantSections": [
+        "Naming Conventions",
+        "Code Lay-out",
+        "Comments",
+        "Programming Recommendations"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write Python that matches universal community conventions.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A12-2",
+      "moduleId": "SDE-A12",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Ruff Documentation (Python Linter & Formatter)",
+      "authorOrOrg": "Astral",
+      "resourceType": "official_docs",
+      "url": "https://docs.astral.sh/ruff/",
+      "relevantSections": [
+        "Installation",
+        "ruff check",
+        "ruff format",
+        "pyproject.toml config"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Enforce clean code automatically in CI instead of arguing style in PRs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A09-1",
+      "moduleId": "SDE-A09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "8. Errors and Exceptions — Python 3 Official Tutorial",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "relevantSections": [
+        "8.1 Syntax Errors",
+        "8.2 Exceptions",
+        "Handling Exceptions",
+        "Exception Chaining"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Understand built-in exceptions, tracebacks, chaining, and custom domain errors.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-A04-1",
+      "moduleId": "SDE-A04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "9. Classes — Python 3 Official Tutorial",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "relevantSections": [
+        "9.1 Names and Objects",
+        "9.2 Scopes & Namespaces",
+        "9.3.5 Class vs Instance Variables"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Master Python's object model, aliasing, inheritance, and iterator/generator hooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-CS50P",
+      "moduleIds": [
+        "SDE-A01",
+        "SDE-A09",
+        "SDE-A04"
+      ],
+      "title": "CS50's Introduction to Programming with Python (CS50P)",
+      "provider": "Harvard OpenCourseWare",
+      "instructor": "Dr. David J. Malan",
+      "url": "https://cs50.harvard.edu/python/",
+      "pricing": "freemium",
+      "estimatedHours": null,
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "offersCertificate": true,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [
+    {
+      "id": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "title": "Python Fundamentals to Production (20)",
+      "track": "python",
+      "targetCount": 20,
+      "distribution": {
+        "easy": 8,
+        "medium": 8,
+        "hard": 4
+      }
+    },
+    {
+      "id": "PS-F07",
+      "moduleId": "SDE-F07",
+      "title": "Shell Scripting Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A12",
+      "moduleId": "SDE-A12",
+      "title": "Clean Code Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A09",
+      "moduleId": "SDE-A09",
+      "title": "Exception Handling Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-A04",
+      "moduleId": "SDE-A04",
+      "title": "Object-Oriented Programming (OOP) Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "PY-01",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 1,
+      "title": "Say \"Hello, World!\" With Python",
+      "summary": "Print the exact greeting string to standard output to verify your Python runtime and submission loop.",
+      "source": "hackerrank",
+      "url": "https://www.hackerrank.com/challenges/py-hello-world/problem",
+      "difficulty": "easy",
+      "conceptsTested": [
+        "stdout",
+        "strings",
+        "print"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 5,
+      "hints": [
+        "Match exact capitalization and punctuation."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Use print(\"Hello, World!\") directly without trailing whitespace.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "PY-02",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 2,
+      "title": "HTTP Status Tier Classifier",
+      "summary": "Classify an integer HTTP status code into Informational, Success, Redirect, Client Error, Server Error, or Invalid with type hints.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "conditionals",
+        "ranges",
+        "type hints"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 8,
+      "hints": [
+        "Use chained comparisons like 200 <= code < 300."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate bounds (100..599), then map code // 100 via a lookup dict or match/if chain.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-03",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 3,
+      "title": "Normalize Client Phone & Email Records",
+      "summary": "Strip whitespace, lowercase emails, remove non-digits from phone numbers, and return a clean typed dict.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "strings",
+        "strip/lower",
+        "comprehension"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Use \"\".join(ch for ch in raw if ch.isdigit()) for digits."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Normalize email with strip().lower() and extract digits with str.isdigit() before formatting.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-04",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 4,
+      "title": "Token Cost Calculator",
+      "summary": "Compute exact USD cost from prompt_tokens, completion_tokens, and per-1M pricing using Decimal for financial accuracy.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "arithmetic",
+        "Decimal",
+        "functions"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Avoid binary float rounding errors with decimal.Decimal."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Convert rates from strings into Decimal, divide token counts by Decimal(\"1000000\"), and quantize to 6 decimals.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-05",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 5,
+      "title": "Deduplicate Preserving Insertion Order",
+      "summary": "Given a list of event IDs containing duplicates, return unique IDs in their exact first-seen order.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "sets",
+        "lists",
+        "dict.fromkeys"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 8,
+      "hints": [
+        "Python 3.7+ dicts guarantee insertion order."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Use list(dict.fromkeys(items)) or track a seen set while appending unseen elements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-06",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 6,
+      "title": "Second Highest Unique Latency",
+      "summary": "Given a list of API latency measurements (with duplicates), return the second highest distinct latency or None if fewer than 2 unique values.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "sets",
+        "sorting",
+        "edge cases"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Track first and second max in one pass or deduplicate with set()."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Maintain top1 and top2 while skipping duplicates for O(n) time and O(1) auxiliary space.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-07",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 7,
+      "title": "Filter & Format Active Tenant Records",
+      "summary": "Use a list comprehension to filter active tenants with non-empty domains and format summary strings.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "list comprehensions",
+        "dicts",
+        "f-strings"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "Use .get() safely for optional keys."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Filter with [f\"{t['id']}:{t['domain']}\" for t in tenants if t.get(\"active\") and t.get(\"domain\")].",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-08",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 8,
+      "title": "Invert a Lookup Dictionary Safely",
+      "summary": "Invert a dict mapping user_id -> role into role -> list[user_id] without losing collisions.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "dictionaries",
+        "defaultdict",
+        "grouping"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 10,
+      "hints": [
+        "collections.defaultdict(list) avoids key existence checks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Iterate key, value in mapping.items() and append key into grouped[value] using defaultdict(list).",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-09",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 9,
+      "title": "Nested Lists",
+      "summary": "Given student names and grades, find and print alphabetically all students with the second lowest grade.",
+      "source": "hackerrank",
+      "url": "https://www.hackerrank.com/challenges/nested-list/problem",
+      "difficulty": "medium",
+      "conceptsTested": [
+        "nested lists",
+        "sets",
+        "sorting"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Extract sorted(set(score for _, score in records))[1]."
+      ],
+      "expectedTimeComplexity": "O(n log n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Compute unique sorted scores, pick index 1, filter matching names, and sort alphabetically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "PY-10",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 10,
+      "title": "Word Order",
+      "summary": "Count distinct words and output each word frequency in order of first appearance.",
+      "source": "hackerrank",
+      "url": "https://www.hackerrank.com/challenges/word-order/problem",
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Counter",
+        "OrderedDict",
+        "hashing"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "collections.Counter preserves insertion order in Python 3.7+."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(u)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Accumulate counts in collections.Counter(words), print len(counts) then counts.values().",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "PY-11",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 11,
+      "title": "Flatten Arbitrary Nested JSON Payloads",
+      "summary": "Recursively flatten nested dicts/lists into dot-notation keys (e.g., \"user.address.city\") safely handling empty containers.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "recursion",
+        "isinstance",
+        "dicts"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Pass a prefix path down recursive calls."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(d)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Recurse on dict items and enumerate list elements, emitting leaf key-value pairs into an output dict.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-12",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 12,
+      "title": "Merge Overlapping Time Windows",
+      "summary": "Given unsorted (start, end) maintenance intervals, merge all overlapping or adjacent windows.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "sorting",
+        "intervals",
+        "tuples"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Sort intervals by start time first."
+      ],
+      "expectedTimeComplexity": "O(n log n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Sort by start; compare current start against merged[-1][1] and extend end with max().",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-13",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 13,
+      "title": "Sliding Window Text Chunker With Overlap",
+      "summary": "Split a document string into token-approximate chunks of size N with overlap K without splitting words mid-token.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "slicing",
+        "generators",
+        "RAG chunking"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 20,
+      "hints": [
+        "Validate overlap < chunk_size to prevent infinite loops."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Split on whitespace, step by chunk_size - overlap, and yield joined slices lazily.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-14",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 14,
+      "title": "Execution Timer Decorator With Metadata Preservation",
+      "summary": "Write a decorator @timed that measures perf_counter duration, logs function name + ms, and preserves __name__ and __doc__.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "decorators",
+        "functools.wraps",
+        "perf_counter"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Always decorate the inner wrapper with @functools.wraps(fn)."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Capture time.perf_counter() before/after calling fn(*args, **kwargs) inside a @wraps(fn) wrapper.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-15",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 15,
+      "title": "Streaming Log File Filter Generator",
+      "summary": "Process a multi-gigabyte log file lazily with a generator yielding parsed ERROR entries without loading the file into RAM.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "generators",
+        "context managers",
+        "file I/O"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 18,
+      "hints": [
+        "Iterate line by line inside with open(path) as f:."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Use yield inside a with open() block so memory stays O(1) regardless of file size.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-16",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 16,
+      "title": "Multi-Key Sort of Support Tickets",
+      "summary": "Sort tickets by severity (critical > high > medium > low), then oldest created_at first, then numeric ticket_id.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "key functions",
+        "tuples",
+        "stable sort"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Map severity strings to rank ints {critical: 0, high: 1, ...}."
+      ],
+      "expectedTimeComplexity": "O(n log n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Pass key=lambda t: (RANK[t.severity], t.created_at, t.id) to sorted().",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-17",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 17,
+      "title": "Deep Merge Two Config Dictionaries Immutably",
+      "summary": "Recursively merge an override config onto defaults without mutating either input dictionary.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "immutability",
+        "recursion",
+        "deepcopy"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Create new dicts at every merged branch rather than calling .update() on base."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Deep-copy non-dict values and recursively merge keys where both base[k] and override[k] are dicts.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-18",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 18,
+      "title": "TTL Memoization Decorator With Max Size",
+      "summary": "Build @ttl_cache(seconds=60, maxsize=128) caching function results with monotonic expiration and LRU eviction.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "closures",
+        "OrderedDict",
+        "monotonic time"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Use time.monotonic() (never wall clock) and OrderedDict.move_to_end()."
+      ],
+      "expectedTimeComplexity": "O(1)",
+      "expectedSpaceComplexity": "O(maxsize)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Store (expiry, value) in OrderedDict; evict expired or LRU entry when exceeding maxsize.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-19",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 19,
+      "title": "Topological Dependency Resolver With Cycle Detection",
+      "summary": "Given a dict of task -> prerequisite tasks, return a valid execution order or raise a custom CycleError listing the cycle.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "graphs",
+        "Kahn algorithm",
+        "exceptions"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 30,
+      "hints": [
+        "Track in-degrees with collections.deque or 3-color DFS (unvisited, visiting, visited)."
+      ],
+      "expectedTimeComplexity": "O(V + E)",
+      "expectedSpaceComplexity": "O(V + E)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Run Kahn topological sort; if output length < node count, trace back the remaining cycle nodes.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "PY-20",
+      "problemSetId": "PS-PY-01",
+      "moduleId": "SDE-A01",
+      "orderIndex": 20,
+      "title": "CSV-to-JSON Batch ETL With Validation & Dead-Letter Queue",
+      "summary": "Stream a messy CSV, validate rows with dataclasses/Pydantic, write valid JSONL, and route malformed rows with error reasons to a dead-letter file.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "csv",
+        "json",
+        "validation",
+        "error isolation"
+      ],
+      "skillsRequired": [
+        "SDE-A01"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Isolate per-row ValidationError so one bad row never aborts the whole batch."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(1)",
+      "requireComplexityExplanation": true,
+      "solutionExplanation": "Stream csv.DictReader, validate each row inside try/except, write valid JSONL and structured DLQ records.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE exercise; no external URL."
+      }
+    },
+    {
+      "id": "F07-P1",
+      "problemSetId": "PS-F07",
+      "moduleId": "SDE-F07",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Shell Scripting",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Shell Scripting.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Shell Scripting",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F07"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Shell Scripting operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F07-P2",
+      "problemSetId": "PS-F07",
+      "moduleId": "SDE-F07",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Shell Scripting",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Shell Scripting.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Shell Scripting",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F07"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F07-P3",
+      "problemSetId": "PS-F07",
+      "moduleId": "SDE-F07",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Shell Scripting",
+      "summary": "Write a defensive entrypoint & smoke-test script using set -euo pipefail, curl, and jq.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Shell Scripting",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F07"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F07-P4",
+      "problemSetId": "PS-F07",
+      "moduleId": "SDE-F07",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Shell Scripting",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Shell Scripting code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Shell Scripting",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F07"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F07-P5",
+      "problemSetId": "PS-F07",
+      "moduleId": "SDE-F07",
+      "orderIndex": 5,
+      "title": "Production-Hardened Shell Scripting Component",
+      "summary": "Combine Shell Scripting with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Shell Scripting",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F07"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A12-P1",
+      "problemSetId": "PS-A12",
+      "moduleId": "SDE-A12",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Clean Code",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Clean Code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Clean Code",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A12"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Clean Code operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A12-P2",
+      "problemSetId": "PS-A12",
+      "moduleId": "SDE-A12",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Clean Code",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Clean Code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Clean Code",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A12"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A12-P3",
+      "problemSetId": "PS-A12",
+      "moduleId": "SDE-A12",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Clean Code",
+      "summary": "Refactor a 400-line monolithic script into cohesive typed modules with ruff/mypy CI gates and clear docstrings.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Clean Code",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A12"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A12-P4",
+      "problemSetId": "PS-A12",
+      "moduleId": "SDE-A12",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Clean Code",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Clean Code code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Clean Code",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A12"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A12-P5",
+      "problemSetId": "PS-A12",
+      "moduleId": "SDE-A12",
+      "orderIndex": 5,
+      "title": "Production-Hardened Clean Code Component",
+      "summary": "Combine Clean Code with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Clean Code",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A12"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A09-P1",
+      "problemSetId": "PS-A09",
+      "moduleId": "SDE-A09",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Exception Handling",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Exception Handling.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Exception Handling",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A09"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Exception Handling operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A09-P2",
+      "problemSetId": "PS-A09",
+      "moduleId": "SDE-A09",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Exception Handling",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Exception Handling.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Exception Handling",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A09"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A09-P3",
+      "problemSetId": "PS-A09",
+      "moduleId": "SDE-A09",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Exception Handling",
+      "summary": "Implement a reusable retry + circuit breaker decorator for upstream LLM/HTTP calls with structured error mapping.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Exception Handling",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A09"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A09-P4",
+      "problemSetId": "PS-A09",
+      "moduleId": "SDE-A09",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Exception Handling",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Exception Handling code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Exception Handling",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A09"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A09-P5",
+      "problemSetId": "PS-A09",
+      "moduleId": "SDE-A09",
+      "orderIndex": 5,
+      "title": "Production-Hardened Exception Handling Component",
+      "summary": "Combine Exception Handling with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Exception Handling",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A09"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A04-P1",
+      "problemSetId": "PS-A04",
+      "moduleId": "SDE-A04",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Object-Oriented Programming (OOP)",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Object-Oriented Programming (OOP).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Object-Oriented Programming (OOP)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A04"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Object-Oriented Programming (OOP) operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A04-P2",
+      "problemSetId": "PS-A04",
+      "moduleId": "SDE-A04",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Object-Oriented Programming (OOP)",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Object-Oriented Programming (OOP).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Object-Oriented Programming (OOP)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A04"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A04-P3",
+      "problemSetId": "PS-A04",
+      "moduleId": "SDE-A04",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Object-Oriented Programming (OOP)",
+      "summary": "Design a pluggable DocumentConnector Protocol with concrete SharePoint, S3, and LocalFS adapters.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Object-Oriented Programming (OOP)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A04"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A04-P4",
+      "problemSetId": "PS-A04",
+      "moduleId": "SDE-A04",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Object-Oriented Programming (OOP)",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Object-Oriented Programming (OOP) code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Object-Oriented Programming (OOP)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A04"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "A04-P5",
+      "problemSetId": "PS-A04",
+      "moduleId": "SDE-A04",
+      "orderIndex": 5,
+      "title": "Production-Hardened Object-Oriented Programming (OOP) Component",
+      "summary": "Combine Object-Oriented Programming (OOP) with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Object-Oriented Programming (OOP)",
+        "Programming Foundations"
+      ],
+      "skillsRequired": [
+        "SDE-A04"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-SDEA01-L1",
+      "moduleId": "SDE-A01",
+      "level": 1,
+      "title": "Python (Beginner to Advanced) Foundations Lab",
+      "description": "Build a clean, typed standalone utility applying core Python (Beginner to Advanced) fundamentals with deterministic unit tests.",
+      "requirements": [
+        "Strict typing / clean lint pass",
+        "At least 8 passing unit tests covering edge cases",
+        "Concise README with run instructions"
+      ],
+      "expectedOutput": "GitHub repository with source code and passing test run.",
+      "constraints": [
+        "No copy-pasted boilerplate without tests"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass from a clean environment",
+        "Handles empty and invalid inputs gracefully"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Correctness & edge cases",
+          "maxPoints": 60,
+          "passingStandard": "All unit tests pass reliably"
+        },
+        {
+          "criterion": "Code clarity & typing",
+          "maxPoints": 40,
+          "passingStandard": "Clean naming, modular functions, zero lint errors"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA01-L3",
+      "moduleId": "SDE-A01",
+      "level": 3,
+      "title": "Python (Beginner to Advanced) Integrated Production Module",
+      "description": "Build a strictly typed Python CLI data validator with ruff + mypy strict mode and 90%+ pytest coverage. Integrate it with realistic client data, error handling, and automated regression checks.",
+      "requirements": [
+        "Handles messy real-world input safely",
+        "Automated pytest/Vitest suite >= 80% coverage",
+        "Structured logging & clear README"
+      ],
+      "expectedOutput": "Production-ready module contributing directly toward Scalable REST API Platform.",
+      "constraints": [
+        "Must run deterministically via a single CLI or test command"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration tests verify end-to-end data flow",
+        "Error paths never crash silently"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "End-to-end integration",
+          "maxPoints": 50,
+          "passingStandard": "Works on messy realistic inputs"
+        },
+        {
+          "criterion": "Testing & error resilience",
+          "maxPoints": 50,
+          "passingStandard": "Automated tests cover both success and failure modes"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA01-L4",
+      "moduleId": "SDE-A01",
+      "level": 4,
+      "title": "Production-Hardened Python (Beginner to Advanced) Benchmark & CI",
+      "description": "Harden your Python (Beginner to Advanced) implementation with GitHub Actions CI, latency/memory measurements, security boundary checks, and technical docs.",
+      "requirements": [
+        "Automated CI workflow running lint + tests on push",
+        "Documented performance/complexity benchmark",
+        "Security & input-validation review notes"
+      ],
+      "expectedOutput": "Public GitHub repo with green CI badge and benchmark report.",
+      "constraints": [
+        "Zero hardcoded secrets or unvalidated inputs"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "CI passes cleanly",
+        "Benchmark numbers are measured locally and reproducible"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Production engineering hygiene",
+          "maxPoints": 60,
+          "passingStandard": "CI, logging, validation, and tests all verified"
+        },
+        {
+          "criterion": "Benchmark & documentation",
+          "maxPoints": 40,
+          "passingStandard": "Clear reproducible measurements and runbook"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF01-L2",
+      "moduleId": "SDE-F01",
+      "level": 2,
+      "title": "Containerized / Local Git & GitHub Deployment Lab",
+      "description": "Use git bisect to isolate an injected regression commit and clean a feature branch via interactive rebase. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF01-L4",
+      "moduleId": "SDE-F01",
+      "level": 4,
+      "title": "Production Git & GitHub Monitoring & Rollback Drill",
+      "description": "Deploy Git & GitHub to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF06-L2",
+      "moduleId": "SDE-F06",
+      "level": 2,
+      "title": "Containerized / Local Linux Deployment Lab",
+      "description": "Diagnose a simulated high-CPU, port-conflict, and DNS-failure container incident using ps, ss, dig, curl, and logs. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF06-L4",
+      "moduleId": "SDE-F06",
+      "level": 4,
+      "title": "Production Linux Monitoring & Rollback Drill",
+      "description": "Deploy Linux to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF07-L1",
+      "moduleId": "SDE-F07",
+      "level": 1,
+      "title": "Shell Scripting Practical Implementation",
+      "description": "Write a defensive entrypoint & smoke-test script using set -euo pipefail, curl, and jq.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF07-L2",
+      "moduleId": "SDE-F07",
+      "level": 2,
+      "title": "Shell Scripting Integration Into Cloud-Native Application",
+      "description": "Apply Shell Scripting inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA12-L1",
+      "moduleId": "SDE-A12",
+      "level": 1,
+      "title": "Clean Code Practical Implementation",
+      "description": "Refactor a 400-line monolithic script into cohesive typed modules with ruff/mypy CI gates and clear docstrings.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA12-L2",
+      "moduleId": "SDE-A12",
+      "level": 2,
+      "title": "Clean Code Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply Clean Code inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA09-L1",
+      "moduleId": "SDE-A09",
+      "level": 1,
+      "title": "Exception Handling Practical Implementation",
+      "description": "Implement a reusable retry + circuit breaker decorator for upstream LLM/HTTP calls with structured error mapping.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA09-L2",
+      "moduleId": "SDE-A09",
+      "level": 2,
+      "title": "Exception Handling Integration Into Scalable REST API Platform",
+      "description": "Apply Exception Handling inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA04-L1",
+      "moduleId": "SDE-A04",
+      "level": 1,
+      "title": "Object-Oriented Programming (OOP) Practical Implementation",
+      "description": "Design a pluggable DocumentConnector Protocol with concrete SharePoint, S3, and LocalFS adapters.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEA04-L2",
+      "moduleId": "SDE-A04",
+      "level": 2,
+      "title": "Object-Oriented Programming (OOP) Integration Into Multi-Tenant Production SaaS App",
+      "description": "Apply Object-Oriented Programming (OOP) inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    }
+  ]
+}

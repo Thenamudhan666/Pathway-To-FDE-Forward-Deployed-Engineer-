@@ -1,14 +1,17 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
+  AlertTriangle,
   Calendar,
   CheckCircle2,
   CheckSquare,
   Clock,
+  RefreshCw,
   Sliders,
   Square,
 } from 'lucide-react';
 import { WEEKLY_PLAN } from '@/data/readinessAndPlan';
 import { WINGS_BY_ID } from '@/data/wings';
+import { checkWeekCompletion } from '@/engines/weeklyScheduler';
 import { useCareerStore } from '@/store/useCareerStore';
 
 function addDays(dateStr: string, days: number): Date {
@@ -22,11 +25,52 @@ function fmtShortDate(d: Date): string {
 }
 
 export const ExecutionPlanPage: React.FC = () => {
-  const { state, updateWeek, updateSettings } = useCareerStore();
+  const {
+    state,
+    updateWeek,
+    updateSettings,
+    toggleWeeklyTask,
+    rescheduleBehindWeeklyTasks,
+    ensureDefaultWeeklyTasks,
+  } = useCareerStore();
   const [phaseFilter, setPhaseFilter] = useState<string>('ALL');
+  const [currentWeek, setCurrentWeek] = useState<number>(2);
+  const [blockedMsg, setBlockedMsg] = useState<string | null>(null);
+  const [rolloverMsg, setRolloverMsg] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (state.mastery.weeklyTasks.length === 0) {
+      ensureDefaultWeeklyTasks();
+    }
+  }, [state.mastery.weeklyTasks.length, ensureDefaultWeeklyTasks]);
 
   const weeklyHours = state.settings.weeklyStudyHours || 20;
   const startDate = state.settings.planStartDate || new Date().toISOString().slice(0, 10);
+  const weeklyTasks = state.mastery.weeklyTasks;
+
+  const handleToggleWeekComplete = async (weekNum: number, currentlyDone: boolean) => {
+    setBlockedMsg(null);
+    if (!currentlyDone) {
+      const check = checkWeekCompletion(weeklyTasks, weekNum);
+      if (!check.allowed) {
+        setBlockedMsg(
+          `Cannot mark Week ${weekNum} complete yet — ${check.unfinishedMandatory.length} mandatory task(s) remain unfinished (e.g., "${check.unfinishedMandatory[0].title}").`
+        );
+        return;
+      }
+    }
+    await updateWeek(weekNum, { completed: !currentlyDone });
+  };
+
+  const handleRescheduleBehind = async () => {
+    setBlockedMsg(null);
+    const moved = await rescheduleBehindWeeklyTasks(currentWeek);
+    setRolloverMsg(
+      moved > 0
+        ? `Rolled forward ${moved} incomplete mandatory task(s) from Weeks 1–${currentWeek - 1} into Week ${currentWeek}+ respecting your ${weeklyHours} hrs/week budget (zero tasks deleted).`
+        : `No unfinished mandatory tasks behind Week ${currentWeek}.`
+    );
+  };
 
   const phases = useMemo(
     () => ['ALL', ...Array.from(new Set(WEEKLY_PLAN.map((w) => w.phase)))],
@@ -113,9 +157,9 @@ export const ExecutionPlanPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="space-y-1.5">
+        <div className="space-y-2">
           <label className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-slate-400">
-            <Calendar className="h-3.5 w-3.5" /> Start Date
+            <Calendar className="h-3.5 w-3.5" /> Start Date &amp; Rollover
           </label>
           <input
             type="date"
@@ -123,11 +167,45 @@ export const ExecutionPlanPage: React.FC = () => {
             onChange={(e) => updateSettings({ planStartDate: e.target.value })}
             className="w-full rounded-xl border border-white/10 bg-[#0d1118] px-3 py-2 text-xs text-white focus:border-blue-400 focus:outline-none"
           />
+          <div className="flex items-center gap-2">
+            <select
+              value={currentWeek}
+              onChange={(e) => setCurrentWeek(Number(e.target.value))}
+              className="rounded-lg border border-white/10 bg-[#0d1118] px-2 py-1.5 font-mono text-[11px] text-slate-200"
+              aria-label="Current active week"
+            >
+              {Array.from({ length: 51 }, (_, i) => i + 2).map((w) => (
+                <option key={w} value={w}>
+                  Current: Wk {w}
+                </option>
+              ))}
+            </select>
+            <button
+              type="button"
+              onClick={handleRescheduleBehind}
+              className="flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-amber-400/40 bg-amber-500/15 px-2.5 py-1.5 text-[11px] font-semibold text-amber-200 transition hover:bg-amber-500/25"
+            >
+              <RefreshCw className="h-3 w-3" /> Reschedule Behind Tasks
+            </button>
+          </div>
           <div className="font-mono text-[10px] text-slate-400">
-            Total curriculum budget: 1,040 structured hrs ({Math.ceil(1040 / weeklyHours)} calendar weeks)
+            Budget: 1,040 structured hrs ({Math.ceil(1040 / weeklyHours)} calendar weeks)
           </div>
         </div>
       </section>
+
+      {blockedMsg && (
+        <div className="flex items-center gap-2 rounded-xl border border-amber-500/50 bg-amber-500/15 px-4 py-3 text-xs text-amber-100">
+          <AlertTriangle className="h-4 w-4 shrink-0 text-amber-400" />
+          <span>{blockedMsg}</span>
+        </div>
+      )}
+
+      {rolloverMsg && (
+        <div className="rounded-xl border border-blue-400/40 bg-blue-500/15 px-4 py-3 text-xs text-blue-100">
+          {rolloverMsg}
+        </div>
+      )}
 
       {/* Phase Filter */}
       <div className="flex flex-wrap gap-1.5">
@@ -153,6 +231,8 @@ export const ExecutionPlanPage: React.FC = () => {
           const prog = state.weeklyPlan[wk.week];
           const done = Boolean(prog?.completed);
           const wing = WINGS_BY_ID[wk.primaryWing];
+          const wkTasks = weeklyTasks.filter((t) => t.weekNumber === wk.week);
+          const check = checkWeekCompletion(weeklyTasks, wk.week);
 
           return (
             <div
@@ -162,12 +242,17 @@ export const ExecutionPlanPage: React.FC = () => {
               }`}
             >
               <div className="flex flex-wrap items-start justify-between gap-4">
-                <div className="flex items-start gap-3">
+                <div className="flex flex-1 min-w-[280px] items-start gap-3">
                   <button
                     type="button"
-                    onClick={() => updateWeek(wk.week, { completed: !done })}
+                    onClick={() => handleToggleWeekComplete(wk.week, done)}
                     className="mt-0.5 text-slate-400 hover:text-emerald-400"
                     aria-label={`Toggle week ${wk.week}`}
+                    title={
+                      check.allowed
+                        ? `Mark Week ${wk.week} complete`
+                        : `${check.unfinishedMandatory.length} mandatory task(s) left before completing Week ${wk.week}`
+                    }
                   >
                     {done ? (
                       <CheckSquare className="h-5 w-5 text-emerald-400" />
@@ -175,7 +260,7 @@ export const ExecutionPlanPage: React.FC = () => {
                       <Square className="h-5 w-5" />
                     )}
                   </button>
-                  <div>
+                  <div className="flex-1">
                     <div className="flex flex-wrap items-center gap-2 font-mono text-[10px]">
                       <span className="rounded bg-white/10 px-2 py-0.5 font-bold text-white">
                         WEEK {String(wk.week).padStart(2, '0')} · {wk.monthLabel}
@@ -188,6 +273,15 @@ export const ExecutionPlanPage: React.FC = () => {
                       </span>
                       <span className="text-slate-400">
                         Projected: {fmtShortDate(wk.projStart)} – {fmtShortDate(wk.projEnd)}
+                      </span>
+                      <span
+                        className={`rounded px-2 py-0.5 font-semibold ${
+                          check.allowed
+                            ? 'bg-emerald-500/15 text-emerald-300'
+                            : 'bg-amber-500/15 text-amber-300'
+                        }`}
+                      >
+                        Tasks: {check.completedCount}/{check.totalCount}
                       </span>
                     </div>
 
@@ -215,6 +309,44 @@ export const ExecutionPlanPage: React.FC = () => {
                         <strong>Gate:</strong> {wk.deliverableGate}
                       </span>
                     </div>
+
+                    {/* Mandatory Weekly Task Checklist (blocks week completion until done) */}
+                    {wkTasks.length > 0 && (
+                      <div className="mt-3 space-y-1.5 rounded-xl border border-white/[0.06] bg-[#0d1118] p-3">
+                        <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                          Mandatory Weekly Tasks ({check.completedCount}/{check.totalCount})
+                        </div>
+                        {wkTasks.map((task) => (
+                          <button
+                            key={task.id}
+                            type="button"
+                            onClick={() => toggleWeeklyTask(task.id)}
+                            className={`flex w-full items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-left text-xs transition ${
+                              task.completed
+                                ? 'bg-emerald-500/10 text-emerald-200 line-through opacity-80'
+                                : 'bg-white/[0.02] text-slate-200 hover:bg-white/[0.06]'
+                            }`}
+                          >
+                            <span className="flex items-center gap-2 truncate">
+                              {task.completed ? (
+                                <CheckSquare className="h-3.5 w-3.5 shrink-0 text-emerald-400" />
+                              ) : (
+                                <Square className="h-3.5 w-3.5 shrink-0 text-slate-500" />
+                              )}
+                              <span className="truncate">{task.title}</span>
+                            </span>
+                            <span className="flex shrink-0 items-center gap-1.5 font-mono text-[10px]">
+                              {task.rolledOverFromWeek && (
+                                <span className="rounded bg-amber-500/20 px-1.5 py-0.5 text-amber-300">
+                                  Rolled from Wk {task.rolledOverFromWeek}
+                                </span>
+                              )}
+                              <span className="text-slate-400">{task.expectedHours}h</span>
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
 

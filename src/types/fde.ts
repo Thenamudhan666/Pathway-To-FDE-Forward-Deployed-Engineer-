@@ -1,3 +1,5 @@
+import type { MasteryUserState } from './learning';
+
 export type WingId =
   | 'sde'
   | 'ai'
@@ -405,6 +407,7 @@ export interface UserCareerState {
   sessions: LearningSession[];
   constructionEvents: ConstructionEvent[];
   settings: UserSettings;
+  mastery: MasteryUserState;
 }
 
 export type BuildingComponentId =

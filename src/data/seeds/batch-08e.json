@@ -1,0 +1,3018 @@
+{
+  "batchMeta": {
+    "batchId": "08E",
+    "name": "AI App Engineering",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "AI-J01",
+      "AI-J02",
+      "AI-J03",
+      "AI-J04",
+      "AI-J05",
+      "AI-J06",
+      "AI-J07",
+      "AI-J08",
+      "AI-J09",
+      "AI-J10"
+    ]
+  },
+  "modules": [
+    {
+      "id": "AI-J01",
+      "pdfCode": "AI-J01",
+      "skillName": "End-to-End AI Application Development",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Full-Stack AI",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B01",
+        "SDE-D12",
+        "AI-D16"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Synthesizes SDE + AI Solutionist into real deliverable client software.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy End-to-End AI Application Development in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of End-to-End AI Application Development",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How End-to-End AI Application Development behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "End-to-End AI Application Development",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Unifying AuthN/AuthZ, streaming UI, typed FastAPI orchestration, vector/relational DBs, Langfuse tracing, automated evals, CI/CD, and cloud "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J01"
+    },
+    {
+      "id": "AI-J02",
+      "pdfCode": "AI-J02",
+      "skillName": "Production AI Chatbots",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-J01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Common Phase-1 enterprise wedge project that proves immediate value when built cleanly.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Production AI Chatbots in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Production AI Chatbots",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Production AI Chatbots behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "Production AI Chatbots",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Multi-turn conversation persistence, streaming tokens, guardrail refusals, human escalation handoff, feedback capture, and CSAT/containment "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J02"
+    },
+    {
+      "id": "AI-J03",
+      "pdfCode": "AI-J03",
+      "skillName": "Enterprise AI Assistants",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-J02",
+        "AI-G12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Flagship FDE product category across consulting, finance, legal, and SaaS clients.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Enterprise AI Assistants in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Enterprise AI Assistants",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Enterprise AI Assistants behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "Enterprise AI Assistants",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "SSO-authenticated internal copilots connected to Slack/Teams/web, syncing multi-connector permissions and executing approved MCP actions."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J03"
+    },
+    {
+      "id": "AI-J04",
+      "pdfCode": "AI-J04",
+      "skillName": "Document Intelligence Systems",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-H04",
+        "AI-C07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Delivers some of the fastest, easiest-to-prove hard ROI in enterprise AI.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Document Intelligence Systems in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Document Intelligence Systems",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Document Intelligence Systems behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "Document Intelligence Systems",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "High-volume ingestion pipelines turning invoices, contracts, claims, and medical forms into validated structured JSON with confidence thresh"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J04"
+    },
+    {
+      "id": "AI-J05",
+      "pdfCode": "AI-J05",
+      "skillName": "AI Automation",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-E12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Eliminates thousands of hours of manual swivel-chair ops without requiring end-users to chat with a bot.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI Automation in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI Automation",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI Automation behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "AI Automation",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Event-triggered back-office automations (webhook/email/ticket → classify → enrich → act/draft → audit log) with strict idempotency and dead-"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J05"
+    },
+    {
+      "id": "AI-J06",
+      "pdfCode": "AI-J06",
+      "skillName": "AI Workflow Systems",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-F02",
+        "AI-E13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Powers core enterprise operations (underwriting, procurement, compliance review).",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI Workflow Systems in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI Workflow Systems",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI Workflow Systems behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "AI Workflow Systems",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Multi-stage stateful business pipelines combining deterministic approvals, parallel AI research/extraction, and human review portals."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J06"
+    },
+    {
+      "id": "AI-J07",
+      "pdfCode": "AI-J07",
+      "skillName": "AI-Powered SaaS",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-J01",
+        "SDE-C01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Demonstrates complete production product architecture across SDE, AI, and FinOps.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI-Powered SaaS in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI-Powered SaaS",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI-Powered SaaS behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "AI-Powered SaaS",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Multi-tenant isolation (Postgres RLS), per-tenant token/quota metering, BYOK (Bring Your Own Key), model routing/fallback, billing usage hoo"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J07"
+    },
+    {
+      "id": "AI-J08",
+      "pdfCode": "AI-J08",
+      "skillName": "Enterprise Knowledge Systems",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Applications",
+      "priority": "Should Learn",
+      "category": "ai_engineering",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-D16"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Solves the hardest operational problem in enterprise RAG: keeping knowledge accurate over 12+ months.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy Enterprise Knowledge Systems in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of Enterprise Knowledge Systems",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How Enterprise Knowledge Systems behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "Enterprise Knowledge Systems",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Multi-source enterprise knowledge fabric handling document freshness, policy deprecation conflicts, taxonomy enrichment, and connector healt"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 3,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J08"
+    },
+    {
+      "id": "AI-J09",
+      "pdfCode": "AI-J09",
+      "skillName": "AI APIs (Service Design)",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Service Design",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B06",
+        "SDE-B08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Makes AI capabilities cleanly consumable by client mobile apps, CRMs, and partner engineering teams.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI APIs (Service Design) in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI APIs (Service Design)",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI APIs (Service Design) behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "AI APIs (Service Design)",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Designing async job + SSE streaming AI endpoints with idempotency, token headers, citation schemas, rate limits, and graceful timeouts."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J09"
+    },
+    {
+      "id": "AI-J10",
+      "pdfCode": "AI-J10",
+      "skillName": "AI Product Integration",
+      "pillar": "ai_solutionist",
+      "domain": "AI Application Engineering",
+      "topic": "Integration",
+      "priority": "Must Learn",
+      "category": "ai_engineering",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "AI-J09",
+        "CFP-D08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Seamless product integration drives 3–5x higher adoption than standalone portals.",
+        "realWorldUsage": "Core applied AI capability powering Production-Grade AI SaaS Platform and enterprise client engagements.",
+        "expectedOutcome": "Deploy AI Product Integration in client production with tracing, automated regression evals, fallbacks, and security controls."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core mechanics, data flow, and mathematical/engineering foundations of AI Product Integration",
+          "Input/output contracts, evaluation metrics, and baseline benchmarking",
+          "Reproducible experimentation with fixed seeds, pinned model versions, and golden datasets"
+        ],
+        "internals": [
+          "How AI Product Integration behaves across edge-case inputs, latency budgets, and token/compute limits",
+          "Quality vs latency vs cost trade-offs in production AI Application Engineering pipelines"
+        ],
+        "terminology": [
+          "AI Product Integration",
+          "AI Application Engineering",
+          "Golden eval set",
+          "Groundedness & Faithfulness",
+          "Latency P95 / TTFT",
+          "Guardrails & RBAC"
+        ],
+        "patterns": [
+          "Measure baseline metrics first before iterating prompts, models, or architectures",
+          "Enforce typed structured outputs and explicit fallback behavior on model/tool errors",
+          "Trace every LLM/retrieval/tool span with latency and token-cost attribution"
+        ],
+        "advanced": [
+          "Automated regression evaluation suites in CI preventing silent quality drops",
+          "Security boundaries against prompt injection, data leakage, and excessive agency"
+        ],
+        "productionConsiderations": [
+          "Pin exact model/embedding versions and track cost per request under peak load",
+          "Keep humans in the loop (HITL) for irreversible enterprise write actions"
+        ],
+        "commonMistakes": [
+          "Shipping \"vibes-based\" AI demos with zero quantitative evaluation suite",
+          "Relying solely on system prompt instructions to enforce access control or security"
+        ],
+        "realWorldApplications": [
+          "Core production building block inside Production-Grade AI SaaS Platform",
+          "Embedding AI capabilities naturally inside existing user surfaces (browser extensions, Slack bots, CRM sidebars, ERP webhooks) with minimal "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": true,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-AI-J10"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-AI-J01-1",
+      "moduleId": "AI-J01",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J01-2",
+      "moduleId": "AI-J01",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J02-1",
+      "moduleId": "AI-J02",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J02-2",
+      "moduleId": "AI-J02",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J03-1",
+      "moduleId": "AI-J03",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J03-2",
+      "moduleId": "AI-J03",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J04-1",
+      "moduleId": "AI-J04",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J04-2",
+      "moduleId": "AI-J04",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J05-1",
+      "moduleId": "AI-J05",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J05-2",
+      "moduleId": "AI-J05",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J06-1",
+      "moduleId": "AI-J06",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J06-2",
+      "moduleId": "AI-J06",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J07-1",
+      "moduleId": "AI-J07",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J07-2",
+      "moduleId": "AI-J07",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J08-1",
+      "moduleId": "AI-J08",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J08-2",
+      "moduleId": "AI-J08",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J09-1",
+      "moduleId": "AI-J09",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J09-2",
+      "moduleId": "AI-J09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J10-1",
+      "moduleId": "AI-J10",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-AI-J10-2",
+      "moduleId": "AI-J10",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stateful agent graphs",
+        "Tool calling",
+        "Memory & checkpointing",
+        "HITL",
+        "Multi-agent routing"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on production guide for building bounded, inspectable, stateful agentic workflows.",
+      "takeaways": [
+        "Build cyclic stateful agents with checkpointing, interrupts, and multi-agent coordination"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-AI-J01-1",
+      "moduleId": "AI-J01",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J01-2",
+      "moduleId": "AI-J01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J01-3",
+      "moduleId": "AI-J01",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J02-1",
+      "moduleId": "AI-J02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J02-2",
+      "moduleId": "AI-J02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J02-3",
+      "moduleId": "AI-J02",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J03-1",
+      "moduleId": "AI-J03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J03-2",
+      "moduleId": "AI-J03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J03-3",
+      "moduleId": "AI-J03",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J04-1",
+      "moduleId": "AI-J04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J04-2",
+      "moduleId": "AI-J04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J04-3",
+      "moduleId": "AI-J04",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J05-1",
+      "moduleId": "AI-J05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J05-2",
+      "moduleId": "AI-J05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J05-3",
+      "moduleId": "AI-J05",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J06-1",
+      "moduleId": "AI-J06",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J06-2",
+      "moduleId": "AI-J06",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J06-3",
+      "moduleId": "AI-J06",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J07-1",
+      "moduleId": "AI-J07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J07-2",
+      "moduleId": "AI-J07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J07-3",
+      "moduleId": "AI-J07",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J08-1",
+      "moduleId": "AI-J08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J08-2",
+      "moduleId": "AI-J08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J08-3",
+      "moduleId": "AI-J08",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J09-1",
+      "moduleId": "AI-J09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J09-2",
+      "moduleId": "AI-J09",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J09-3",
+      "moduleId": "AI-J09",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J10-1",
+      "moduleId": "AI-J10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J10-2",
+      "moduleId": "AI-J10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Langfuse Open-Source LLM Engineering & Observability Docs",
+      "authorOrOrg": "Langfuse",
+      "resourceType": "official_docs",
+      "url": "https://langfuse.com/docs",
+      "relevantSections": [
+        "Tracing",
+        "Prompt Management",
+        "Cost Tracking",
+        "Datasets & Evals"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Monitor token spend, latency P95, prompt versions, and agent traces in production.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-AI-J10-3",
+      "moduleId": "AI-J10",
+      "stage": "core_concepts",
+      "orderIndex": 3,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Building Effective Agents — Anthropic Engineering Guide",
+      "authorOrOrg": "Anthropic Research",
+      "resourceType": "guide",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "relevantSections": [
+        "Workflows vs Agents",
+        "Routing",
+        "Orchestrator-Workers",
+        "Evaluator-Optimizer"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Pick the simplest composable agentic architecture that meets reliability requirements.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-AIJ01-L1",
+      "moduleId": "AI-J01",
+      "level": 1,
+      "title": "End-to-End AI Application Development Hands-On Experiment & Baseline",
+      "description": "Ship a full-stack production AI app with fresh-clone Docker startup, CI eval gate, and live HTTPS deployment. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ01-L3",
+      "moduleId": "AI-J01",
+      "level": 3,
+      "title": "Evaluated Production End-to-End AI Application Development Pipeline",
+      "description": "Wrap End-to-End AI Application Development into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ02-L1",
+      "moduleId": "AI-J02",
+      "level": 1,
+      "title": "Production AI Chatbots Hands-On Experiment & Baseline",
+      "description": "Build a multi-turn support chatbot with session persistence, PII masking, escalation handoff, and thumbs feedback. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ02-L3",
+      "moduleId": "AI-J02",
+      "level": 3,
+      "title": "Evaluated Production Production AI Chatbots Pipeline",
+      "description": "Wrap Production AI Chatbots into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ03-L1",
+      "moduleId": "AI-J03",
+      "level": 1,
+      "title": "Enterprise AI Assistants Hands-On Experiment & Baseline",
+      "description": "Build an SSO-aware enterprise assistant supporting Slack + Web UI with conflict-tagged citations. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ03-L3",
+      "moduleId": "AI-J03",
+      "level": 3,
+      "title": "Evaluated Production Enterprise AI Assistants Pipeline",
+      "description": "Wrap Enterprise AI Assistants into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ04-L1",
+      "moduleId": "AI-J04",
+      "level": 1,
+      "title": "Document Intelligence Systems Hands-On Experiment & Baseline",
+      "description": "Ship a document pipeline routing digital vs scanned PDFs, verifying cross-field totals, and queueing low-confidence rows for HITL. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ04-L3",
+      "moduleId": "AI-J04",
+      "level": 3,
+      "title": "Evaluated Production Document Intelligence Systems Pipeline",
+      "description": "Wrap Document Intelligence Systems into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ05-L1",
+      "moduleId": "AI-J05",
+      "level": 1,
+      "title": "AI Automation Hands-On Experiment & Baseline",
+      "description": "Build an event-driven ticket triage & enrichment pipeline triggered by webhooks with DLQ fallback. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ05-L3",
+      "moduleId": "AI-J05",
+      "level": 3,
+      "title": "Evaluated Production AI Automation Pipeline",
+      "description": "Wrap AI Automation into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ06-L1",
+      "moduleId": "AI-J06",
+      "level": 1,
+      "title": "AI Workflow Systems Hands-On Experiment & Baseline",
+      "description": "Build a multi-stage vendor risk review workflow with parallel clause checks and compliance officer HITL sign-off. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ06-L3",
+      "moduleId": "AI-J06",
+      "level": 3,
+      "title": "Evaluated Production AI Workflow Systems Pipeline",
+      "description": "Wrap AI Workflow Systems into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ07-L1",
+      "moduleId": "AI-J07",
+      "level": 1,
+      "title": "AI-Powered SaaS Hands-On Experiment & Baseline",
+      "description": "Ship a multi-tenant AI SaaS with RLS, monthly token quotas, BYOK encryption, LiteLLM routing, and Playwright E2E. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ07-L3",
+      "moduleId": "AI-J07",
+      "level": 3,
+      "title": "Evaluated Production AI-Powered SaaS Pipeline",
+      "description": "Wrap AI-Powered SaaS into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ08-L1",
+      "moduleId": "AI-J08",
+      "level": 1,
+      "title": "Enterprise Knowledge Systems Hands-On Experiment & Baseline",
+      "description": "Implement connector freshness alerts and automatic superseded-policy conflict badges in search results. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ08-L3",
+      "moduleId": "AI-J08",
+      "level": 3,
+      "title": "Evaluated Production Enterprise Knowledge Systems Pipeline",
+      "description": "Wrap Enterprise Knowledge Systems into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ09-L1",
+      "moduleId": "AI-J09",
+      "level": 1,
+      "title": "AI APIs (Service Design) Hands-On Experiment & Baseline",
+      "description": "Expose a versioned `/v1/analyze` API supporting both sync SSE streaming and async webhook callbacks. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ09-L3",
+      "moduleId": "AI-J09",
+      "level": 3,
+      "title": "Evaluated Production AI APIs (Service Design) Pipeline",
+      "description": "Wrap AI APIs (Service Design) into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ10-L1",
+      "moduleId": "AI-J10",
+      "level": 1,
+      "title": "AI Product Integration Hands-On Experiment & Baseline",
+      "description": "Embed your AI assistant inside a Slack app or browser sidebar with contextual page payload and 1-click feedback. Capture a reproducible baseline notebook/script with explicit quantitative metrics.",
+      "requirements": [
+        "Reproducible script or notebook with pinned dependencies",
+        "Baseline quality & latency metrics table",
+        "Short engineering notes explaining failure modes"
+      ],
+      "expectedOutput": "GitHub repo containing runnable code and baseline evaluation metrics.",
+      "constraints": [
+        "Never commit API keys; load via environment variables"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Runs end-to-end reproducibly",
+        "Records concrete baseline metrics rather than subjective impressions"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Technical correctness",
+          "maxPoints": 60,
+          "passingStandard": "Working implementation with clear metrics"
+        },
+        {
+          "criterion": "Reproducibility & analysis",
+          "maxPoints": 40,
+          "passingStandard": "Pinned deps and clear failure-mode analysis"
+        }
+      ]
+    },
+    {
+      "id": "ASG-AIJ10-L3",
+      "moduleId": "AI-J10",
+      "level": 3,
+      "title": "Evaluated Production AI Product Integration Pipeline",
+      "description": "Wrap AI Product Integration into a tested API/workflow with automated evaluation harness, guardrails, and before/after accuracy comparison for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Golden evaluation dataset (>= 15 test cases)",
+        "Before-and-after tuning score table",
+        "Error handling, tracing, and automated tests"
+      ],
+      "expectedOutput": "Evaluated AI service repo + eval report markdown.",
+      "constraints": [
+        "Must handle API errors/rate limits gracefully without crashing"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Automated eval script outputs measurable accuracy/groundedness/latency scores",
+        "Demonstrates measurable improvement over baseline"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Evaluation rigor",
+          "maxPoints": 50,
+          "passingStandard": "Quantitative before/after eval table verified"
+        },
+        {
+          "criterion": "Production readiness & guardrails",
+          "maxPoints": 50,
+          "passingStandard": "Tracing, validation, and safe fallbacks active"
+        }
+      ]
+    }
+  ]
+}

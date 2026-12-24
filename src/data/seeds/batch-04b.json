@@ -1,0 +1,4027 @@
+{
+  "batchMeta": {
+    "batchId": "04B",
+    "name": "SDE Software Architecture",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "SDE-E01",
+      "SDE-E02",
+      "SDE-E03",
+      "SDE-E04",
+      "SDE-E05",
+      "SDE-E06",
+      "SDE-E07",
+      "SDE-E08",
+      "SDE-E09",
+      "SDE-E10",
+      "SDE-E11",
+      "SDE-E12",
+      "SDE-E13",
+      "SDE-E14"
+    ]
+  },
+  "modules": [
+    {
+      "id": "SDE-E01",
+      "pdfCode": "SDE-E01",
+      "skillName": "Modular Monolith (Monolithic Architecture)",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Architectural Styles",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B01",
+        "SDE-C06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "FDE pilots need speed and low operational overhead; a clean modular monolith ships 5x faster than premature microservices and splits cleanly later.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant Production SaaS App.",
+        "expectedOutcome": "Operate Modular Monolith (Monolithic Architecture) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Modular Monolith (Monolithic Architecture)",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Modular Monolith (Monolithic Architecture) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Modular Monolith (Monolithic Architecture)",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Modular Monolith (Monolithic Architecture)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Multi-Tenant Production SaaS App"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "FDE pilots need speed and low operational overhead; a clean modular monolith ships 5x faster than premature microservices and splits cleanly later",
+          "Executing client-ready deliverables inside Multi-Tenant Production SaaS App"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E01"
+    },
+    {
+      "id": "SDE-E02",
+      "pdfCode": "SDE-E02",
+      "skillName": "Microservices Architecture",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Architectural Styles",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E01",
+        "SDE-B15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise production AI often separates control planes, ingestion pipelines, and GPU inference pods.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Microservices E-Commerce Platform.",
+        "expectedOutcome": "Operate Microservices Architecture in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Microservices Architecture",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Microservices Architecture impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Microservices Architecture",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Microservices Architecture",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Microservices E-Commerce Platform"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Enterprise production AI often separates control planes, ingestion pipelines, and GPU inference pods",
+          "Executing client-ready deliverables inside Microservices E-Commerce Platform"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E02"
+    },
+    {
+      "id": "SDE-E03",
+      "pdfCode": "SDE-E03",
+      "skillName": "Distributed Systems",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Systems Theory",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B14",
+        "SDE-C11"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents catastrophic data inconsistency when client systems run across multiple AZs, queues, and external APIs.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Highly Available Distributed System.",
+        "expectedOutcome": "Operate Distributed Systems in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Distributed Systems",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Distributed Systems impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Distributed Systems",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Distributed Systems",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Highly Available Distributed System"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Prevents catastrophic data inconsistency when client systems run across multiple AZs, queues, and external APIs",
+          "Executing client-ready deliverables inside Highly Available Distributed System"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E03"
+    },
+    {
+      "id": "SDE-E04",
+      "pdfCode": "SDE-E04",
+      "skillName": "Domain-Driven Design (DDD)",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Design Methodology",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Directly bridges Customer Discovery conversations with clean software modules and accurate LLM tool/schema naming.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Knowledge Assistant.",
+        "expectedOutcome": "Operate Domain-Driven Design (DDD) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Domain-Driven Design (DDD)",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Domain-Driven Design (DDD) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Domain-Driven Design (DDD)",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Domain-Driven Design (DDD)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise Knowledge Assistant"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Directly bridges Customer Discovery conversations with clean software modules and accurate LLM tool/schema naming",
+          "Executing client-ready deliverables inside Enterprise Knowledge Assistant"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E04"
+    },
+    {
+      "id": "SDE-E05",
+      "pdfCode": "SDE-E05",
+      "skillName": "System Design",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Design Practice",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B06",
+        "SDE-C01",
+        "SDE-C04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Core gate for both FDE interviews (45-min whiteboard) and real client Architecture Review Boards (ARBs).",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Highly Available Distributed System.",
+        "expectedOutcome": "Operate System Design in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of System Design",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How System Design impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "System Design",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for System Design",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Highly Available Distributed System"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Core gate for both FDE interviews (45-min whiteboard) and real client Architecture Review Boards (ARBs)",
+          "Executing client-ready deliverables inside Highly Available Distributed System"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E05"
+    },
+    {
+      "id": "SDE-E06",
+      "pdfCode": "SDE-E06",
+      "skillName": "Low-Level Design (LLD)",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Design Practice",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A04",
+        "SDE-A13"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Ensures rapid prototypes remain clean enough to graduate directly into enterprise production.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Authentication System.",
+        "expectedOutcome": "Operate Low-Level Design (LLD) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Low-Level Design (LLD)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Low-Level Design (LLD)",
+          "How Low-Level Design (LLD) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Low-Level Design (LLD)",
+          "Software Architecture",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Enterprise Authentication System",
+          "Translating system components into concrete module boundaries, typed interfaces, state transition diagrams, and database schemas."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E06"
+    },
+    {
+      "id": "SDE-E07",
+      "pdfCode": "SDE-E07",
+      "skillName": "High-Level Design (HLD / C4 & ADRs)",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Design Practice",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise CISOs and Architecture Review Boards require C4 diagrams and ADRs before granting production deployment sign-off.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Secure Enterprise AI Architecture.",
+        "expectedOutcome": "Operate High-Level Design (HLD / C4 & ADRs) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of High-Level Design (HLD / C4 & ADRs)",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How High-Level Design (HLD / C4 & ADRs) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "High-Level Design (HLD / C4 & ADRs)",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for High-Level Design (HLD / C4 & ADRs)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Secure Enterprise AI Architecture"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Enterprise CISOs and Architecture Review Boards require C4 diagrams and ADRs before granting production deployment sign-off",
+          "Executing client-ready deliverables inside Secure Enterprise AI Architecture"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E07"
+    },
+    {
+      "id": "SDE-E08",
+      "pdfCode": "SDE-E08",
+      "skillName": "Scalability",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Quality Attributes",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Pilot-to-GA rollouts routinely experience 100x traffic spikes; FDEs must eliminate single-node bottlenecks upfront.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Scalable REST API Platform.",
+        "expectedOutcome": "Operate Scalability in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Scalability",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Scalability impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Scalability",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Scalability",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Scalable REST API Platform"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Pilot-to-GA rollouts routinely experience 100x traffic spikes; FDEs must eliminate single-node bottlenecks upfront",
+          "Executing client-ready deliverables inside Scalable REST API Platform"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E08"
+    },
+    {
+      "id": "SDE-E09",
+      "pdfCode": "SDE-E09",
+      "skillName": "Reliability & SLOs",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Quality Attributes",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Turns vague client expectations (\"it feels slow\") into objective operational agreements and alert thresholds.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production Monitoring Platform.",
+        "expectedOutcome": "Operate Reliability & SLOs in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Reliability & SLOs",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Reliability & SLOs impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Reliability & SLOs",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Reliability & SLOs",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Production Monitoring Platform"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Turns vague client expectations (\"it feels slow\") into objective operational agreements and alert thresholds",
+          "Executing client-ready deliverables inside Production Monitoring Platform"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E09"
+    },
+    {
+      "id": "SDE-E10",
+      "pdfCode": "SDE-E10",
+      "skillName": "Fault Tolerance",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Quality Attributes",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A09",
+        "SDE-E05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Directly protects client operations and live executive demos when external model endpoints wobble.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Highly Available Distributed System.",
+        "expectedOutcome": "Operate Fault Tolerance in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Fault Tolerance",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Fault Tolerance impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Fault Tolerance",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Fault Tolerance",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Highly Available Distributed System"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Directly protects client operations and live executive demos when external model endpoints wobble",
+          "Executing client-ready deliverables inside Highly Available Distributed System"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E10"
+    },
+    {
+      "id": "SDE-E11",
+      "pdfCode": "SDE-E11",
+      "skillName": "Caching",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Performance",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-C04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prompt caching and Redis caching routinely cut enterprise LLM spend by 40–70% and slash latency.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade AI SaaS Platform.",
+        "expectedOutcome": "Operate Caching in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Caching",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Caching",
+          "How Caching integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Caching",
+          "Software Architecture",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production-Grade AI SaaS Platform",
+          "Multi-layer caching strategy spanning browser/CDN, Redis application cache, provider prompt prefix caching, and embedding/retrieval caching "
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E11"
+    },
+    {
+      "id": "SDE-E12",
+      "pdfCode": "SDE-E12",
+      "skillName": "Load Balancing",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Networking",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Misconfigured load balancer timeouts are one of the #1 causes of dropped SSE streams in production AI deployments.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Load Balancing in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Load Balancing",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Load Balancing handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Load Balancing",
+          "Software Architecture",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Load Balancing"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Load Balancing reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E12"
+    },
+    {
+      "id": "SDE-E13",
+      "pdfCode": "SDE-E13",
+      "skillName": "API & AI Gateway",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Infrastructure",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B12",
+        "SDE-E10"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Gives enterprise clients centralized governance, cost visibility, and zero-downtime model switching across teams.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade AI SaaS Platform.",
+        "expectedOutcome": "Operate API & AI Gateway in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of API & AI Gateway",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How API & AI Gateway handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "API & AI Gateway",
+          "Software Architecture",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for API & AI Gateway"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating API & AI Gateway reliably for Production-Grade AI SaaS Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E13"
+    },
+    {
+      "id": "SDE-E14",
+      "pdfCode": "SDE-E14",
+      "skillName": "Design Trade-Offs",
+      "pillar": "sde",
+      "domain": "Software Architecture",
+      "topic": "Engineering Judgment",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-E05",
+        "SDE-E07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Senior FDE credibility hinges on explaining WHY a simpler design beats an over-engineered one to both CTOs and engineers.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Multi-Tenant SaaS Architecture.",
+        "expectedOutcome": "Operate Design Trade-Offs in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Design Trade-Offs",
+          "Translating business ambiguity in Software Architecture into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Design Trade-Offs impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Design Trade-Offs",
+          "Software Architecture",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Design Trade-Offs",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Multi-Tenant SaaS Architecture"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Senior FDE credibility hinges on explaining WHY a simpler design beats an over-engineered one to both CTOs and engineers",
+          "Executing client-ready deliverables inside Multi-Tenant SaaS Architecture"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-E14"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-SDE-E01-1",
+      "moduleId": "SDE-E01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E01-2",
+      "moduleId": "SDE-E01",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E02-1",
+      "moduleId": "SDE-E02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E02-2",
+      "moduleId": "SDE-E02",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E03-1",
+      "moduleId": "SDE-E03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E03-2",
+      "moduleId": "SDE-E03",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E04-1",
+      "moduleId": "SDE-E04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E04-2",
+      "moduleId": "SDE-E04",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E05-1",
+      "moduleId": "SDE-E05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E05-2",
+      "moduleId": "SDE-E05",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E06-1",
+      "moduleId": "SDE-E06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E06-2",
+      "moduleId": "SDE-E06",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E07-1",
+      "moduleId": "SDE-E07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E08-1",
+      "moduleId": "SDE-E08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E08-2",
+      "moduleId": "SDE-E08",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E09-1",
+      "moduleId": "SDE-E09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E10-1",
+      "moduleId": "SDE-E10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E11-1",
+      "moduleId": "SDE-E11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Redis Course - In-Memory Database Tutorial",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=XCsS_NVAa1g",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Redis data structures",
+        "Caching",
+        "TTL",
+        "Pub/Sub",
+        "Rate limiting"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical breakdown of in-memory caching, rate limiting, and session/queue backing with Redis.",
+      "takeaways": [
+        "Select the right Redis data type for caching, idempotency, and rate limiting"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E11-2",
+      "moduleId": "SDE-E11",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E12-1",
+      "moduleId": "SDE-E12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E12-2",
+      "moduleId": "SDE-E12",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E13-1",
+      "moduleId": "SDE-E13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E13-2",
+      "moduleId": "SDE-E13",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E14-1",
+      "moduleId": "SDE-E14",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "System Design Concepts Course and Interview Prep",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Load balancers",
+        "Caching",
+        "Database scaling",
+        "Queues",
+        "Fault tolerance",
+        "CDNs"
+      ],
+      "chapters": [],
+      "whyRecommended": "Structured end-to-end systems design breakdown directly applicable to client architecture sessions.",
+      "takeaways": [
+        "Reason about bottlenecks, scaling strategies, and reliability trade-offs"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-E14-2",
+      "moduleId": "SDE-E14",
+      "stage": "introduction",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "20 System Design Concepts Explained in 10 Minutes",
+      "instructorOrOrg": "NeetCode",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=i53Gi_K3o7I",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Proxies",
+        "Load balancing",
+        "Caching",
+        "Sharding",
+        "Replication",
+        "CAP theorem"
+      ],
+      "chapters": [],
+      "whyRecommended": "High-density conceptual map of core distributed systems building blocks.",
+      "takeaways": [
+        "Connect core distributed systems terminology into cohesive architecture patterns"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-SDE-E01-1",
+      "moduleId": "SDE-E01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E01-2",
+      "moduleId": "SDE-E01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E02-1",
+      "moduleId": "SDE-E02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E02-2",
+      "moduleId": "SDE-E02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E03-1",
+      "moduleId": "SDE-E03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E03-2",
+      "moduleId": "SDE-E03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E04-1",
+      "moduleId": "SDE-E04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E04-2",
+      "moduleId": "SDE-E04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E05-1",
+      "moduleId": "SDE-E05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E05-2",
+      "moduleId": "SDE-E05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E06-1",
+      "moduleId": "SDE-E06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E06-2",
+      "moduleId": "SDE-E06",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E07-1",
+      "moduleId": "SDE-E07",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E07-2",
+      "moduleId": "SDE-E07",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E08-1",
+      "moduleId": "SDE-E08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E08-2",
+      "moduleId": "SDE-E08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E09-1",
+      "moduleId": "SDE-E09",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Site Reliability Engineering (Free Online Book)",
+      "authorOrOrg": "Google SRE",
+      "resourceType": "book",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "relevantSections": [
+        "SLIs, SLOs & Error Budgets",
+        "Monitoring Distributed Systems",
+        "Postmortem Culture"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Define measurable SLOs, alerting thresholds, and blameless incident runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E09-2",
+      "moduleId": "SDE-E09",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E10-1",
+      "moduleId": "SDE-E10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Site Reliability Engineering (Free Online Book)",
+      "authorOrOrg": "Google SRE",
+      "resourceType": "book",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "relevantSections": [
+        "SLIs, SLOs & Error Budgets",
+        "Monitoring Distributed Systems",
+        "Postmortem Culture"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Define measurable SLOs, alerting thresholds, and blameless incident runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E10-2",
+      "moduleId": "SDE-E10",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E11-1",
+      "moduleId": "SDE-E11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Redis Official Documentation & Data Types",
+      "authorOrOrg": "Redis",
+      "resourceType": "official_docs",
+      "url": "https://redis.io/docs/latest/",
+      "relevantSections": [
+        "Data types",
+        "Key expiration",
+        "Caching",
+        "Streams & Rate limiting"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement tenant-scoped caching, idempotency locks, and sliding-window rate limits.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E11-2",
+      "moduleId": "SDE-E11",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E12-1",
+      "moduleId": "SDE-E12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E12-2",
+      "moduleId": "SDE-E12",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E13-1",
+      "moduleId": "SDE-E13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E13-2",
+      "moduleId": "SDE-E13",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E14-1",
+      "moduleId": "SDE-E14",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "roadmap.sh — System Design & AI Engineer Roadmaps",
+      "authorOrOrg": "roadmap.sh",
+      "resourceType": "guide",
+      "url": "https://roadmap.sh/system-design",
+      "relevantSections": [
+        "System Design",
+        "Backend Architecture",
+        "Scalability & Caching"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review end-to-end distributed systems patterns and trade-offs systematically.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-E14-2",
+      "moduleId": "SDE-E14",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [
+    {
+      "id": "PS-E06",
+      "moduleId": "SDE-E06",
+      "title": "Low-Level Design (LLD) Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-E11",
+      "moduleId": "SDE-E11",
+      "title": "Caching Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "E06-P1",
+      "problemSetId": "PS-E06",
+      "moduleId": "SDE-E06",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Low-Level Design (LLD)",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Low-Level Design (LLD).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Low-Level Design (LLD)",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E06"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Low-Level Design (LLD) operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E06-P2",
+      "problemSetId": "PS-E06",
+      "moduleId": "SDE-E06",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Low-Level Design (LLD)",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Low-Level Design (LLD).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Low-Level Design (LLD)",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E06"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E06-P3",
+      "problemSetId": "PS-E06",
+      "moduleId": "SDE-E06",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Low-Level Design (LLD)",
+      "summary": "Produce full LLD (interfaces, state machine, DB tables, sequence diagram) for an HITL approval workflow engine.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Low-Level Design (LLD)",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E06"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E06-P4",
+      "problemSetId": "PS-E06",
+      "moduleId": "SDE-E06",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Low-Level Design (LLD)",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Low-Level Design (LLD) code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Low-Level Design (LLD)",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E06"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E06-P5",
+      "problemSetId": "PS-E06",
+      "moduleId": "SDE-E06",
+      "orderIndex": 5,
+      "title": "Production-Hardened Low-Level Design (LLD) Component",
+      "summary": "Combine Low-Level Design (LLD) with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Low-Level Design (LLD)",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E06"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E11-P1",
+      "problemSetId": "PS-E11",
+      "moduleId": "SDE-E11",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Caching",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Caching.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Caching",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E11"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Caching operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E11-P2",
+      "problemSetId": "PS-E11",
+      "moduleId": "SDE-E11",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Caching",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Caching.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Caching",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E11"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E11-P3",
+      "problemSetId": "PS-E11",
+      "moduleId": "SDE-E11",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Caching",
+      "summary": "Implement cache-aside + stampede lock + LLM prompt caching and measure p95 latency & token cost savings.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Caching",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E11"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E11-P4",
+      "problemSetId": "PS-E11",
+      "moduleId": "SDE-E11",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Caching",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Caching code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Caching",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E11"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "E11-P5",
+      "problemSetId": "PS-E11",
+      "moduleId": "SDE-E11",
+      "orderIndex": 5,
+      "title": "Production-Hardened Caching Component",
+      "summary": "Combine Caching with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Caching",
+        "Software Architecture"
+      ],
+      "skillsRequired": [
+        "SDE-E11"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-SDEE01-L2",
+      "moduleId": "SDE-E01",
+      "level": 2,
+      "title": "Modular Monolith (Monolithic Architecture) Client Deliverable & Artifact",
+      "description": "Structure a FastAPI app into isolated auth, billing, ingestion, and retrieval modules with explicit public interfaces. Deliver a concrete, client-ready Software Architecture artifact tied to Multi-Tenant Production SaaS App.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE01-L4",
+      "moduleId": "SDE-E01",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Modular Monolith (Monolithic Architecture))",
+      "description": "Simulate presenting your Modular Monolith (Monolithic Architecture) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE02-L2",
+      "moduleId": "SDE-E02",
+      "level": 2,
+      "title": "Microservices Architecture Client Deliverable & Artifact",
+      "description": "Write an ADR justifying when to extract a GPU/OCR ingestion worker out of a modular monolith. Deliver a concrete, client-ready Software Architecture artifact tied to Microservices E-Commerce Platform.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE02-L4",
+      "moduleId": "SDE-E02",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Microservices Architecture)",
+      "description": "Simulate presenting your Microservices Architecture deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE03-L2",
+      "moduleId": "SDE-E03",
+      "level": 2,
+      "title": "Distributed Systems Client Deliverable & Artifact",
+      "description": "Analyze 5 partial-failure modes in a distributed RAG sync pipeline and specify idempotent recovery. Deliver a concrete, client-ready Software Architecture artifact tied to Highly Available Distributed System.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE03-L4",
+      "moduleId": "SDE-E03",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Distributed Systems)",
+      "description": "Simulate presenting your Distributed Systems deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE04-L2",
+      "moduleId": "SDE-E04",
+      "level": 2,
+      "title": "Domain-Driven Design (DDD) Client Deliverable & Artifact",
+      "description": "Map an insurance claims workflow into ubiquitous language glossary, bounded contexts, and domain events. Deliver a concrete, client-ready Software Architecture artifact tied to Enterprise Knowledge Assistant.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE04-L4",
+      "moduleId": "SDE-E04",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Domain-Driven Design (DDD))",
+      "description": "Simulate presenting your Domain-Driven Design (DDD) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE05-L2",
+      "moduleId": "SDE-E05",
+      "level": 2,
+      "title": "System Design Client Deliverable & Artifact",
+      "description": "Complete 12 full system design docs (including capacity math, failure modes, and ADRs) across SDE and AI workloads. Deliver a concrete, client-ready Software Architecture artifact tied to Highly Available Distributed System.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE05-L4",
+      "moduleId": "SDE-E05",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (System Design)",
+      "description": "Simulate presenting your System Design deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE06-L1",
+      "moduleId": "SDE-E06",
+      "level": 1,
+      "title": "Low-Level Design (LLD) Practical Implementation",
+      "description": "Produce full LLD (interfaces, state machine, DB tables, sequence diagram) for an HITL approval workflow engine.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE06-L2",
+      "moduleId": "SDE-E06",
+      "level": 2,
+      "title": "Low-Level Design (LLD) Integration Into Enterprise Authentication System",
+      "description": "Apply Low-Level Design (LLD) inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE07-L2",
+      "moduleId": "SDE-E07",
+      "level": 2,
+      "title": "High-Level Design (HLD / C4 & ADRs) Client Deliverable & Artifact",
+      "description": "Author a C4 Level 1–3 diagram set plus 5 ADRs (vector DB choice, auth flow, model routing, multi-tenancy, DR). Deliver a concrete, client-ready Software Architecture artifact tied to Secure Enterprise AI Architecture.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE07-L4",
+      "moduleId": "SDE-E07",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (High-Level Design (HLD / C4 & ADRs))",
+      "description": "Simulate presenting your High-Level Design (HLD / C4 & ADRs) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE08-L2",
+      "moduleId": "SDE-E08",
+      "level": 2,
+      "title": "Scalability Client Deliverable & Artifact",
+      "description": "Load-test an API from 10 to 500 concurrent users with k6, identify the bottleneck, and scale horizontally. Deliver a concrete, client-ready Software Architecture artifact tied to Scalable REST API Platform.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE08-L4",
+      "moduleId": "SDE-E08",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Scalability)",
+      "description": "Simulate presenting your Scalability deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE09-L2",
+      "moduleId": "SDE-E09",
+      "level": 2,
+      "title": "Reliability & SLOs Client Deliverable & Artifact",
+      "description": "Define SLIs, 99.9% availability SLO, p95 TTFT target, and burn-rate alerts for a production RAG service. Deliver a concrete, client-ready Software Architecture artifact tied to Production Monitoring Platform.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE09-L4",
+      "moduleId": "SDE-E09",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Reliability & SLOs)",
+      "description": "Simulate presenting your Reliability & SLOs deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE10-L2",
+      "moduleId": "SDE-E10",
+      "level": 2,
+      "title": "Fault Tolerance Client Deliverable & Artifact",
+      "description": "Build a multi-provider LLM gateway with circuit breaker + automatic primary-to-fallback failover tested via fault injection. Deliver a concrete, client-ready Software Architecture artifact tied to Highly Available Distributed System.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE10-L4",
+      "moduleId": "SDE-E10",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Fault Tolerance)",
+      "description": "Simulate presenting your Fault Tolerance deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE11-L1",
+      "moduleId": "SDE-E11",
+      "level": 1,
+      "title": "Caching Practical Implementation",
+      "description": "Implement cache-aside + stampede lock + LLM prompt caching and measure p95 latency & token cost savings.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE11-L2",
+      "moduleId": "SDE-E11",
+      "level": 2,
+      "title": "Caching Integration Into Production-Grade AI SaaS Platform",
+      "description": "Apply Caching inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE12-L2",
+      "moduleId": "SDE-E12",
+      "level": 2,
+      "title": "Containerized / Local Load Balancing Deployment Lab",
+      "description": "Configure an NGINX reverse proxy with TLS, SSE proxy_buffering off, active health checks, and graceful drain. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE12-L4",
+      "moduleId": "SDE-E12",
+      "level": 4,
+      "title": "Production Load Balancing Monitoring & Rollback Drill",
+      "description": "Deploy Load Balancing to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE13-L2",
+      "moduleId": "SDE-E13",
+      "level": 2,
+      "title": "Containerized / Local API & AI Gateway Deployment Lab",
+      "description": "Deploy LiteLLM proxy with virtual tenant keys, spend limits, fallback routing, and Langfuse callback logging. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE13-L4",
+      "moduleId": "SDE-E13",
+      "level": 4,
+      "title": "Production API & AI Gateway Monitoring & Rollback Drill",
+      "description": "Deploy API & AI Gateway to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Production-Grade AI SaaS Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE14-L2",
+      "moduleId": "SDE-E14",
+      "level": 2,
+      "title": "Design Trade-Offs Client Deliverable & Artifact",
+      "description": "Write a rigorous weighted trade-off matrix comparing pgvector vs Qdrant vs managed Pinecone for a regulated client. Deliver a concrete, client-ready Software Architecture artifact tied to Multi-Tenant SaaS Architecture.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clearly defines problem, measurable success criteria, risks, and explicit out-of-scope items",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEE14-L4",
+      "moduleId": "SDE-E14",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Design Trade-Offs)",
+      "description": "Simulate presenting your Design Trade-Offs deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    }
+  ]
+}

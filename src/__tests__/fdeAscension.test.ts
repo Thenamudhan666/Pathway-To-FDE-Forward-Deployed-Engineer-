@@ -19,6 +19,34 @@ import {
 } from '@/data/readinessAndPlan';
 import { createEmptyCareerState } from '@/services/storageAdapter';
 import { evaluateConstruction } from '@/engine/constructionEngine';
+import { useCareerStore } from '@/store/useCareerStore';
+import {
+  ALL_ASSIGNMENTS,
+  ALL_DOCS,
+  ALL_MODULES,
+  ALL_PROBLEMS,
+  ALL_VIDEOS,
+  ASSIGNMENTS_BY_MODULE,
+  DOCS_BY_MODULE,
+  MODULES_BY_ID,
+  PROBLEMS_BY_MODULE,
+  VIDEOS_BY_MODULE,
+} from '@/data/seeds/seedLoader';
+import { evaluateModuleGate, getAllConceptKeys } from '@/engines/completionGate';
+import { detectWeakSkills } from '@/engines/weakSkillDetector';
+import {
+  createInitialRevisionSchedule,
+  recordRevisionOutcome,
+} from '@/engines/revisionEngine';
+import { checkWeekCompletion, rescheduleBehindTasks } from '@/engines/weeklyScheduler';
+import { deriveSkillPatchFromGate } from '@/engines/buildingBridge';
+import type {
+  AssessmentResult,
+  LabSubmission,
+  ProblemAttempt,
+  ResourceProgress,
+  WeeklyLearningTask,
+} from '@/types/learning';
 
 describe('PDF Curriculum & Reference Database Integrity', () => {
   it('imports exact skill counts across all 6 competency wings with unique IDs', () => {
@@ -215,5 +243,300 @@ describe('Weighted Construction Progress & Evidence-Gated Readiness Engine', () 
     expect(evalFull.isFdeCareerReady).toBe(true);
     expect(evalFull.components.fde_command_spire.unlocked).toBe(true);
     expect(evalFull.milestones.every((m) => m.unlocked)).toBe(true);
+  });
+});
+
+describe('Live Construction Work Telemetry & Final Look Navigation', () => {
+  it('records active construction work on progress updates and clears cleanly on reset', async () => {
+    await useCareerStore.getState().resetProgress();
+
+    const initial = useCareerStore.getState();
+    expect(initial.evaluation.currentStage).toBe(0);
+    expect(initial.evaluation.overallBuildingPercent).toBe(0);
+    expect(initial.activeConstructionWork).toBeNull();
+    expect(initial.pendingFocusTarget).toBeNull();
+    expect(initial.pendingFinalLook).toBe(false);
+
+    await useCareerStore.getState().updateSkill('sde-a-01', {
+      status: 'Practicing',
+      proficiency: 2,
+      notes: 'Built typed Python CLI with pytest coverage',
+    });
+
+    const afterSkill = useCareerStore.getState();
+    expect(afterSkill.activeConstructionWork).not.toBeNull();
+    expect(afterSkill.activeConstructionWork?.wingId).toBe('sde');
+    expect(afterSkill.activeConstructionWork?.sourceType).toBe('skill');
+    expect(afterSkill.activeConstructionWork?.nextWingPct).toBeGreaterThan(
+      afterSkill.activeConstructionWork?.prevWingPct ?? 0
+    );
+    expect(afterSkill.activeConstructionWork?.actionLabel.length).toBeGreaterThan(10);
+    expect(afterSkill.activeConstructionWork?.nextTargetName.length).toBeGreaterThan(0);
+
+    // One-shot focus & final look handoff tokens
+    useCareerStore.getState().requestFocusOnSite('sde');
+    expect(useCareerStore.getState().consumePendingFocusTarget()).toBe('sde');
+    expect(useCareerStore.getState().consumePendingFocusTarget()).toBeNull();
+
+    useCareerStore.getState().requestFinalLook();
+    expect(useCareerStore.getState().consumePendingFinalLook()).toBe(true);
+    expect(useCareerStore.getState().consumePendingFinalLook()).toBe(false);
+
+    // Reset restores clean Stage 0 empty site
+    await useCareerStore.getState().resetProgress();
+    const afterReset = useCareerStore.getState();
+    expect(afterReset.evaluation.currentStage).toBe(0);
+    expect(afterReset.evaluation.overallBuildingPercent).toBe(0);
+    expect(afterReset.activeConstructionWork).toBeNull();
+  });
+});
+
+describe('Learning, Practice & Engineering Mastery Engine (29 Verified Batches)', () => {
+  it('loads all 371 modules, exact pillar counts, 390 coding problems, 747 assignments & enforces safety invariant', () => {
+    expect(ALL_MODULES.length).toBe(371);
+    expect(ALL_MODULES.filter((m) => m.pillar === 'sde').length).toBe(89);
+    expect(ALL_MODULES.filter((m) => m.pillar === 'ai_solutionist').length).toBe(169);
+    expect(ALL_MODULES.filter((m) => m.pillar === 'customer_facing').length).toBe(55);
+    expect(ALL_MODULES.filter((m) => m.pillar === 'ai_systems_mlops').length).toBe(23);
+    expect(ALL_MODULES.filter((m) => m.pillar === 'solutions_architecture').length).toBe(20);
+    expect(ALL_MODULES.filter((m) => m.pillar === 'ai_consulting').length).toBe(15);
+
+    // Every coding_major module has exact 20 problems (8E / 8M / 4H)
+    for (const id of ['SDE-A01', 'SDE-A02', 'SDE-A06', 'SDE-A07', 'SDE-C05']) {
+      const probs = PROBLEMS_BY_MODULE[id] || [];
+      expect(probs.length).toBe(20);
+      expect(probs.filter((p) => p.difficulty === 'easy').length).toBe(8);
+      expect(probs.filter((p) => p.difficulty === 'medium').length).toBe(8);
+      expect(probs.filter((p) => p.difficulty === 'hard').length).toBe(4);
+    }
+
+    expect(ALL_PROBLEMS.length).toBe(390);
+    expect(ALL_ASSIGNMENTS.length).toBe(747);
+
+    // Safety invariant: ZERO unverified videos or docs may ever be mandatory
+    const badVideos = ALL_VIDEOS.filter((v) => v.isMandatory && v.verification?.verified !== true);
+    const badDocs = ALL_DOCS.filter((d) => d.isMandatory && d.verification?.verified !== true);
+    expect(badVideos.length).toBe(0);
+    expect(badDocs.length).toBe(0);
+  });
+
+  it('Hard Completion Gate blocks completing a module from watching videos & reading docs alone', () => {
+    const mod = MODULES_BY_ID['SDE-A01'];
+    const videos = VIDEOS_BY_MODULE['SDE-A01'];
+    const docs = DOCS_BY_MODULE['SDE-A01'];
+    const problems = PROBLEMS_BY_MODULE['SDE-A01'];
+    const assignments = ASSIGNMENTS_BY_MODULE['SDE-A01'];
+
+    const resProg: Record<string, ResourceProgress> = {};
+    for (const v of videos) {
+      resProg[`SDE-A01:video:${v.id}`] = {
+        id: `SDE-A01:video:${v.id}`,
+        userId: 'u1',
+        moduleId: 'SDE-A01',
+        resourceType: 'video',
+        resourceId: v.id,
+        completed: true,
+        minutesSpent: 60,
+        completedAt: new Date().toISOString(),
+      };
+    }
+    for (const d of docs) {
+      resProg[`SDE-A01:doc:${d.id}`] = {
+        id: `SDE-A01:doc:${d.id}`,
+        userId: 'u1',
+        moduleId: 'SDE-A01',
+        resourceType: 'doc',
+        resourceId: d.id,
+        completed: true,
+        minutesSpent: 30,
+        completedAt: new Date().toISOString(),
+      };
+    }
+    for (const ck of getAllConceptKeys(mod)) {
+      resProg[`SDE-A01:concept:${ck}`] = {
+        id: `SDE-A01:concept:${ck}`,
+        userId: 'u1',
+        moduleId: 'SDE-A01',
+        resourceType: 'concept',
+        resourceId: ck,
+        completed: true,
+        minutesSpent: 5,
+        completedAt: new Date().toISOString(),
+      };
+    }
+
+    const videosOnly = evaluateModuleGate({
+      module: mod,
+      videos,
+      docs,
+      problems,
+      assignments,
+      resourceProgress: resProg,
+      attempts: [],
+      submissions: {},
+      assessments: [],
+      notes: '',
+    });
+
+    expect(videosOnly.status).toBe('practice_locked');
+    expect(videosOnly.completionPct).toBeLessThan(40);
+    expect(videosOnly.missingRequirements.length).toBeGreaterThanOrEqual(4);
+
+    // Building bridge caps videos-only skill at 'Learning' (Proficiency 1)
+    const patchOnly = deriveSkillPatchFromGate('sde-a-01', videosOnly, undefined);
+    expect(patchOnly?.status).toBe('Learning');
+    expect(patchOnly?.proficiency).toBe(1);
+
+    // Now pass all 20 coding problems, Level 3+ assignment with evidence, 90% quiz, and >=20-char notes
+    const now = new Date().toISOString();
+    const attempts: ProblemAttempt[] = problems.map((p, i) => ({
+      id: `att-${i}`,
+      userId: 'u1',
+      problemId: p.id,
+      moduleId: 'SDE-A01',
+      attemptNumber: 1,
+      status: 'passed',
+      timeTakenMinutes: p.estimatedMinutes,
+      userComplexityAnswer: 'O(n) time, O(n) space',
+      personalNotes: 'Solved cleanly',
+      createdAt: now,
+    }));
+    const targetAss = assignments.find((a) => a.level >= mod.gateRules.requireAssignmentLevelMin)!;
+    const submissions: Record<string, LabSubmission> = {
+      [targetAss.id]: {
+        id: `sub-${targetAss.id}`,
+        userId: 'u1',
+        assignmentId: targetAss.id,
+        moduleId: 'SDE-A01',
+        githubUrl: 'https://github.com/fde/sde-a01-lab',
+        screenshotUrls: [],
+        notes: 'Full pytest coverage and type checks passed',
+        rubricScores: { Correctness: 100 },
+        totalScorePct: 95,
+        status: 'passed',
+        submittedAt: now,
+      },
+    };
+    const assessments: AssessmentResult[] = [
+      {
+        id: 'ass-1',
+        userId: 'u1',
+        moduleId: 'SDE-A01',
+        assessmentType: 'concept_quiz',
+        scorePct: 92,
+        passed: true,
+        weakTags: [],
+        feedbackNotes: 'Passed concept & edge-case check',
+        completedAt: now,
+      },
+    ];
+
+    const fullGate = evaluateModuleGate({
+      module: mod,
+      videos,
+      docs,
+      problems,
+      assignments,
+      resourceProgress: resProg,
+      attempts,
+      submissions,
+      assessments,
+      notes: 'Python fundamentals, typing, generators, and error handling verified with pytest.',
+    });
+
+    expect(fullGate.status).toBe('completed');
+    expect(fullGate.completionPct).toBe(100);
+    expect(fullGate.missingRequirements.length).toBe(0);
+
+    const patchFull = deriveSkillPatchFromGate(
+      'sde-a-01',
+      fullGate,
+      undefined,
+      submissions[targetAss.id],
+      assessments[0],
+      'Python fundamentals verified'
+    );
+    expect(patchFull?.status).toBe('Mastered');
+    expect(patchFull?.proficiency).toBe(5);
+  });
+
+  it('Weak Skill Detector flags repeated failures, slow solving, and low assessments', () => {
+    const mod = MODULES_BY_ID['SDE-A01'];
+    const p1 = PROBLEMS_BY_MODULE['SDE-A01'][0];
+    const p2 = PROBLEMS_BY_MODULE['SDE-A01'][1];
+    const now = new Date().toISOString();
+
+    const weak = detectWeakSkills({
+      userId: 'u1',
+      modules: [mod],
+      problems: [p1, p2],
+      attempts: [
+        { id: 'a1', userId: 'u1', problemId: p1.id, moduleId: 'SDE-A01', attemptNumber: 1, status: 'failed', timeTakenMinutes: p1.estimatedMinutes * 2, personalNotes: '', createdAt: now },
+        { id: 'a2', userId: 'u1', problemId: p1.id, moduleId: 'SDE-A01', attemptNumber: 2, status: 'failed', timeTakenMinutes: p1.estimatedMinutes * 2, personalNotes: '', createdAt: now },
+        { id: 'a3', userId: 'u1', problemId: p1.id, moduleId: 'SDE-A01', attemptNumber: 3, status: 'failed', timeTakenMinutes: p1.estimatedMinutes * 2, personalNotes: '', createdAt: now },
+      ],
+      submissions: {},
+      assessments: [
+        { id: 'q1', userId: 'u1', moduleId: 'SDE-A01', assessmentType: 'concept_quiz', scorePct: 60, passed: false, weakTags: ['internals'], feedbackNotes: '', completedAt: now },
+      ],
+      revisionSchedules: {},
+      nowIso: now,
+    });
+
+    const reasons = weak.map((w) => w.triggerReason);
+    expect(reasons).toContain('repeated_failures');
+    expect(reasons).toContain('slow_solving');
+    expect(reasons).toContain('low_assessment');
+  });
+
+  it('Revision Engine advances [1,3,7,14,30] to mastered on pass and steps back cleanly on fail', () => {
+    let sched = createInitialRevisionSchedule('u1', 'SDE-A01', '2026-12-01T00:00:00Z');
+    expect(sched.intervalDays).toBe(1);
+
+    // Pass 4 steps -> 3d, 7d, 14d, 30d
+    for (const expectedDays of [3, 7, 14, 30]) {
+      const res = recordRevisionOutcome({ schedule: sched, scorePct: 90, nowIso: '2026-12-02T00:00:00Z' });
+      expect(res.passed).toBe(true);
+      expect(res.schedule.intervalDays).toBe(expectedDays);
+      sched = res.schedule;
+    }
+
+    // Fail at step 4 (30d) -> drops by 2 to step 2 (7d), creates weakSkill + targetedTask
+    const failRes = recordRevisionOutcome({
+      schedule: sched,
+      scorePct: 65,
+      failedSubConcept: 'generators',
+      currentWeek: 5,
+      nowIso: '2026-12-10T00:00:00Z',
+    });
+    expect(failRes.passed).toBe(false);
+    expect(failRes.schedule.intervalStep).toBe(2);
+    expect(failRes.schedule.intervalDays).toBe(7);
+    expect(failRes.weakSkill?.triggerReason).toBe('failed_revision');
+    expect(failRes.targetedTask?.weekNumber).toBe(5);
+    expect(failRes.targetedTask?.isMandatory).toBe(true);
+
+    // Passing at step 4 graduates to mastered
+    const masterRes = recordRevisionOutcome({ schedule: sched, scorePct: 95, nowIso: '2026-12-12T00:00:00Z' });
+    expect(masterRes.schedule.status).toBe('mastered');
+  });
+
+  it('Weekly Scheduler blocks week completion with unfinished mandatory tasks and rolls behind tasks forward', () => {
+    const tasks: WeeklyLearningTask[] = [
+      { id: 't1', weekNumber: 1, moduleId: 'SDE-A01', taskType: 'watch', title: 'Python Basics', targetEntityId: 'e1', expectedHours: 8, actualHours: 0, isMandatory: true, completed: false },
+      { id: 't2', weekNumber: 1, moduleId: 'SDE-A01', taskType: 'lab', title: 'CLI Lab', targetEntityId: 'e2', expectedHours: 6, actualHours: 6, isMandatory: true, completed: true },
+      { id: 't3', weekNumber: 2, moduleId: 'SDE-A02', taskType: 'practice', title: 'TS Drills', targetEntityId: 'e3', expectedHours: 10, actualHours: 0, isMandatory: true, completed: false },
+    ];
+
+    const checkBefore = checkWeekCompletion(tasks, 1);
+    expect(checkBefore.allowed).toBe(false);
+    expect(checkBefore.unfinishedMandatory.length).toBe(1);
+
+    const { tasks: rolled, movedCount } = rescheduleBehindTasks(tasks, 2, 20);
+    expect(movedCount).toBe(1);
+    const movedTask = rolled.find((t) => t.id === 't1')!;
+    expect(movedTask.weekNumber).toBe(2);
+    expect(movedTask.rolledOverFromWeek).toBe(1);
+    expect(rolled.length).toBe(3); // Never deletes incomplete tasks
   });
 });

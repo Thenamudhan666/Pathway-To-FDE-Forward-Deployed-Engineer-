@@ -1,0 +1,4046 @@
+{
+  "batchMeta": {
+    "batchId": "09A",
+    "name": "CFP Discovery & Tech Comm",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "CFP-A01",
+      "CFP-A02",
+      "CFP-A03",
+      "CFP-A04",
+      "CFP-A05",
+      "CFP-A06",
+      "CFP-A07",
+      "CFP-A08",
+      "CFP-A09",
+      "CFP-B01",
+      "CFP-B02",
+      "CFP-B03",
+      "CFP-B04",
+      "CFP-B05",
+      "CFP-B06",
+      "CFP-B07",
+      "CFP-B08"
+    ]
+  },
+  "modules": [
+    {
+      "id": "CFP-A01",
+      "pdfCode": "CFP-A01",
+      "skillName": "Understanding Business Requirements",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Discovery",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Solving the wrong problem brilliantly is the #1 way FDE deployments fail to convert from pilot to production.",
+        "realWorldUsage": "Support automation discovery revealing 62% of handle time was ERP order lookup, not drafting email replies.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Understanding Business Requirements."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Understanding Business Requirements",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Understanding Business Requirements impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Understanding Business Requirements",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Understanding Business Requirements",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Solving the wrong problem brilliantly is the #1 way FDE deployments fail to convert from pilot to production",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A01"
+    },
+    {
+      "id": "CFP-A02",
+      "pdfCode": "CFP-A02",
+      "skillName": "Stakeholder Interviews",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Discovery",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Executives describe how a process SHOULD work; frontline operators reveal the messy spreadsheets and edge cases that actually run the business.",
+        "realWorldUsage": "Shadowing 6 billing specialists exposed 14 undocumented exception codes missed in the executive brief.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Stakeholder Interviews."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Stakeholder Interviews",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Stakeholder Interviews impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Stakeholder Interviews",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Stakeholder Interviews",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Executives describe how a process SHOULD work; frontline operators reveal the messy spreadsheets and edge cases that actually run the business",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A02"
+    },
+    {
+      "id": "CFP-A03",
+      "pdfCode": "CFP-A03",
+      "skillName": "Requirement Gathering",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Discovery",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Missing a single InfoSec or latency requirement late in development can derail an entire pilot.",
+        "realWorldUsage": "Catching an EU data-residency requirement in week 1 avoided a complete cloud region rebuild.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Requirement Gathering."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Requirement Gathering",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Requirement Gathering impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Requirement Gathering",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Requirement Gathering",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Missing a single InfoSec or latency requirement late in development can derail an entire pilot",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A03"
+    },
+    {
+      "id": "CFP-A04",
+      "pdfCode": "CFP-A04",
+      "skillName": "Problem Identification",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Analysis",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Great FDEs earn trust by telling clients when a simple SQL automation beats an expensive agent.",
+        "realWorldUsage": "Replacing a proposed multi-agent workflow with deterministic ETL + targeted RAG cut cost 80% and doubled reliability.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Problem Identification."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Problem Identification",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Problem Identification impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Problem Identification",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Problem Identification",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Enterprise AI Readiness Assessment"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Great FDEs earn trust by telling clients when a simple SQL automation beats an expensive agent",
+          "Executing client-ready deliverables inside Enterprise AI Readiness Assessment"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A04"
+    },
+    {
+      "id": "CFP-A05",
+      "pdfCode": "CFP-A05",
+      "skillName": "Root Cause Analysis (RCA)",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Analysis",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Putting an LLM on top of broken upstream data only accelerates bad outputs.",
+        "realWorldUsage": "Data audit revealed 40% of client Confluence pages were superseded policies causing contradictory RAG answers.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Root Cause Analysis (RCA)."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Root Cause Analysis (RCA)",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Root Cause Analysis (RCA) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Root Cause Analysis (RCA)",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Root Cause Analysis (RCA)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Putting an LLM on top of broken upstream data only accelerates bad outputs",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A05"
+    },
+    {
+      "id": "CFP-A06",
+      "pdfCode": "CFP-A06",
+      "skillName": "Business Process Mapping",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Workflow",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A02"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Visual swimlanes immediately expose where human-in-the-loop checkpoints and system integrations belong.",
+        "realWorldUsage": "As-Is/To-Be swimlane identified 3 manual email handoffs eliminated by an MCP-integrated approval agent.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Business Process Mapping."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Business Process Mapping",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Business Process Mapping impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Business Process Mapping",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Business Process Mapping",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Visual swimlanes immediately expose where human-in-the-loop checkpoints and system integrations belong",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A06"
+    },
+    {
+      "id": "CFP-A07",
+      "pdfCode": "CFP-A07",
+      "skillName": "Workflow Analysis",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Workflow",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Establishes the verifiable before/after metrics required to defend ROI at the QBR.",
+        "realWorldUsage": "Ticket taxonomy analysis showed top 6 intents represented 74% of volume, defining the exact Wave 1 scope.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Workflow Analysis."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Workflow Analysis",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Workflow Analysis impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Workflow Analysis",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Workflow Analysis",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Establishes the verifiable before/after metrics required to defend ROI at the QBR",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A07"
+    },
+    {
+      "id": "CFP-A08",
+      "pdfCode": "CFP-A08",
+      "skillName": "Technical Discovery",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Technical Alignment",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A03"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Surfaces deal-breaking network, SSO, or compliance blockers in week 1 instead of week 6.",
+        "realWorldUsage": "Uncovering PrivateLink-only egress requirements early allowed BYOC Terraform design before writing code.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Technical Discovery."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Technical Discovery",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Technical Discovery impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Technical Discovery",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Technical Discovery",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for End-to-End Client Deployment Simulation"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Surfaces deal-breaking network, SSO, or compliance blockers in week 1 instead of week 6",
+          "Executing client-ready deliverables inside End-to-End Client Deployment Simulation"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A08"
+    },
+    {
+      "id": "CFP-A09",
+      "pdfCode": "CFP-A09",
+      "skillName": "Requirement Documentation (PRDs)",
+      "pillar": "customer_facing",
+      "domain": "Customer Discovery",
+      "topic": "Documentation",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-A03",
+        "CFP-A06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Prevents scope creep and gives client executives and engineers one authoritative source of truth.",
+        "realWorldUsage": "Clear Non-Goals section prevented 3 mid-pilot feature detours and secured on-time UAT sign-off.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Requirement Documentation (PRDs)."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Requirement Documentation (PRDs)",
+          "Translating business ambiguity in Customer Discovery into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Requirement Documentation (PRDs) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Requirement Documentation (PRDs)",
+          "Customer Discovery",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Requirement Documentation (PRDs)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Client Problem-to-Solution Case Study"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Prevents scope creep and gives client executives and engineers one authoritative source of truth",
+          "Executing client-ready deliverables inside Client Problem-to-Solution Case Study"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-A09"
+    },
+    {
+      "id": "CFP-B01",
+      "pdfCode": "CFP-B01",
+      "skillName": "Explaining Complex Technical Concepts",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Translation",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Executives fund systems they understand and trust; jargon creates suspicion and stalls sign-offs.",
+        "realWorldUsage": "Explaining precision vs recall as \"false alarms vs missed fraud\" unlocked immediate risk threshold sign-off.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Explaining Complex Technical Concepts."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Explaining Complex Technical Concepts",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Explaining Complex Technical Concepts impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Explaining Complex Technical Concepts",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Explaining Complex Technical Concepts",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Executives fund systems they understand and trust; jargon creates suspicion and stalls sign-offs",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B01"
+    },
+    {
+      "id": "CFP-B02",
+      "pdfCode": "CFP-B02",
+      "skillName": "Technical Presentations",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Presentations",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Busy client leaders scan slide titles; weak decks waste critical steering-committee minutes.",
+        "realWorldUsage": "Action-titled QBR deck showing verified pilot ROI secured 3x expansion budget in a 15-minute meeting.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Technical Presentations."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Technical Presentations",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Technical Presentations impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Technical Presentations",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Technical Presentations",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Busy client leaders scan slide titles; weak decks waste critical steering-committee minutes",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B02"
+    },
+    {
+      "id": "CFP-B03",
+      "pdfCode": "CFP-B03",
+      "skillName": "Architecture Presentations",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Presentations",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B02",
+        "SDE-E07"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Winning ARB and CISO approval is the primary technical gate to enterprise production.",
+        "realWorldUsage": "Presenting clear data-flow trust boundaries and zero-retention API contracts cleared InfoSec in 1 review cycle.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Architecture Presentations."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Architecture Presentations",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Architecture Presentations impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Architecture Presentations",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Architecture Presentations",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Secure Enterprise AI Architecture"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Winning ARB and CISO approval is the primary technical gate to enterprise production",
+          "Executing client-ready deliverables inside Secure Enterprise AI Architecture"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B03"
+    },
+    {
+      "id": "CFP-B04",
+      "pdfCode": "CFP-B04",
+      "skillName": "Documentation",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Writing",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [],
+      "overview": {
+        "whyItMattersForFDE": "Strong documentation enables clean post-deployment handoff so the client team can operate without permanent FDE dependency.",
+        "realWorldUsage": "Comprehensive incident runbook reduced client L1 escalation tickets by 70% post-handoff.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Documentation."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Documentation",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Documentation impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Documentation",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Documentation",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for End-to-End Client Deployment Simulation"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Strong documentation enables clean post-deployment handoff so the client team can operate without permanent FDE dependency",
+          "Executing client-ready deliverables inside End-to-End Client Deployment Simulation"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B04"
+    },
+    {
+      "id": "CFP-B05",
+      "pdfCode": "CFP-B05",
+      "skillName": "Technical Writing (BLUF)",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Writing",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Executives read the first 3 lines of every email/Slack message; burying risks or asks creates misalignment.",
+        "realWorldUsage": "Crisp Friday BLUF updates kept VP sponsors aligned and surfaced a blocked VPN ticket 2 weeks early.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Technical Writing (BLUF)."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Technical Writing (BLUF)",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Technical Writing (BLUF) impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Technical Writing (BLUF)",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Technical Writing (BLUF)",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for End-to-End Client Deployment Simulation"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Executives read the first 3 lines of every email/Slack message; burying risks or asks creates misalignment",
+          "Executing client-ready deliverables inside End-to-End Client Deployment Simulation"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B05"
+    },
+    {
+      "id": "CFP-B06",
+      "pdfCode": "CFP-B06",
+      "skillName": "Client Demonstrations",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Demos",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Live demos are the inflection point that builds champion momentum and wins pilot/GA approvals.",
+        "realWorldUsage": "Pre-recorded fallback clip saved a boardroom demo when corporate guest Wi-Fi blocked WebSockets.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Client Demonstrations."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Client Demonstrations",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Client Demonstrations impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Client Demonstrations",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Client Demonstrations",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for Production-Grade AI SaaS Platform"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Live demos are the inflection point that builds champion momentum and wins pilot/GA approvals",
+          "Executing client-ready deliverables inside Production-Grade AI SaaS Platform"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B06"
+    },
+    {
+      "id": "CFP-B07",
+      "pdfCode": "CFP-B07",
+      "skillName": "Executive Communication",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Leadership",
+      "priority": "Must Learn",
+      "category": "non_coding",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "FDEs regularly brief VPs, CTOs, and CFOs to unblock resources, budgets, and organizational friction.",
+        "realWorldUsage": "Presenting a 2-option trade-off memo turned an angry delay escalation into an approved scope trim.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Executive Communication."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Executive Communication",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Executive Communication impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Executive Communication",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Executive Communication",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for AI Transformation Proposal"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "FDEs regularly brief VPs, CTOs, and CFOs to unblock resources, budgets, and organizational friction",
+          "Executing client-ready deliverables inside AI Transformation Proposal"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B07"
+    },
+    {
+      "id": "CFP-B08",
+      "pdfCode": "CFP-B08",
+      "skillName": "Meeting Management",
+      "pillar": "customer_facing",
+      "domain": "Technical Communication",
+      "topic": "Facilitation",
+      "priority": "Should Learn",
+      "category": "non_coding",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "CFP-B05"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Protects scarce engineering build hours and keeps multi-stakeholder client meetings decisive.",
+        "realWorldUsage": "Using a visible Parking Lot doc cut weekly client syncs from 60 rambling minutes to 25 decisive minutes.",
+        "expectedOutcome": "Consistently drive measurable client alignment, signed scope/UAT gates, and executive trust using Meeting Management."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core principles and deliverables of Meeting Management",
+          "Translating business ambiguity in Technical Communication into measurable engineering outcomes",
+          "Aligning technical constraints with executive priorities"
+        ],
+        "internals": [
+          "How Meeting Management impacts downstream architecture, cost, and timeline trade-offs",
+          "Stakeholder incentive structures and decision-making mechanics in enterprise engagements"
+        ],
+        "terminology": [
+          "Meeting Management",
+          "Technical Communication",
+          "Scope boundaries & non-goals",
+          "Success metric (KPI / ROI)",
+          "Risk register & mitigation"
+        ],
+        "patterns": [
+          "Structured BLUF (Bottom Line Up Front) framing for Meeting Management",
+          "Explicit In-Scope vs Out-of-Scope documentation before committing engineering hours",
+          "Phase 1 pilot scoping with measurable exit criteria"
+        ],
+        "advanced": [
+          "Handling executive pushback and unrealistic deadlines while preserving trust",
+          "Multi-stakeholder alignment across IT Security, Legal, Ops, and Engineering"
+        ],
+        "productionConsiderations": [
+          "Documenting client technical dependencies on Day 1",
+          "Maintaining verifiable audit artifacts and rollback plans for End-to-End Client Deployment Simulation"
+        ],
+        "commonMistakes": [
+          "Saying yes to unvetted scope or autonomous risky actions without human approval gates",
+          "Presenting implementation syntax instead of quantified business impact"
+        ],
+        "realWorldApplications": [
+          "Protects scarce engineering build hours and keeps multi-stakeholder client meetings decisive",
+          "Executing client-ready deliverables inside End-to-End Client Deployment Simulation"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": true,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-CFP-B08"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-CFP-A01-1",
+      "moduleId": "CFP-A01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A01-2",
+      "moduleId": "CFP-A01",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A02-1",
+      "moduleId": "CFP-A02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A02-2",
+      "moduleId": "CFP-A02",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A03-1",
+      "moduleId": "CFP-A03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A03-2",
+      "moduleId": "CFP-A03",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A04-1",
+      "moduleId": "CFP-A04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A04-2",
+      "moduleId": "CFP-A04",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A05-1",
+      "moduleId": "CFP-A05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A05-2",
+      "moduleId": "CFP-A05",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A06-1",
+      "moduleId": "CFP-A06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A06-2",
+      "moduleId": "CFP-A06",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A07-1",
+      "moduleId": "CFP-A07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A07-2",
+      "moduleId": "CFP-A07",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A08-1",
+      "moduleId": "CFP-A08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A08-2",
+      "moduleId": "CFP-A08",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A09-1",
+      "moduleId": "CFP-A09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "How To Talk To Users | Startup School",
+      "instructorOrOrg": "Y Combinator",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Stakeholder discovery interviews",
+        "Non-leading questions",
+        "Problem validation",
+        "Root pain discovery"
+      ],
+      "chapters": [],
+      "whyRecommended": "Essential playbook for FDE client discovery calls — uncovering real operational workflows instead of pitching.",
+      "takeaways": [
+        "Run structured discovery interviews focused on concrete historical pain and measurable impact"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-A09-2",
+      "moduleId": "CFP-A09",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B01-1",
+      "moduleId": "CFP-B01",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B02-1",
+      "moduleId": "CFP-B02",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B03-1",
+      "moduleId": "CFP-B03",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B04-1",
+      "moduleId": "CFP-B04",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B05-1",
+      "moduleId": "CFP-B05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B06-1",
+      "moduleId": "CFP-B06",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B07-1",
+      "moduleId": "CFP-B07",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-CFP-B08-1",
+      "moduleId": "CFP-B08",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Continuous discovery: A tactical deep dive with Teresa Torres",
+      "instructorOrOrg": "Teresa Torres (Dovetail)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4wkWVlPcSmQ",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Opportunity Solution Trees",
+        "Workflow mapping",
+        "Scoping",
+        "Continuous customer feedback loops"
+      ],
+      "chapters": [],
+      "whyRecommended": "Actionable visual methodology for mapping messy client goals into scoped technical opportunities.",
+      "takeaways": [
+        "Translate ambiguous executive goals into Opportunity Solution Trees and tight pilot scopes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-CFP-A01-1",
+      "moduleId": "CFP-A01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A02-1",
+      "moduleId": "CFP-A02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A03-1",
+      "moduleId": "CFP-A03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A04-1",
+      "moduleId": "CFP-A04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A05-1",
+      "moduleId": "CFP-A05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A06-1",
+      "moduleId": "CFP-A06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A07-1",
+      "moduleId": "CFP-A07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A08-1",
+      "moduleId": "CFP-A08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-A09-1",
+      "moduleId": "CFP-A09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B01-1",
+      "moduleId": "CFP-B01",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B01-2",
+      "moduleId": "CFP-B01",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B02-1",
+      "moduleId": "CFP-B02",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B02-2",
+      "moduleId": "CFP-B02",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B03-1",
+      "moduleId": "CFP-B03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B03-2",
+      "moduleId": "CFP-B03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B04-1",
+      "moduleId": "CFP-B04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B04-2",
+      "moduleId": "CFP-B04",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B05-1",
+      "moduleId": "CFP-B05",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B05-2",
+      "moduleId": "CFP-B05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B06-1",
+      "moduleId": "CFP-B06",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B06-2",
+      "moduleId": "CFP-B06",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B07-1",
+      "moduleId": "CFP-B07",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B07-2",
+      "moduleId": "CFP-B07",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B08-1",
+      "moduleId": "CFP-B08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Technical Writing Courses (One & Two)",
+      "authorOrOrg": "Google Developers",
+      "resourceType": "guide",
+      "url": "https://developers.google.com/tech-writing",
+      "relevantSections": [
+        "Clear Technical Prose",
+        "Audience Analysis",
+        "Self-Editing",
+        "Large Documents"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write crisp BLUF executive summaries, PRDs, ADRs, SOWs, and runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-CFP-B08-2",
+      "moduleId": "CFP-B08",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "The C4 Model for Visualising Software Architecture",
+      "authorOrOrg": "Simon Brown",
+      "resourceType": "handbook",
+      "url": "https://c4model.com/",
+      "relevantSections": [
+        "Context",
+        "Containers",
+        "Components",
+        "Code",
+        "Notation"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Draw executive-ready and engineer-ready architecture diagrams with clear boundaries.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-GOOGLE-TW",
+      "moduleIds": [
+        "CFP-B04",
+        "CFP-B05",
+        "CFP-A09",
+        "ARCH-20"
+      ],
+      "title": "Google Technical Writing One & Two",
+      "provider": "Google Developers",
+      "instructor": "Google Technical Writing Team",
+      "url": "https://developers.google.com/tech-writing",
+      "pricing": "free",
+      "estimatedHours": null,
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "offersCertificate": false,
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "problemSets": [],
+  "problems": [],
+  "assignments": [
+    {
+      "id": "ASG-CFPA01-L2",
+      "moduleId": "CFP-A01",
+      "level": 2,
+      "title": "Understanding Business Requirements Client Deliverable & Artifact",
+      "description": "VP says \"Put GPT on our website\" — uncover the real KPI in 15 minutes without pitching any technology. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "1-page PRD with quantified KPI baseline, explicit non-goals, and MoSCoW prioritization.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA01-L4",
+      "moduleId": "CFP-A01",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Understanding Business Requirements)",
+      "description": "Simulate presenting your Understanding Business Requirements deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA02-L2",
+      "moduleId": "CFP-A02",
+      "level": 2,
+      "title": "Stakeholder Interviews Client Deliverable & Artifact",
+      "description": "Interview a skeptical claims adjuster and a VP of Ops in back-to-back 15-min calls and reconcile conflicting priorities. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Structured interview guide + synthesized pain-point matrix separating executive goals from operator bottlenecks.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA02-L4",
+      "moduleId": "CFP-A02",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Stakeholder Interviews)",
+      "description": "Simulate presenting your Stakeholder Interviews deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA03-L2",
+      "moduleId": "CFP-A03",
+      "level": 2,
+      "title": "Requirement Gathering Client Deliverable & Artifact",
+      "description": "Extract hidden NFRs (PII handling, SSO, peak concurrency) from a 10-minute product manager conversation. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Complete Functional + Non-Functional Requirements table signed off by business and IT leads.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA03-L4",
+      "moduleId": "CFP-A03",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Requirement Gathering)",
+      "description": "Simulate presenting your Requirement Gathering deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA04-L2",
+      "moduleId": "CFP-A04",
+      "level": 2,
+      "title": "Problem Identification Client Deliverable & Artifact",
+      "description": "Triage 5 client feature ideas in 10 minutes into \"Non-AI Automation\", \"High-ROI AI\", and \"Low-ROI Distraction\". Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Problem statement doc clearly linking pain point, frequency, dollar impact, and why AI is justified.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA04-L4",
+      "moduleId": "CFP-A04",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Problem Identification)",
+      "description": "Simulate presenting your Problem Identification deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA05-L2",
+      "moduleId": "CFP-A05",
+      "level": 2,
+      "title": "Root Cause Analysis (RCA) Client Deliverable & Artifact",
+      "description": "Client complains \"our internal search is broken\" — diagnose whether root cause is stale docs, permissions, or search UX. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Data-backed RCA memo with prioritized upstream fixes vs AI layer mitigations.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA05-L4",
+      "moduleId": "CFP-A05",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Root Cause Analysis (RCA))",
+      "description": "Simulate presenting your Root Cause Analysis (RCA) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA06-L2",
+      "moduleId": "CFP-A06",
+      "level": 2,
+      "title": "Business Process Mapping Client Deliverable & Artifact",
+      "description": "Map a client vendor-invoice approval process live on a whiteboard during discovery. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean As-Is & To-Be swimlane diagram with cycle-time deltas and explicit HITL decision gates.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA06-L4",
+      "moduleId": "CFP-A06",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Business Process Mapping)",
+      "description": "Simulate presenting your Business Process Mapping deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA07-L2",
+      "moduleId": "CFP-A07",
+      "level": 2,
+      "title": "Workflow Analysis Client Deliverable & Artifact",
+      "description": "Audit 50 real support tickets and quantify rework rate, median resolution time, and automation ceiling. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Quantified workflow baseline table with volume, handle time, error rate, and automation target.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA07-L4",
+      "moduleId": "CFP-A07",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Workflow Analysis)",
+      "description": "Simulate presenting your Workflow Analysis deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA08-L2",
+      "moduleId": "CFP-A08",
+      "level": 2,
+      "title": "Technical Discovery Client Deliverable & Artifact",
+      "description": "Lead a 20-minute technical discovery call with a client CISO and Principal Infra Engineer. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Completed 20-item Technical & InfoSec Discovery workbook with zero unresolved critical blockers.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA08-L4",
+      "moduleId": "CFP-A08",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Technical Discovery)",
+      "description": "Simulate presenting your Technical Discovery deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA09-L2",
+      "moduleId": "CFP-A09",
+      "level": 2,
+      "title": "Requirement Documentation (PRDs) Client Deliverable & Artifact",
+      "description": "Turn chaotic 45-minute discovery notes into a crisp 2-page PRD within 30 minutes. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "1–2 page PRD with baseline KPI, explicit Non-Goals, MoSCoW list, and measurable pilot exit criteria.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPA09-L4",
+      "moduleId": "CFP-A09",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Requirement Documentation (PRDs))",
+      "description": "Simulate presenting your Requirement Documentation (PRDs) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB01-L2",
+      "moduleId": "CFP-B01",
+      "level": 2,
+      "title": "Explaining Complex Technical Concepts Client Deliverable & Artifact",
+      "description": "Explain why RAG with ACLs + evals beats fine-tuning for a CFO in 90 seconds with zero buzzwords. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Recorded 2-minute explanation scored clear, accurate, and jargon-free by a non-technical reviewer.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB01-L4",
+      "moduleId": "CFP-B01",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Explaining Complex Technical Concepts)",
+      "description": "Simulate presenting your Explaining Complex Technical Concepts deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB02-L2",
+      "moduleId": "CFP-B02",
+      "level": 2,
+      "title": "Technical Presentations Client Deliverable & Artifact",
+      "description": "Build and deliver a 6-slide executive readout with action titles in 5 minutes flat. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "6-slide deck using exclusively action titles, visual evidence, and clear decision asks.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB02-L4",
+      "moduleId": "CFP-B02",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Technical Presentations)",
+      "description": "Simulate presenting your Technical Presentations deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB03-L2",
+      "moduleId": "CFP-B03",
+      "level": 2,
+      "title": "Architecture Presentations Client Deliverable & Artifact",
+      "description": "Defend a Secure Enterprise AI C4 architecture under 10 minutes of rapid-fire CISO questioning. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "C4 walkthrough + defense of 5 security/resilience/cost questions without hand-waving.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB03-L4",
+      "moduleId": "CFP-B03",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Architecture Presentations)",
+      "description": "Simulate presenting your Architecture Presentations deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB04-L2",
+      "moduleId": "CFP-B04",
+      "level": 2,
+      "title": "Documentation Client Deliverable & Artifact",
+      "description": "Have another engineer deploy and troubleshoot your service using ONLY your README and RUNBOOK. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Zero-gap README + RUNBOOK + ADR pack passing a fresh-clone verification.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB04-L4",
+      "moduleId": "CFP-B04",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Documentation)",
+      "description": "Simulate presenting your Documentation deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB05-L2",
+      "moduleId": "CFP-B05",
+      "level": 2,
+      "title": "Technical Writing (BLUF) Client Deliverable & Artifact",
+      "description": "Write a <150-word post-meeting BLUF recap containing Status, Decisions, Risks, and Action Items (owner + date). Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "<150-word BLUF recap email with explicit owner + due date on every action item.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB05-L4",
+      "moduleId": "CFP-B05",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Technical Writing (BLUF))",
+      "description": "Simulate presenting your Technical Writing (BLUF) deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB06-L2",
+      "moduleId": "CFP-B06",
+      "level": 2,
+      "title": "Client Demonstrations Client Deliverable & Artifact",
+      "description": "5-minute live demo where Wi-Fi drops at minute 3 — recover smoothly in <15 seconds using backup recording/local fallback. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Recorded 5-min Loom demo telling a user workflow story + verified offline fallback plan.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB06-L4",
+      "moduleId": "CFP-B06",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Client Demonstrations)",
+      "description": "Simulate presenting your Client Demonstrations deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB07-L2",
+      "moduleId": "CFP-B07",
+      "level": 2,
+      "title": "Executive Communication Client Deliverable & Artifact",
+      "description": "Deliver a 2-minute red-status escalation to a VP explaining a 1-week delay and presenting 2 concrete options with a recommendation. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Executive memo framing problem, impact, 2–3 concrete options, and a decisive recommendation.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB07-L4",
+      "moduleId": "CFP-B07",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Executive Communication)",
+      "description": "Simulate presenting your Executive Communication deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB08-L2",
+      "moduleId": "CFP-B08",
+      "level": 2,
+      "title": "Meeting Management Client Deliverable & Artifact",
+      "description": "Facilitate a 15-minute scope alignment call where two stakeholders try to derail into unrelated feature requests. Deliver a concise, executive-ready artifact.",
+      "requirements": [
+        "Executive-ready BLUF summary in plain business language",
+        "Explicit scope boundaries, trade-offs, and quantified metrics/ROI",
+        "Concrete architecture/workflow diagram or structured decision matrix"
+      ],
+      "expectedOutput": "1–2 page structured Markdown/PDF deliverable (PRD, SOW, ADR, C4 diagram, or ROI model).",
+      "constraints": [
+        "Avoid jargon walls; make every recommendation measurable and testable"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Agenda template + timeboxed facilitation + BLUF follow-up sent within 2 hours.",
+        "Ready to hand directly to a client VP or CISO"
+      ],
+      "requiredEvidenceTypes": [
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Clarity & business alignment",
+          "maxPoints": 50,
+          "passingStandard": "Executive-ready framing with quantified impact"
+        },
+        {
+          "criterion": "Technical rigor & scope discipline",
+          "maxPoints": 50,
+          "passingStandard": "Explicit constraints, risks, and rollback/pilot boundaries"
+        }
+      ]
+    },
+    {
+      "id": "ASG-CFPB08-L4",
+      "moduleId": "CFP-B08",
+      "level": 4,
+      "title": "Live Client Simulation & 5-Minute Executive Pitch (Meeting Management)",
+      "description": "Simulate presenting your Meeting Management deliverable to a skeptical non-technical executive, handle 3 live pushback objections, and record a 5-minute unedited walkthrough.",
+      "requirements": [
+        "5-minute unedited Loom/OBS video or written Q&A defense",
+        "Addresses timeline, cost, security, and failure-mode pushback",
+        "Post-session reflection notes"
+      ],
+      "expectedOutput": "Recorded 5-minute walkthrough link + objection-handling log.",
+      "constraints": [
+        "Focus on business time/money saved and safe Phase 1 rollout, not raw code syntax"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Stays within 5 minutes with clear narrative arc",
+        "Diplomatically defends safe scope and measurable pilot exit gates"
+      ],
+      "requiredEvidenceTypes": [
+        "document",
+        "video_demo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Executive communication & composure",
+          "maxPoints": 50,
+          "passingStandard": "Clear, persuasive, non-defensive responses"
+        },
+        {
+          "criterion": "Actionable delivery plan",
+          "maxPoints": 50,
+          "passingStandard": "Concrete Day-1 dependencies and success criteria"
+        }
+      ]
+    }
+  ]
+}

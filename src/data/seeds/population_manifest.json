@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceDocument": "AI Career Workshops Evaluation.pdf",
+  "lastUpdated": "2026-12-24",
+  "totals": {
+    "skills": 371,
+    "projects": 37,
+    "readinessCompetencies": 20,
+    "populated_verified": 371,
+    "draft_unverified": 0,
+    "unpopulated": 0
+  },
+  "pillars": {
+    "sde": {
+      "total": 89,
+      "populated_verified": 89,
+      "draft_unverified": 0,
+      "unpopulated": 0,
+      "batches": [
+        2,
+        3,
+        4
+      ]
+    },
+    "ai_solutionist": {
+      "total": 169,
+      "populated_verified": 169,
+      "draft_unverified": 0,
+      "unpopulated": 0,
+      "batches": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "customer_facing": {
+      "total": 55,
+      "populated_verified": 55,
+      "draft_unverified": 0,
+      "unpopulated": 0,
+      "batches": [
+        9
+      ]
+    },
+    "ai_systems_mlops": {
+      "total": 23,
+      "populated_verified": 23,
+      "draft_unverified": 0,
+      "unpopulated": 0,
+      "batches": [
+        10
+      ]
+    },
+    "solutions_architecture": {
+      "total": 20,
+      "populated_verified": 20,
+      "draft_unverified": 0,
+      "unpopulated": 0,
+      "batches": [
+        10
+      ]
+    },
+    "ai_consulting": {
+      "total": 15,
+      "populated_verified": 15,
+      "draft_unverified": 0,
+      "unpopulated": 0,
+      "batches": [
+        10
+      ]
+    }
+  },
+  "batches": [
+    {
+      "id": 1,
+      "name": "SDE Core Foundations",
+      "status": "complete"
+    },
+    {
+      "id": 2,
+      "name": "SDE Prog Foundations Rest",
+      "status": "complete"
+    },
+    {
+      "id": 3,
+      "name": "SDE Frontend Engineering",
+      "status": "complete"
+    },
+    {
+      "id": 4,
+      "name": "SDE DSA & Problem Solving",
+      "status": "complete"
+    },
+    {
+      "id": 5,
+      "name": "SDE Databases & SQL",
+      "status": "complete"
+    },
+    {
+      "id": 6,
+      "name": "SDE Backend Engineering",
+      "status": "complete"
+    },
+    {
+      "id": 7,
+      "name": "SDE Software Architecture",
+      "status": "complete"
+    },
+    {
+      "id": 8,
+      "name": "SDE Production Engineering Rest",
+      "status": "complete"
+    },
+    {
+      "id": 9,
+      "name": "AI Math & ML Part 1",
+      "status": "complete"
+    },
+    {
+      "id": 10,
+      "name": "AI Math & ML Part 2",
+      "status": "complete"
+    },
+    {
+      "id": 11,
+      "name": "AI Deep Learning",
+      "status": "complete"
+    },
+    {
+      "id": 12,
+      "name": "AI GenAI & LLMs Part 1",
+      "status": "complete"
+    },
+    {
+      "id": 13,
+      "name": "AI GenAI & LLMs Part 2",
+      "status": "complete"
+    },
+    {
+      "id": 14,
+      "name": "AI CV & Multimodal",
+      "status": "complete"
+    },
+    {
+      "id": 15,
+      "name": "AI RAG & Vector DBs Part 1",
+      "status": "complete"
+    },
+    {
+      "id": 16,
+      "name": "AI RAG & Vector DBs Part 2",
+      "status": "complete"
+    },
+    {
+      "id": 17,
+      "name": "AI Eval & Reliability",
+      "status": "complete"
+    },
+    {
+      "id": 18,
+      "name": "AI Agentic Engineering Part 1",
+      "status": "complete"
+    },
+    {
+      "id": 19,
+      "name": "AI Agentic Engineering Part 2",
+      "status": "complete"
+    },
+    {
+      "id": 20,
+      "name": "AI Agentic Frameworks",
+      "status": "complete"
+    },
+    {
+      "id": 21,
+      "name": "Model Context Protocol (MCP)",
+      "status": "complete"
+    },
+    {
+      "id": 22,
+      "name": "AI App Engineering",
+      "status": "complete"
+    },
+    {
+      "id": 23,
+      "name": "CFP Discovery & Tech Comm",
+      "status": "complete"
+    },
+    {
+      "id": 24,
+      "name": "CFP Scoping & Consulting",
+      "status": "complete"
+    },
+    {
+      "id": 25,
+      "name": "CFP Delivery & Professional",
+      "status": "complete"
+    },
+    {
+      "id": 26,
+      "name": "MLOps Part 1",
+      "status": "complete"
+    },
+    {
+      "id": 27,
+      "name": "MLOps Part 2",
+      "status": "complete"
+    },
+    {
+      "id": 28,
+      "name": "Solutions Architecture",
+      "status": "complete"
+    },
+    {
+      "id": 29,
+      "name": "AI Consulting",
+      "status": "complete"
+    }
+  ]
+}

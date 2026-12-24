@@ -1,0 +1,4442 @@
+{
+  "batchMeta": {
+    "batchId": "04C",
+    "name": "SDE Production Engineering Rest",
+    "lastCheckedAt": "2026-12-24",
+    "moduleIds": [
+      "SDE-F02",
+      "SDE-F03",
+      "SDE-F04",
+      "SDE-F05",
+      "SDE-F08",
+      "SDE-F09",
+      "SDE-F10",
+      "SDE-F11",
+      "SDE-F12",
+      "SDE-F13",
+      "SDE-F14",
+      "SDE-F15",
+      "SDE-F16",
+      "SDE-F17",
+      "SDE-F18",
+      "SDE-F19"
+    ]
+  },
+  "modules": [
+    {
+      "id": "SDE-F02",
+      "pdfCode": "SDE-F02",
+      "skillName": "GitHub Actions",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "CI/CD",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Provides repeatable, auditable delivery pipelines from day one of every FDE engagement.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate GitHub Actions in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of GitHub Actions",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How GitHub Actions handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "GitHub Actions",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for GitHub Actions"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating GitHub Actions reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F02"
+    },
+    {
+      "id": "SDE-F03",
+      "pdfCode": "SDE-F03",
+      "skillName": "CI/CD Pipelines",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "CI/CD",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F02",
+        "SDE-F04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Lets FDEs ship multiple safe client fixes per day without manual SSH heroics or broken production deploys.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Automated ML Deployment Pipeline.",
+        "expectedOutcome": "Operate CI/CD Pipelines in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of CI/CD Pipelines",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How CI/CD Pipelines handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "CI/CD Pipelines",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for CI/CD Pipelines"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating CI/CD Pipelines reliably for Automated ML Deployment Pipeline",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F03"
+    },
+    {
+      "id": "SDE-F04",
+      "pdfCode": "SDE-F04",
+      "skillName": "Docker",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Containers",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Guarantees identical execution from FDE laptop to client VPC — eliminating \"works on my machine\" failures.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Docker in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Docker",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Docker handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Docker",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Docker"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Docker reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F04"
+    },
+    {
+      "id": "SDE-F05",
+      "pdfCode": "SDE-F05",
+      "skillName": "Kubernetes",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Orchestration",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F04",
+        "SDE-F06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise BYOC deployments overwhelmingly target EKS, GKE, or AKS clusters; FDEs must deploy and troubleshoot K8s confidently.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Kubernetes in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Kubernetes",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Kubernetes handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Kubernetes",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Kubernetes"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Kubernetes reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F05"
+    },
+    {
+      "id": "SDE-F08",
+      "pdfCode": "SDE-F08",
+      "skillName": "Infrastructure as Code (IaC)",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Cloud Infra",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F06"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Enterprise clients demand repeatable dev/staging/prod provisioning and clean handoff repositories.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Cloud Architecture.",
+        "expectedOutcome": "Operate Infrastructure as Code (IaC) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Infrastructure as Code (IaC)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Infrastructure as Code (IaC) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Infrastructure as Code (IaC)",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Infrastructure as Code (IaC)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Infrastructure as Code (IaC) reliably for Enterprise Cloud Architecture",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F08"
+    },
+    {
+      "id": "SDE-F09",
+      "pdfCode": "SDE-F09",
+      "skillName": "Terraform",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Cloud Infra",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F08"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Industry standard for provisioning client AWS/GCP/Azure VPCs, managed Postgres, IAM roles, and ECS/K8s clusters.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Cloud Architecture.",
+        "expectedOutcome": "Operate Terraform in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Terraform",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Terraform handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Terraform",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Terraform"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Terraform reliably for Enterprise Cloud Architecture",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F09"
+    },
+    {
+      "id": "SDE-F10",
+      "pdfCode": "SDE-F10",
+      "skillName": "Cloud Deployment",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Cloud Infra",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F04",
+        "SDE-F09"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "An FDE does not stop at localhost — shipping live, TLS-hardened cloud deployments is a core readiness gate.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Cloud-Native Application.",
+        "expectedOutcome": "Operate Cloud Deployment in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Cloud Deployment",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Cloud Deployment handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Cloud Deployment",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Cloud Deployment"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Cloud Deployment reliably for Cloud-Native Application",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F10"
+    },
+    {
+      "id": "SDE-F11",
+      "pdfCode": "SDE-F11",
+      "skillName": "Logging (Structured)",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Observability",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Unstructured print statements are useless at 2 AM during a live client outage.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production Monitoring Platform.",
+        "expectedOutcome": "Operate Logging (Structured) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Logging (Structured)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Logging (Structured) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Logging (Structured)",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Logging (Structured)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Logging (Structured) reliably for Production Monitoring Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F11"
+    },
+    {
+      "id": "SDE-F12",
+      "pdfCode": "SDE-F12",
+      "skillName": "Monitoring",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Observability",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F11"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "FDEs must spot latency regressions, error spikes, and cost anomalies BEFORE the client calls.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production Monitoring Platform.",
+        "expectedOutcome": "Operate Monitoring in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Monitoring",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Monitoring handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Monitoring",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Monitoring"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Monitoring reliably for Production Monitoring Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F12"
+    },
+    {
+      "id": "SDE-F13",
+      "pdfCode": "SDE-F13",
+      "skillName": "Observability & OpenTelemetry (OTel)",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Observability",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F11",
+        "SDE-F12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Essential for isolating which exact hop (retrieval, reranker, LLM, or client ERP) caused a 12-second response.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production Monitoring Platform.",
+        "expectedOutcome": "Operate Observability & OpenTelemetry (OTel) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Observability & OpenTelemetry (OTel)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Observability & OpenTelemetry (OTel) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Observability & OpenTelemetry (OTel)",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Observability & OpenTelemetry (OTel)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Observability & OpenTelemetry (OTel) reliably for Production Monitoring Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F13"
+    },
+    {
+      "id": "SDE-F14",
+      "pdfCode": "SDE-F14",
+      "skillName": "Unit Testing",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Quality Assurance",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "beginner",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-A01"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Gives FDEs speed AND confidence to refactor rapidly during high-velocity client pilots.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Scalable REST API Platform.",
+        "expectedOutcome": "Operate Unit Testing in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Unit Testing",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Unit Testing",
+          "How Unit Testing integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Unit Testing",
+          "Production Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Scalable REST API Platform",
+          "Fast, isolated tests validating business rules, edge cases, schema parsers, and pure functions using pytest/vitest with clear Arrange-Act-As"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F14"
+    },
+    {
+      "id": "SDE-F15",
+      "pdfCode": "SDE-F15",
+      "skillName": "Integration Testing",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Quality Assurance",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F14",
+        "SDE-F04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Catches real SQL migration, RLS policy, transaction, and serialization bugs that unit mocks miss.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Authentication System.",
+        "expectedOutcome": "Operate Integration Testing in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Integration Testing",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Integration Testing",
+          "How Integration Testing integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Integration Testing",
+          "Production Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Enterprise Authentication System",
+          "Testing real service interactions against ephemeral Postgres, Redis, and queue containers rather than brittle mocks."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F15"
+    },
+    {
+      "id": "SDE-F16",
+      "pdfCode": "SDE-F16",
+      "skillName": "End-to-End Testing (Playwright)",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Quality Assurance",
+      "priority": "Should Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-D05",
+        "SDE-F15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Guarantees login, document upload, streaming chat, and HITL approvals never silently break before a client demo.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production-Grade AI SaaS Platform.",
+        "expectedOutcome": "Operate End-to-End Testing (Playwright) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of End-to-End Testing (Playwright)",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of End-to-End Testing (Playwright)",
+          "How End-to-End Testing (Playwright) integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "End-to-End Testing (Playwright)",
+          "Production Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production-Grade AI SaaS Platform",
+          "Verifying critical user journeys end-to-end across browser, API, and database using Playwright with trace recording on failure."
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F16"
+    },
+    {
+      "id": "SDE-F17",
+      "pdfCode": "SDE-F17",
+      "skillName": "Debugging",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Operations",
+      "priority": "Must Learn",
+      "category": "coding_minor",
+      "difficulty": "intermediate",
+      "isAdvanced": false,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-F11",
+        "SDE-F15"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Composure under pressure when debugging live client production failures is a signature FDE superpower (Readiness Competency #15).",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Production Monitoring Platform.",
+        "expectedOutcome": "Operate Debugging in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core syntax, idioms, and design semantics of Debugging",
+          "Clean typed interfaces, boundary input validation, and modular structure",
+          "Deterministic unit testing and edge-case verification"
+        ],
+        "internals": [
+          "Runtime execution model, memory/latency profile, and failure modes of Debugging",
+          "How Debugging integrates across API, database, and UI boundaries"
+        ],
+        "terminology": [
+          "Debugging",
+          "Production Engineering",
+          "Idempotency",
+          "Type safety",
+          "Edge-case handling",
+          "Time & space complexity"
+        ],
+        "patterns": [
+          "Separate pure core logic from external I/O boundaries for fast testing",
+          "Fail loudly with explicit domain errors and structured diagnostics",
+          "Immutable state updates and clear invariants"
+        ],
+        "advanced": [
+          "Concurrency safety, timeout budgets, and bounded resource consumption",
+          "Profiling bottlenecks before refactoring and automating checks in CI"
+        ],
+        "productionConsiderations": [
+          "Validate untrusted inputs strictly at system boundaries and scrub secrets from logs",
+          "Document contracts and keep automated pytest/Vitest checks green on every commit"
+        ],
+        "commonMistakes": [
+          "Swallowing exceptions silently or skipping negative/empty edge-case tests",
+          "Mixing transport/framework code directly into core business logic"
+        ],
+        "realWorldApplications": [
+          "Production implementation inside Production Monitoring Platform",
+          "Hypothesis-driven root-cause isolation using minimal reproducers, debuggers, flamegraphs, trace inspection, and structured blameless postmor"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 5,
+        "requiredProblemsByDifficulty": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 1
+        },
+        "requireAssignmentLevelMin": 2,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": false,
+        "requireDeploymentEvidence": false,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F17"
+    },
+    {
+      "id": "SDE-F18",
+      "pdfCode": "SDE-F18",
+      "skillName": "Performance Engineering",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Performance",
+      "priority": "Should Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-C09",
+        "SDE-F12"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Proves a system meets client concurrency and SLA commitments before GA rollout.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Scalable REST API Platform.",
+        "expectedOutcome": "Operate Performance Engineering in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Performance Engineering",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Performance Engineering handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Performance Engineering",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Performance Engineering"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Performance Engineering reliably for Scalable REST API Platform",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F18"
+    },
+    {
+      "id": "SDE-F19",
+      "pdfCode": "SDE-F19",
+      "skillName": "Security Engineering (AppSec)",
+      "pillar": "sde",
+      "domain": "Production Engineering",
+      "topic": "Security",
+      "priority": "Must Learn",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "isAdvanced": true,
+      "populationState": "populated_verified",
+      "prerequisites": [
+        "SDE-B09",
+        "SDE-F04"
+      ],
+      "overview": {
+        "whyItMattersForFDE": "Passing enterprise security reviews and automated Trivy/gitleaks scans is mandatory before touching client data.",
+        "realWorldUsage": "Used daily by Forward Deployed Engineers when embedding into enterprise codebases and shipping Enterprise Authentication System.",
+        "expectedOutcome": "Operate Security Engineering (AppSec) in live client environments with telemetry, runbooks, graceful degradation, and zero silent failures."
+      },
+      "concepts": {
+        "fundamentals": [
+          "Core architecture, configuration primitives, and lifecycle of Security Engineering (AppSec)",
+          "Repeatable local-to-staging setup and declarative configuration",
+          "Health checks, environment isolation, and reproducible builds"
+        ],
+        "internals": [
+          "How Security Engineering (AppSec) handles networking, state persistence, scheduling, or telemetry under load",
+          "Failure modes, restart policies, and resource limits (CPU, RAM, GPU, network)"
+        ],
+        "terminology": [
+          "Security Engineering (AppSec)",
+          "Production Engineering",
+          "Idempotency",
+          "Least privilege",
+          "SLO / Error budget",
+          "Zero-downtime rollout"
+        ],
+        "patterns": [
+          "Declarative Infrastructure-as-Code / reproducible configs checked into Git",
+          "Automated CI validation and canary/staged rollouts with instant rollback",
+          "Structured JSON telemetry correlated by trace_id / request_id"
+        ],
+        "advanced": [
+          "Multi-tenant isolation, autoscaling bounds, and cost guardrails",
+          "Chaos testing and failure-recovery runbooks for Security Engineering (AppSec)"
+        ],
+        "productionConsiderations": [
+          "Never bake secrets or plaintext credentials into images, manifests, or logs",
+          "Enforce non-root execution, timeouts, and actionable alert thresholds"
+        ],
+        "commonMistakes": [
+          "Manual click-ops configuration drift between staging and production",
+          "Deploying without health probes, resource caps, or tested rollback steps"
+        ],
+        "realWorldApplications": [
+          "Operating Security Engineering (AppSec) reliably for Enterprise Authentication System",
+          "Live client deployment troubleshooting and incident recovery"
+        ]
+      },
+      "gateRules": {
+        "requireAllMandatoryResources": true,
+        "minConceptChecklistPct": 100,
+        "requiredProblemsTotal": 0,
+        "requireAssignmentLevelMin": 4,
+        "minAssessmentScorePct": 80,
+        "requireRevisionNotes": true,
+        "requireTests": false,
+        "requireTechnicalDocs": true,
+        "requireDeploymentEvidence": true,
+        "requireSimulationDeliverable": false,
+        "requireVerifiedCertId": false
+      },
+      "buildingMilestoneId": "BLD-SDE-F19"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VID-SDE-F02-1",
+      "moduleId": "SDE-F02",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F03-1",
+      "moduleId": "SDE-F03",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+      "instructorOrOrg": "KodeKloud (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Images vs containers",
+        "Dockerfile",
+        "Docker Compose",
+        "Volumes",
+        "Networking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual, production-minded Docker curriculum covering multi-container workflows.",
+      "takeaways": [
+        "Package Python/AI APIs cleanly with multi-stage Dockerfiles and Docker Compose"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F04-1",
+      "moduleId": "SDE-F04",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+      "instructorOrOrg": "KodeKloud (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Images vs containers",
+        "Dockerfile",
+        "Docker Compose",
+        "Volumes",
+        "Networking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual, production-minded Docker curriculum covering multi-container workflows.",
+      "takeaways": [
+        "Package Python/AI APIs cleanly with multi-stage Dockerfiles and Docker Compose"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F05-1",
+      "moduleId": "SDE-F05",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "instructorOrOrg": "TechWorld with Nana",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Pods",
+        "Deployments",
+        "Services",
+        "Ingress",
+        "ConfigMaps & Secrets",
+        "StatefulSets"
+      ],
+      "chapters": [],
+      "whyRecommended": "Clear architectural guide to Kubernetes primitives required for enterprise cloud and GPU rollouts.",
+      "takeaways": [
+        "Deploy, configure, and troubleshoot containerized workloads on Kubernetes"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F08-1",
+      "moduleId": "SDE-F08",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Terraform Course - Automate your AWS cloud infrastructure",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "HCL syntax",
+        "Providers",
+        "State management",
+        "Modules",
+        "Plan & Apply"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on Infrastructure-as-Code walkthrough provisioning repeatable cloud environments.",
+      "takeaways": [
+        "Codify repeatable VPC, compute, and storage infrastructure with Terraform"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F09-1",
+      "moduleId": "SDE-F09",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Terraform Course - Automate your AWS cloud infrastructure",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "HCL syntax",
+        "Providers",
+        "State management",
+        "Modules",
+        "Plan & Apply"
+      ],
+      "chapters": [],
+      "whyRecommended": "Hands-on Infrastructure-as-Code walkthrough provisioning repeatable cloud environments.",
+      "takeaways": [
+        "Codify repeatable VPC, compute, and storage infrastructure with Terraform"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F09-2",
+      "moduleId": "SDE-F09",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Complete Terraform Course - From BEGINNER to PRO",
+      "instructorOrOrg": "DevOps Directive",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=7xngnjfIlK4",
+      "durationText": null,
+      "difficulty": "advanced",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Remote state",
+        "Modules",
+        "Testing IaC",
+        "CI/CD automation",
+        "Multi-env workspaces"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Terraform engineering patterns including remote state locking and CI pipelines.",
+      "takeaways": [
+        "Structure modular, safe multi-environment Terraform repositories"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F10-1",
+      "moduleId": "SDE-F10",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "AWS Solutions Architect Associate Certification (SAA-C03) – Full Course to PASS the Exam",
+      "instructorOrOrg": "Andrew Brown (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=c3Cn4xYfxJY",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "IAM",
+        "VPC/Networking",
+        "EC2/ECS/Lambda",
+        "S3/RDS",
+        "HA/DR",
+        "Well-Architected Framework"
+      ],
+      "chapters": [],
+      "whyRecommended": "Comprehensive free cloud architecture curriculum directly aligned with AWS SAA-C03 and enterprise design.",
+      "takeaways": [
+        "Architect secure, multi-AZ, cost-optimized enterprise systems on AWS"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F10-2",
+      "moduleId": "SDE-F10",
+      "stage": "fundamentals",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+      "instructorOrOrg": "KodeKloud (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Images vs containers",
+        "Dockerfile",
+        "Docker Compose",
+        "Volumes",
+        "Networking"
+      ],
+      "chapters": [],
+      "whyRecommended": "Visual, production-minded Docker curriculum covering multi-container workflows.",
+      "takeaways": [
+        "Package Python/AI APIs cleanly with multi-stage Dockerfiles and Docker Compose"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F11-1",
+      "moduleId": "SDE-F11",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Course - Understand Software Performance",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=r8UvWSX3KA8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Traces",
+        "Metrics",
+        "Logs",
+        "OTLP Collector",
+        "Distributed instrumentation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical vendor-neutral observability guide for instrumenting APIs, RAG, and agent pipelines.",
+      "takeaways": [
+        "Emit correlated traces, metrics, and structured logs with OpenTelemetry"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F12-1",
+      "moduleId": "SDE-F12",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Course - Understand Software Performance",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=r8UvWSX3KA8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Traces",
+        "Metrics",
+        "Logs",
+        "OTLP Collector",
+        "Distributed instrumentation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical vendor-neutral observability guide for instrumenting APIs, RAG, and agent pipelines.",
+      "takeaways": [
+        "Emit correlated traces, metrics, and structured logs with OpenTelemetry"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F13-1",
+      "moduleId": "SDE-F13",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Course - Understand Software Performance",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=r8UvWSX3KA8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Traces",
+        "Metrics",
+        "Logs",
+        "OTLP Collector",
+        "Distributed instrumentation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical vendor-neutral observability guide for instrumenting APIs, RAG, and agent pipelines.",
+      "takeaways": [
+        "Emit correlated traces, metrics, and structured logs with OpenTelemetry"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F14-1",
+      "moduleId": "SDE-F14",
+      "stage": "fundamentals",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Harvard CS50's Introduction to Programming with Python – Full University Course",
+      "instructorOrOrg": "Dr. David J. Malan (Harvard CS50 via freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+      "durationText": null,
+      "difficulty": "beginner",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Functions",
+        "Conditionals",
+        "Loops",
+        "Exceptions",
+        "Libraries",
+        "Unit tests",
+        "File I/O",
+        "OOP"
+      ],
+      "chapters": [],
+      "whyRecommended": "Rigorous university-grade foundation covering reading, writing, testing, and debugging Python.",
+      "takeaways": [
+        "Write idiomatic Python programs",
+        "Debug systematically and write unit tests"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F15-1",
+      "moduleId": "SDE-F15",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "instructorOrOrg": "Sanjeev Thiyagarajan (freeCodeCamp.org)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "JWT Auth",
+        "pytest",
+        "Docker",
+        "CI/CD"
+      ],
+      "chapters": [],
+      "whyRecommended": "Production-grade Python backend API curriculum covering FastAPI, auth, DB, testing, and deployment.",
+      "takeaways": [
+        "Ship authenticated, tested, containerized FastAPI services end to end"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F16-1",
+      "moduleId": "SDE-F16",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Full-Stack Development with Next.js, Node.js & PostgreSQL",
+      "instructorOrOrg": "The Coding Camp",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VPvHCudNwew",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Next.js App Router",
+        "API Integration",
+        "PostgreSQL",
+        "Full-stack TypeScript"
+      ],
+      "chapters": [],
+      "whyRecommended": "Demonstrates end-to-end full-stack integration from database schema to React UI.",
+      "takeaways": [
+        "Connect typed frontends cleanly to REST APIs and relational databases"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F17-1",
+      "moduleId": "SDE-F17",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "5 Tips for Writing Clean Python Code",
+      "instructorOrOrg": "ArjanCodes",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=vhdUyGs_f6c",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Meaningful names",
+        "Comments",
+        "Single responsibility",
+        "Error handling as logic",
+        "Formatting"
+      ],
+      "chapters": [
+        {
+          "label": "Intro",
+          "timestamp": "0:00"
+        },
+        {
+          "label": "Example",
+          "timestamp": "0:30"
+        },
+        {
+          "label": "#1 Meaningful Names",
+          "timestamp": "3:57"
+        },
+        {
+          "label": "#2 Comment Wisely",
+          "timestamp": "6:48"
+        },
+        {
+          "label": "#3 Functions/Modules Should Be Responsible For One Thing",
+          "timestamp": "8:38"
+        },
+        {
+          "label": "#4 Error Handling as Logic",
+          "timestamp": "13:49"
+        },
+        {
+          "label": "BONUS: Formatting",
+          "timestamp": "15:54"
+        },
+        {
+          "label": "#5 Become a domain expert without becoming a domain expert",
+          "timestamp": "16:29"
+        },
+        {
+          "label": "Final thoughts",
+          "timestamp": "25:02"
+        }
+      ],
+      "whyRecommended": "Python-specific refactoring walkthrough demonstrating concrete before/after code.",
+      "takeaways": [
+        "Spot common code smells and refactor toward cohesive domain code"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F18-1",
+      "moduleId": "SDE-F18",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Course - Understand Software Performance",
+      "instructorOrOrg": "freeCodeCamp.org",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=r8UvWSX3KA8",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "Traces",
+        "Metrics",
+        "Logs",
+        "OTLP Collector",
+        "Distributed instrumentation"
+      ],
+      "chapters": [],
+      "whyRecommended": "Practical vendor-neutral observability guide for instrumenting APIs, RAG, and agent pipelines.",
+      "takeaways": [
+        "Emit correlated traces, metrics, and structured logs with OpenTelemetry"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "VID-SDE-F19-1",
+      "moduleId": "SDE-F19",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OAuth 2.0 and OpenID Connect (in plain English)",
+      "instructorOrOrg": "OktaDev",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=996OiexHze0",
+      "durationText": null,
+      "difficulty": "intermediate",
+      "language": "en",
+      "pricing": "free",
+      "topicsCovered": [
+        "OAuth 2.0 flows",
+        "PKCE",
+        "JWT access vs ID tokens",
+        "OIDC",
+        "Enterprise SSO"
+      ],
+      "chapters": [],
+      "whyRecommended": "Gold-standard clear walkthrough of OAuth 2.0, OIDC, and PKCE used in enterprise integrations and MCP auth.",
+      "takeaways": [
+        "Implement secure OAuth 2.0/OIDC authentication and token verification"
+      ],
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "DOC-SDE-F02-1",
+      "moduleId": "SDE-F02",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "GitHub Actions Official Documentation",
+      "authorOrOrg": "GitHub",
+      "resourceType": "official_docs",
+      "url": "https://docs.github.com/en/actions",
+      "relevantSections": [
+        "Workflow syntax",
+        "Matrix builds",
+        "Secrets & OIDC",
+        "Deployment environments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Automate lint, pytest, Docker builds, eval gates, and cloud deploys on every PR.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F02-2",
+      "moduleId": "SDE-F02",
+      "stage": "revision",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "GitHub Skills Interactive Courses",
+      "authorOrOrg": "GitHub",
+      "resourceType": "guide",
+      "url": "https://skills.github.com/",
+      "relevantSections": [
+        "Pull Requests",
+        "Merge Conflicts",
+        "GitHub Actions"
+      ],
+      "priority": "recommended",
+      "pricing": "free",
+      "expectedOutcome": "Practice PRs, reviews, and merges inside real GitHub repositories.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F03-1",
+      "moduleId": "SDE-F03",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "GitHub Actions Official Documentation",
+      "authorOrOrg": "GitHub",
+      "resourceType": "official_docs",
+      "url": "https://docs.github.com/en/actions",
+      "relevantSections": [
+        "Workflow syntax",
+        "Matrix builds",
+        "Secrets & OIDC",
+        "Deployment environments"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Automate lint, pytest, Docker builds, eval gates, and cloud deploys on every PR.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F03-2",
+      "moduleId": "SDE-F03",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F04-1",
+      "moduleId": "SDE-F04",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F05-1",
+      "moduleId": "SDE-F05",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Kubernetes Official Documentation",
+      "authorOrOrg": "CNCF / Kubernetes",
+      "resourceType": "official_docs",
+      "url": "https://kubernetes.io/docs/home/",
+      "relevantSections": [
+        "Workloads",
+        "Services & Ingress",
+        "Configuration & Secrets",
+        "Probes & Autoscaling"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Deploy, scale, and debug containerized enterprise and GPU services on Kubernetes.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F05-2",
+      "moduleId": "SDE-F05",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F08-1",
+      "moduleId": "SDE-F08",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Terraform Official Documentation",
+      "authorOrOrg": "HashiCorp",
+      "resourceType": "official_docs",
+      "url": "https://developer.hashicorp.com/terraform/docs",
+      "relevantSections": [
+        "Language & State",
+        "Modules",
+        "Providers",
+        "Best Practices"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Provision auditable, repeatable cloud environments with modular Terraform IaC.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F09-1",
+      "moduleId": "SDE-F09",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Terraform Official Documentation",
+      "authorOrOrg": "HashiCorp",
+      "resourceType": "official_docs",
+      "url": "https://developer.hashicorp.com/terraform/docs",
+      "relevantSections": [
+        "Language & State",
+        "Modules",
+        "Providers",
+        "Best Practices"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Provision auditable, repeatable cloud environments with modular Terraform IaC.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F10-1",
+      "moduleId": "SDE-F10",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "AWS Well-Architected Framework",
+      "authorOrOrg": "Amazon Web Services",
+      "resourceType": "official_docs",
+      "url": "https://aws.amazon.com/architecture/well-architected/",
+      "relevantSections": [
+        "Operational Excellence",
+        "Security",
+        "Reliability",
+        "Performance",
+        "Cost Optimization"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Review and harden enterprise cloud architectures across all six Well-Architected pillars.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F10-2",
+      "moduleId": "SDE-F10",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Docker Official Get Started & Best Practices",
+      "authorOrOrg": "Docker",
+      "resourceType": "official_docs",
+      "url": "https://docs.docker.com/get-started/",
+      "relevantSections": [
+        "Multi-stage builds",
+        "Docker Compose",
+        "Networking",
+        "Non-root security"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build lean, deterministic, secure multi-stage container images and Compose stacks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F11-1",
+      "moduleId": "SDE-F11",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Official Documentation",
+      "authorOrOrg": "CNCF / OpenTelemetry",
+      "resourceType": "official_docs",
+      "url": "https://opentelemetry.io/docs/",
+      "relevantSections": [
+        "Concepts",
+        "Python & JS Instrumentation",
+        "Collector",
+        "Semantic Conventions"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Correlate distributed traces, latency histograms, and structured logs across services.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F11-2",
+      "moduleId": "SDE-F11",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Site Reliability Engineering (Free Online Book)",
+      "authorOrOrg": "Google SRE",
+      "resourceType": "book",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "relevantSections": [
+        "SLIs, SLOs & Error Budgets",
+        "Monitoring Distributed Systems",
+        "Postmortem Culture"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Define measurable SLOs, alerting thresholds, and blameless incident runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F12-1",
+      "moduleId": "SDE-F12",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Official Documentation",
+      "authorOrOrg": "CNCF / OpenTelemetry",
+      "resourceType": "official_docs",
+      "url": "https://opentelemetry.io/docs/",
+      "relevantSections": [
+        "Concepts",
+        "Python & JS Instrumentation",
+        "Collector",
+        "Semantic Conventions"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Correlate distributed traces, latency histograms, and structured logs across services.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F12-2",
+      "moduleId": "SDE-F12",
+      "stage": "core_concepts",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "Google Site Reliability Engineering (Free Online Book)",
+      "authorOrOrg": "Google SRE",
+      "resourceType": "book",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "relevantSections": [
+        "SLIs, SLOs & Error Budgets",
+        "Monitoring Distributed Systems",
+        "Postmortem Culture"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Define measurable SLOs, alerting thresholds, and blameless incident runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F13-1",
+      "moduleId": "SDE-F13",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OpenTelemetry Official Documentation",
+      "authorOrOrg": "CNCF / OpenTelemetry",
+      "resourceType": "official_docs",
+      "url": "https://opentelemetry.io/docs/",
+      "relevantSections": [
+        "Concepts",
+        "Python & JS Instrumentation",
+        "Collector",
+        "Semantic Conventions"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Correlate distributed traces, latency histograms, and structured logs across services.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F14-1",
+      "moduleId": "SDE-F14",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "pytest Official Documentation",
+      "authorOrOrg": "pytest-dev",
+      "resourceType": "official_docs",
+      "url": "https://docs.pytest.org/en/stable/",
+      "relevantSections": [
+        "Get Started",
+        "Writing assertions",
+        "pytest.raises",
+        "Fixtures"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write and run repeatable unit and integration tests for every Python service.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F15-1",
+      "moduleId": "SDE-F15",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "pytest Official Documentation",
+      "authorOrOrg": "pytest-dev",
+      "resourceType": "official_docs",
+      "url": "https://docs.pytest.org/en/stable/",
+      "relevantSections": [
+        "Get Started",
+        "Writing assertions",
+        "pytest.raises",
+        "Fixtures"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write and run repeatable unit and integration tests for every Python service.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F15-2",
+      "moduleId": "SDE-F15",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "FastAPI Official Tutorial — User Guide",
+      "authorOrOrg": "Sebastián Ramírez (Tiangolo)",
+      "resourceType": "official_docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "relevantSections": [
+        "Path/Query Params",
+        "Request Body",
+        "Dependencies",
+        "Security/OAuth2",
+        "Background Tasks",
+        "Testing"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Build typed, validated, async, authenticated FastAPI microservices.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F16-1",
+      "moduleId": "SDE-F16",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Playwright Official End-to-End Testing Docs",
+      "authorOrOrg": "Microsoft",
+      "resourceType": "official_docs",
+      "url": "https://playwright.dev/docs/intro",
+      "relevantSections": [
+        "Writing Tests",
+        "Locators",
+        "Trace Viewer",
+        "CI Integration"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Verify critical full-stack user journeys automatically before every client demo.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F17-1",
+      "moduleId": "SDE-F17",
+      "stage": "official_documentation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "8. Errors and Exceptions — Python 3 Official Tutorial",
+      "authorOrOrg": "Python Software Foundation",
+      "resourceType": "official_docs",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "relevantSections": [
+        "8.1 Syntax Errors",
+        "8.2 Exceptions",
+        "Handling Exceptions",
+        "Exception Chaining"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Understand built-in exceptions, tracebacks, chaining, and custom domain errors.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F17-2",
+      "moduleId": "SDE-F17",
+      "stage": "production_implementation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "pytest Official Documentation",
+      "authorOrOrg": "pytest-dev",
+      "resourceType": "official_docs",
+      "url": "https://docs.pytest.org/en/stable/",
+      "relevantSections": [
+        "Get Started",
+        "Writing assertions",
+        "pytest.raises",
+        "Fixtures"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Write and run repeatable unit and integration tests for every Python service.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F18-1",
+      "moduleId": "SDE-F18",
+      "stage": "core_concepts",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "Google Site Reliability Engineering (Free Online Book)",
+      "authorOrOrg": "Google SRE",
+      "resourceType": "book",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "relevantSections": [
+        "SLIs, SLOs & Error Budgets",
+        "Monitoring Distributed Systems",
+        "Postmortem Culture"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Define measurable SLOs, alerting thresholds, and blameless incident runbooks.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F18-2",
+      "moduleId": "SDE-F18",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OpenTelemetry Official Documentation",
+      "authorOrOrg": "CNCF / OpenTelemetry",
+      "resourceType": "official_docs",
+      "url": "https://opentelemetry.io/docs/",
+      "relevantSections": [
+        "Concepts",
+        "Python & JS Instrumentation",
+        "Collector",
+        "Semantic Conventions"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Correlate distributed traces, latency histograms, and structured logs across services.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F19-1",
+      "moduleId": "SDE-F19",
+      "stage": "production_implementation",
+      "orderIndex": 1,
+      "isPrimary": true,
+      "isMandatory": true,
+      "title": "OWASP API Security Top 10 & AppSec Guides",
+      "authorOrOrg": "OWASP Foundation",
+      "resourceType": "official_docs",
+      "url": "https://owasp.org/API-Security/",
+      "relevantSections": [
+        "BOLA/IDOR",
+        "Broken Authentication",
+        "Rate Limiting",
+        "SSRF"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Harden production APIs against authorization bypass, injection, and abuse.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "DOC-SDE-F19-2",
+      "moduleId": "SDE-F19",
+      "stage": "official_documentation",
+      "orderIndex": 2,
+      "isPrimary": false,
+      "isMandatory": false,
+      "title": "OAuth 2.0 Official Specification & Guides",
+      "authorOrOrg": "OAuth.net",
+      "resourceType": "official_docs",
+      "url": "https://oauth.net/2/",
+      "relevantSections": [
+        "Authorization Code + PKCE",
+        "Client Credentials",
+        "Refresh Tokens",
+        "OAuth 2.1"
+      ],
+      "priority": "must_read",
+      "pricing": "free",
+      "expectedOutcome": "Implement enterprise OAuth 2.0, JWT, and OIDC authentication flows safely.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "courses": [],
+  "problemSets": [
+    {
+      "id": "PS-F14",
+      "moduleId": "SDE-F14",
+      "title": "Unit Testing Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-F15",
+      "moduleId": "SDE-F15",
+      "title": "Integration Testing Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-F16",
+      "moduleId": "SDE-F16",
+      "title": "End-to-End Testing (Playwright) Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    },
+    {
+      "id": "PS-F17",
+      "moduleId": "SDE-F17",
+      "title": "Debugging Practice Track (5)",
+      "track": "python",
+      "targetCount": 5,
+      "distribution": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "F14-P1",
+      "problemSetId": "PS-F14",
+      "moduleId": "SDE-F14",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Unit Testing",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Unit Testing.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Unit Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F14"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Unit Testing operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F14-P2",
+      "problemSetId": "PS-F14",
+      "moduleId": "SDE-F14",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Unit Testing",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Unit Testing.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Unit Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F14"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F14-P3",
+      "problemSetId": "PS-F14",
+      "moduleId": "SDE-F14",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Unit Testing",
+      "summary": "Achieve 85%+ meaningful pytest coverage on a FastAPI business domain layer using parametrized edge cases.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Unit Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F14"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F14-P4",
+      "problemSetId": "PS-F14",
+      "moduleId": "SDE-F14",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Unit Testing",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Unit Testing code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Unit Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F14"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F14-P5",
+      "problemSetId": "PS-F14",
+      "moduleId": "SDE-F14",
+      "orderIndex": 5,
+      "title": "Production-Hardened Unit Testing Component",
+      "summary": "Combine Unit Testing with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Unit Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F14"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F15-P1",
+      "problemSetId": "PS-F15",
+      "moduleId": "SDE-F15",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Integration Testing",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Integration Testing.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Integration Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F15"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Integration Testing operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F15-P2",
+      "problemSetId": "PS-F15",
+      "moduleId": "SDE-F15",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Integration Testing",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Integration Testing.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Integration Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F15"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F15-P3",
+      "problemSetId": "PS-F15",
+      "moduleId": "SDE-F15",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Integration Testing",
+      "summary": "Write an integration test suite spinning up real Postgres + Redis containers verifying OAuth flows and zero cross-tenant leakage.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Integration Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F15"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F15-P4",
+      "problemSetId": "PS-F15",
+      "moduleId": "SDE-F15",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Integration Testing",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Integration Testing code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Integration Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F15"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F15-P5",
+      "problemSetId": "PS-F15",
+      "moduleId": "SDE-F15",
+      "orderIndex": 5,
+      "title": "Production-Hardened Integration Testing Component",
+      "summary": "Combine Integration Testing with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Integration Testing",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F15"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F16-P1",
+      "problemSetId": "PS-F16",
+      "moduleId": "SDE-F16",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: End-to-End Testing (Playwright)",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of End-to-End Testing (Playwright).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "End-to-End Testing (Playwright)",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F16"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary End-to-End Testing (Playwright) operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F16-P2",
+      "problemSetId": "PS-F16",
+      "moduleId": "SDE-F16",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for End-to-End Testing (Playwright)",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in End-to-End Testing (Playwright).",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "End-to-End Testing (Playwright)",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F16"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F16-P3",
+      "problemSetId": "PS-F16",
+      "moduleId": "SDE-F16",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: End-to-End Testing (Playwright)",
+      "summary": "Write Playwright E2E tests covering sign-in, file upload, streaming response with citation check, and reload persistence.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "End-to-End Testing (Playwright)",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F16"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F16-P4",
+      "problemSetId": "PS-F16",
+      "moduleId": "SDE-F16",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in End-to-End Testing (Playwright)",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production End-to-End Testing (Playwright) code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "End-to-End Testing (Playwright)",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F16"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F16-P5",
+      "problemSetId": "PS-F16",
+      "moduleId": "SDE-F16",
+      "orderIndex": 5,
+      "title": "Production-Hardened End-to-End Testing (Playwright) Component",
+      "summary": "Combine End-to-End Testing (Playwright) with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "End-to-End Testing (Playwright)",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F16"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F17-P1",
+      "problemSetId": "PS-F17",
+      "moduleId": "SDE-F17",
+      "orderIndex": 1,
+      "title": "Core Mechanics Drill: Debugging",
+      "summary": "Implement a clean, minimal standalone module demonstrating the primary contract and happy-path behavior of Debugging.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Debugging",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F17"
+      ],
+      "estimatedMinutes": 12,
+      "hints": [
+        "Start with explicit input/output types and verify at least 3 clean happy-path test assertions."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Isolate the primary Debugging operation into a small typed helper and validate its deterministic output.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F17-P2",
+      "problemSetId": "PS-F17",
+      "moduleId": "SDE-F17",
+      "orderIndex": 2,
+      "title": "Boundary & Validation Guard for Debugging",
+      "summary": "Add strict boundary validation handling empty, null, malformed, and out-of-range inputs cleanly in Debugging.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "easy",
+      "conceptsTested": [
+        "Debugging",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F17"
+      ],
+      "estimatedMinutes": 15,
+      "hints": [
+        "Reject invalid inputs loudly with explicit error codes/types rather than silent fallbacks."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Validate schema/types at entry, return structured error details, and write negative unit tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F17-P3",
+      "problemSetId": "PS-F17",
+      "moduleId": "SDE-F17",
+      "orderIndex": 3,
+      "title": "Real Client Scenario: Debugging",
+      "summary": "Run a timed 30-min incident triage on a broken multi-service app, fix the root cause, add a regression test, and write a blameless postmortem.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Debugging",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F17"
+      ],
+      "estimatedMinutes": 22,
+      "hints": [
+        "Break the workflow into pure transformation logic and an external I/O adapter so it stays testable."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Implement the full scenario with clean separation of concerns, idempotent handling, and structured logs.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F17-P4",
+      "problemSetId": "PS-F17",
+      "moduleId": "SDE-F17",
+      "orderIndex": 4,
+      "title": "Debugging & Performance Refactor in Debugging",
+      "summary": "Identify and fix a classic concurrency, memory, or latency anti-pattern commonly seen in production Debugging code.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "medium",
+      "conceptsTested": [
+        "Debugging",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F17"
+      ],
+      "estimatedMinutes": 25,
+      "hints": [
+        "Measure or trace the bottleneck first, then verify the fix with a regression test."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Eliminate redundant work/blocking calls, bound memory/concurrency, and add an automated regression test.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    },
+    {
+      "id": "F17-P5",
+      "problemSetId": "PS-F17",
+      "moduleId": "SDE-F17",
+      "orderIndex": 5,
+      "title": "Production-Hardened Debugging Component",
+      "summary": "Combine Debugging with retries/timeouts, multi-tenant isolation, and automated test coverage ready for client deployment.",
+      "source": "custom_original",
+      "url": null,
+      "difficulty": "hard",
+      "conceptsTested": [
+        "Debugging",
+        "Production Engineering"
+      ],
+      "skillsRequired": [
+        "SDE-F17"
+      ],
+      "estimatedMinutes": 35,
+      "hints": [
+        "Test failure recovery (timeouts, malformed payloads, concurrent calls) explicitly in your test suite."
+      ],
+      "expectedTimeComplexity": "O(n)",
+      "expectedSpaceComplexity": "O(n)",
+      "requireComplexityExplanation": false,
+      "solutionExplanation": "Ship a clean modular implementation with boundary validation, safe failure handling, and full passing tests.",
+      "verification": {
+        "verified": true,
+        "lastCheckedAt": "2026-12-24",
+        "notes": "Original FDE-calibrated exercise; no external URL."
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-SDEF02-L2",
+      "moduleId": "SDE-F02",
+      "level": 2,
+      "title": "Containerized / Local GitHub Actions Deployment Lab",
+      "description": "Create a CI/CD workflow running ruff, mypy, pytest, Docker build, Trivy scan, and OIDC cloud deploy. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF02-L4",
+      "moduleId": "SDE-F02",
+      "level": 4,
+      "title": "Production GitHub Actions Monitoring & Rollback Drill",
+      "description": "Deploy GitHub Actions to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF03-L2",
+      "moduleId": "SDE-F03",
+      "level": 2,
+      "title": "Containerized / Local CI/CD Pipelines Deployment Lab",
+      "description": "Implement a two-stage staging→production deploy pipeline with automated health verification and instant rollback. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF03-L4",
+      "moduleId": "SDE-F03",
+      "level": 4,
+      "title": "Production CI/CD Pipelines Monitoring & Rollback Drill",
+      "description": "Deploy CI/CD Pipelines to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Automated ML Deployment Pipeline.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF04-L2",
+      "moduleId": "SDE-F04",
+      "level": 2,
+      "title": "Containerized / Local Docker Deployment Lab",
+      "description": "Build a hardened multi-stage non-root FastAPI + Next.js Docker Compose stack under 200MB passing Trivy scan. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF04-L4",
+      "moduleId": "SDE-F04",
+      "level": 4,
+      "title": "Production Docker Monitoring & Rollback Drill",
+      "description": "Deploy Docker to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF05-L2",
+      "moduleId": "SDE-F05",
+      "level": 2,
+      "title": "Containerized / Local Kubernetes Deployment Lab",
+      "description": "Deploy a full API + Worker + Postgres/Redis stack on kind/minikube with readiness probes, HPA, NetworkPolicy, and rolling zero-downtime update. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF05-L4",
+      "moduleId": "SDE-F05",
+      "level": 4,
+      "title": "Production Kubernetes Monitoring & Rollback Drill",
+      "description": "Deploy Kubernetes to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF08-L2",
+      "moduleId": "SDE-F08",
+      "level": 2,
+      "title": "Containerized / Local Infrastructure as Code (IaC) Deployment Lab",
+      "description": "Document an IaC repo structure separating reusable modules from dev/prod environment state files. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF08-L4",
+      "moduleId": "SDE-F08",
+      "level": 4,
+      "title": "Production Infrastructure as Code (IaC) Monitoring & Rollback Drill",
+      "description": "Deploy Infrastructure as Code (IaC) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Enterprise Cloud Architecture.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF09-L2",
+      "moduleId": "SDE-F09",
+      "level": 2,
+      "title": "Containerized / Local Terraform Deployment Lab",
+      "description": "Provision a multi-AZ VPC + managed DB + container service via modular Terraform, scan with Checkov, and teardown cleanly. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF09-L4",
+      "moduleId": "SDE-F09",
+      "level": 4,
+      "title": "Production Terraform Monitoring & Rollback Drill",
+      "description": "Deploy Terraform to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Enterprise Cloud Architecture.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF10-L2",
+      "moduleId": "SDE-F10",
+      "level": 2,
+      "title": "Containerized / Local Cloud Deployment Deployment Lab",
+      "description": "Deploy a Dockerized FastAPI + Next.js + Postgres app from fresh clone to HTTPS production URL via CI/CD. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF10-L4",
+      "moduleId": "SDE-F10",
+      "level": 4,
+      "title": "Production Cloud Deployment Monitoring & Rollback Drill",
+      "description": "Deploy Cloud Deployment to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Cloud-Native Application.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF11-L2",
+      "moduleId": "SDE-F11",
+      "level": 2,
+      "title": "Containerized / Local Logging (Structured) Deployment Lab",
+      "description": "Configure structlog middleware in FastAPI injecting request_id, tenant_id, latency_ms, and automatic email/token redaction. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF11-L4",
+      "moduleId": "SDE-F11",
+      "level": 4,
+      "title": "Production Logging (Structured) Monitoring & Rollback Drill",
+      "description": "Deploy Logging (Structured) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Production Monitoring Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF12-L2",
+      "moduleId": "SDE-F12",
+      "level": 2,
+      "title": "Containerized / Local Monitoring Deployment Lab",
+      "description": "Build a Prometheus + Grafana dashboard tracking API RED metrics, DB pool saturation, and LLM token spend. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF12-L4",
+      "moduleId": "SDE-F12",
+      "level": 4,
+      "title": "Production Monitoring Monitoring & Rollback Drill",
+      "description": "Deploy Monitoring to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Production Monitoring Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF13-L2",
+      "moduleId": "SDE-F13",
+      "level": 2,
+      "title": "Containerized / Local Observability & OpenTelemetry (OTel) Deployment Lab",
+      "description": "Instrument FastAPI + PostgreSQL + HTTPX with OpenTelemetry exporting correlated traces to Jaeger. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF13-L4",
+      "moduleId": "SDE-F13",
+      "level": 4,
+      "title": "Production Observability & OpenTelemetry (OTel) Monitoring & Rollback Drill",
+      "description": "Deploy Observability & OpenTelemetry (OTel) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Production Monitoring Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF14-L1",
+      "moduleId": "SDE-F14",
+      "level": 1,
+      "title": "Unit Testing Practical Implementation",
+      "description": "Achieve 85%+ meaningful pytest coverage on a FastAPI business domain layer using parametrized edge cases.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF14-L2",
+      "moduleId": "SDE-F14",
+      "level": 2,
+      "title": "Unit Testing Integration Into Scalable REST API Platform",
+      "description": "Apply Unit Testing inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF15-L1",
+      "moduleId": "SDE-F15",
+      "level": 1,
+      "title": "Integration Testing Practical Implementation",
+      "description": "Write an integration test suite spinning up real Postgres + Redis containers verifying OAuth flows and zero cross-tenant leakage.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF15-L2",
+      "moduleId": "SDE-F15",
+      "level": 2,
+      "title": "Integration Testing Integration Into Enterprise Authentication System",
+      "description": "Apply Integration Testing inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF16-L1",
+      "moduleId": "SDE-F16",
+      "level": 1,
+      "title": "End-to-End Testing (Playwright) Practical Implementation",
+      "description": "Write Playwright E2E tests covering sign-in, file upload, streaming response with citation check, and reload persistence.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF16-L2",
+      "moduleId": "SDE-F16",
+      "level": 2,
+      "title": "End-to-End Testing (Playwright) Integration Into Production-Grade AI SaaS Platform",
+      "description": "Apply End-to-End Testing (Playwright) inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF17-L1",
+      "moduleId": "SDE-F17",
+      "level": 1,
+      "title": "Debugging Practical Implementation",
+      "description": "Run a timed 30-min incident triage on a broken multi-service app, fix the root cause, add a regression test, and write a blameless postmortem.",
+      "requirements": [
+        "Clean modular implementation",
+        "Automated unit tests covering normal and edge cases",
+        "Short README documenting usage"
+      ],
+      "expectedOutput": "GitHub repository with passing tests.",
+      "constraints": [
+        "Keep implementation clean, readable, and strictly typed"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "All unit tests pass cleanly",
+        "Handles invalid inputs safely"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo"
+      ],
+      "rubric": [
+        {
+          "criterion": "Functional correctness",
+          "maxPoints": 60,
+          "passingStandard": "Meets all spec requirements and passes tests"
+        },
+        {
+          "criterion": "Code hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Clean types, error handling, and docs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF17-L2",
+      "moduleId": "SDE-F17",
+      "level": 2,
+      "title": "Debugging Integration Into Production Monitoring Platform",
+      "description": "Apply Debugging inside a realistic multi-file service workflow with logging, validation, and failure recovery tests.",
+      "requirements": [
+        "Integrated with real API/DB/UI layer",
+        "Failure-path tests included",
+        "Before/after verification notes or screenshot"
+      ],
+      "expectedOutput": "Pull request / repo commit + verification screenshot.",
+      "constraints": [
+        "Zero silent failure paths"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Integration test suite passes end to end",
+        "Documented trade-offs in README"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Real-world integration quality",
+          "maxPoints": 55,
+          "passingStandard": "Cleanly wired into realistic service boundary"
+        },
+        {
+          "criterion": "Verification & resilience",
+          "maxPoints": 45,
+          "passingStandard": "Tests prove graceful error handling"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF18-L2",
+      "moduleId": "SDE-F18",
+      "level": 2,
+      "title": "Containerized / Local Performance Engineering Deployment Lab",
+      "description": "Run a k6 stress test + py-spy flamegraph against your FastAPI service and halve p99 latency. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF18-L4",
+      "moduleId": "SDE-F18",
+      "level": 4,
+      "title": "Production Performance Engineering Monitoring & Rollback Drill",
+      "description": "Deploy Performance Engineering to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Scalable REST API Platform.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF19-L2",
+      "moduleId": "SDE-F19",
+      "level": 2,
+      "title": "Containerized / Local Security Engineering (AppSec) Deployment Lab",
+      "description": "Harden a full-stack repo so gitleaks, Trivy, and OWASP ZAP report zero high/critical findings. Package and verify repeatable local execution with health checks and clean documentation.",
+      "requirements": [
+        "Declarative config/Dockerfile/IaC committed to Git",
+        "Verified startup + health check output",
+        "Zero hardcoded secrets (.env.example provided)"
+      ],
+      "expectedOutput": "Reproducible infrastructure repository + terminal verification screenshot.",
+      "constraints": [
+        "Must spin up cleanly from scratch via documented commands"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Clean fresh boot passes health checks",
+        "No plaintext credentials in repo"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "screenshot"
+      ],
+      "rubric": [
+        {
+          "criterion": "Declarative reproducibility",
+          "maxPoints": 60,
+          "passingStandard": "Starts cleanly from documented steps"
+        },
+        {
+          "criterion": "Security & operational hygiene",
+          "maxPoints": 40,
+          "passingStandard": "Least privilege, .env.example, clean logs"
+        }
+      ]
+    },
+    {
+      "id": "ASG-SDEF19-L4",
+      "moduleId": "SDE-F19",
+      "level": 4,
+      "title": "Production Security Engineering (AppSec) Monitoring & Rollback Drill",
+      "description": "Deploy Security Engineering (AppSec) to a live staging/cloud target with observability alerts, load/failure simulation, and a 1-page incident runbook for Enterprise Authentication System.",
+      "requirements": [
+        "Live deployed URL or staging cluster proof",
+        "Telemetry dashboard / alert rule verified",
+        "1-page Runbook with exact rollback commands"
+      ],
+      "expectedOutput": "Deployed service + Runbook markdown + monitoring proof.",
+      "constraints": [
+        "Verify rollback actually restores healthy state"
+      ],
+      "starterResources": [],
+      "acceptanceCriteria": [
+        "Live endpoint/pipeline responds cleanly",
+        "Runbook includes triage steps, SLOs, and verified rollback"
+      ],
+      "requiredEvidenceTypes": [
+        "github_repo",
+        "deployed_url",
+        "document"
+      ],
+      "rubric": [
+        {
+          "criterion": "Live deployment & telemetry",
+          "maxPoints": 60,
+          "passingStandard": "Working deployment with observable metrics/logs"
+        },
+        {
+          "criterion": "Runbook & rollback proof",
+          "maxPoints": 40,
+          "passingStandard": "Actionable incident and recovery procedure"
+        }
+      ]
+    }
+  ]
+}
